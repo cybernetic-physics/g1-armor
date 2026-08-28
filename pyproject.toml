@@ -1,0 +1,12 @@
+[project]
+name = "g1-armor"
+version = "0.1.0"
+description = "Neoprene protective skin for the Unitree G1, derived from the robot's own geometry and kinematics"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "mujoco>=3.3", "trimesh>=4.6", "numpy", "scipy", "libigl>=2.6", "scikit-image", "shapely>=2",
+  "ezdxf", "svgwrite", "reportlab", "rectpack", "networkx", "rtree", "matplotlib", "pillow", "pyyaml",
+]
+[tool.setuptools]
+packages = ["g1skin"]

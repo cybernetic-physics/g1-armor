@@ -1,0 +1,6014 @@
+{
+ "corpus": [
+  {
+   "pose": "corpus:165",
+   "penetration_mm": 12.0
+  },
+  {
+   "pose": "corpus:166",
+   "penetration_mm": 18.7
+  },
+  {
+   "pose": "corpus:167",
+   "penetration_mm": 14.2
+  },
+  {
+   "pose": "corpus:207",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "corpus:212",
+   "penetration_mm": 10.7
+  },
+  {
+   "pose": "corpus:214",
+   "penetration_mm": 11.7
+  },
+  {
+   "pose": "corpus:219",
+   "penetration_mm": 13.2
+  },
+  {
+   "pose": "corpus:220",
+   "penetration_mm": 16.2
+  },
+  {
+   "pose": "corpus:228",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "corpus:240",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "corpus:241",
+   "penetration_mm": 13.3
+  },
+  {
+   "pose": "corpus:369",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "corpus:409",
+   "penetration_mm": 11.5
+  },
+  {
+   "pose": "corpus:410",
+   "penetration_mm": 11.3
+  },
+  {
+   "pose": "corpus:592",
+   "penetration_mm": 11.5
+  },
+  {
+   "pose": "corpus:995",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "corpus:1052",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "corpus:1128",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "corpus:4769",
+   "penetration_mm": 10.5
+  },
+  {
+   "pose": "corpus:4770",
+   "penetration_mm": 9.2
+  },
+  {
+   "pose": "corpus:4771",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "corpus:4772",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "corpus:4773",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "corpus:4775",
+   "penetration_mm": 11.7
+  },
+  {
+   "pose": "corpus:4776",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "corpus:4777",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "corpus:4778",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "corpus:4788",
+   "penetration_mm": 9.2
+  },
+  {
+   "pose": "corpus:4796",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "corpus:4828",
+   "penetration_mm": 9.2
+  },
+  {
+   "pose": "corpus:5218",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "corpus:5521",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "corpus:5610",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "corpus:5659",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "corpus:5671",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "corpus:5672",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "corpus:5673",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "corpus:5674",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "corpus:5683",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "corpus:5688",
+   "penetration_mm": 12.4
+  },
+  {
+   "pose": "corpus:5775",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "corpus:5777",
+   "penetration_mm": 14.5
+  },
+  {
+   "pose": "corpus:5778",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "corpus:5780",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "corpus:5789",
+   "penetration_mm": 9.9
+  },
+  {
+   "pose": "corpus:5799",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "corpus:5805",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "corpus:5806",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "corpus:5809",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "corpus:5817",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "corpus:5821",
+   "penetration_mm": 9.8
+  },
+  {
+   "pose": "corpus:5822",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "corpus:5909",
+   "penetration_mm": 9.9
+  },
+  {
+   "pose": "corpus:5917",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "corpus:5918",
+   "penetration_mm": 14.6
+  },
+  {
+   "pose": "corpus:5919",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "corpus:5920",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "corpus:5935",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "corpus:5944",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "corpus:5972",
+   "penetration_mm": 9.9
+  },
+  {
+   "pose": "corpus:6039",
+   "penetration_mm": 11.2
+  },
+  {
+   "pose": "corpus:6040",
+   "penetration_mm": 9.5
+  },
+  {
+   "pose": "corpus:6041",
+   "penetration_mm": 13.3
+  },
+  {
+   "pose": "corpus:6042",
+   "penetration_mm": 10.7
+  }
+ ],
+ "sweep": [
+  {
+   "pose": "sweep:left_hip_pitch_joint=-145",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "sweep:left_hip_pitch_joint=-98",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "sweep:left_hip_pitch_joint=-83",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "sweep:left_hip_pitch_joint=-52",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "sweep:left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "sweep:left_hip_roll_joint=-20",
+   "penetration_mm": 18.7
+  },
+  {
+   "pose": "sweep:left_hip_roll_joint=130",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "sweep:left_hip_roll_joint=140",
+   "penetration_mm": 11.2
+  },
+  {
+   "pose": "sweep:left_hip_roll_joint=150",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "sweep:left_hip_roll_joint=160",
+   "penetration_mm": 12.2
+  },
+  {
+   "pose": "sweep:left_hip_roll_joint=170",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "sweep:left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-160",
+   "penetration_mm": 18.8
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-140",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-120",
+   "penetration_mm": 19.3
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-100",
+   "penetration_mm": 16.8
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-80",
+   "penetration_mm": 11.0
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-60",
+   "penetration_mm": 17.0
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=20",
+   "penetration_mm": 19.3
+  },
+  {
+   "pose": "sweep:right_hip_roll_joint=30",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "sweep:right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "sweep:waist_roll_joint=-30",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "sweep:waist_roll_joint=-27",
+   "penetration_mm": 17.3
+  },
+  {
+   "pose": "sweep:waist_roll_joint=-24",
+   "penetration_mm": 14.1
+  },
+  {
+   "pose": "sweep:waist_roll_joint=-21",
+   "penetration_mm": 9.5
+  },
+  {
+   "pose": "sweep:waist_roll_joint=-18",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "sweep:waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "sweep:waist_roll_joint=15",
+   "penetration_mm": 18.1
+  },
+  {
+   "pose": "sweep:waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "sweep:waist_roll_joint=21",
+   "penetration_mm": 16.4
+  },
+  {
+   "pose": "sweep:waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "sweep:waist_roll_joint=27",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "sweep:waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "sweep:left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "sweep:left_shoulder_pitch_joint=-160",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-91",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-80",
+   "penetration_mm": 23.2
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-69",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-58",
+   "penetration_mm": 20.4
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-47",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-36",
+   "penetration_mm": 23.0
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-25",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-14",
+   "penetration_mm": 13.7
+  },
+  {
+   "pose": "sweep:left_shoulder_roll_joint=-3",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "sweep:left_shoulder_yaw_joint=-105",
+   "penetration_mm": 19.5
+  },
+  {
+   "pose": "sweep:left_shoulder_yaw_joint=-90",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "sweep:left_shoulder_yaw_joint=-75",
+   "penetration_mm": 9.3
+  },
+  {
+   "pose": "sweep:left_shoulder_yaw_joint=-60",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "sweep:left_wrist_yaw_joint=-92",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "sweep:left_wrist_yaw_joint=-83",
+   "penetration_mm": 15.9
+  },
+  {
+   "pose": "sweep:left_wrist_yaw_joint=-74",
+   "penetration_mm": 12.7
+  },
+  {
+   "pose": "sweep:left_wrist_yaw_joint=-65",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "sweep:left_wrist_yaw_joint=-55",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "sweep:left_wrist_yaw_joint=-46",
+   "penetration_mm": 13.7
+  },
+  {
+   "pose": "sweep:left_wrist_yaw_joint=-37",
+   "penetration_mm": 18.8
+  },
+  {
+   "pose": "sweep:left_wrist_yaw_joint=-28",
+   "penetration_mm": 9.3
+  },
+  {
+   "pose": "sweep:right_shoulder_pitch_joint=-177",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "sweep:right_shoulder_pitch_joint=-160",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=-8",
+   "penetration_mm": 10.7
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=3",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=14",
+   "penetration_mm": 14.7
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=25",
+   "penetration_mm": 9.6
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=36",
+   "penetration_mm": 21.8
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=47",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=58",
+   "penetration_mm": 17.3
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=69",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=80",
+   "penetration_mm": 25.0
+  },
+  {
+   "pose": "sweep:right_shoulder_roll_joint=91",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "sweep:right_shoulder_yaw_joint=60",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "sweep:right_shoulder_yaw_joint=75",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "sweep:right_shoulder_yaw_joint=90",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "sweep:right_shoulder_yaw_joint=105",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "sweep:right_wrist_roll_joint=68",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "sweep:right_wrist_roll_joint=79",
+   "penetration_mm": 16.6
+  },
+  {
+   "pose": "sweep:right_wrist_roll_joint=90",
+   "penetration_mm": 18.6
+  },
+  {
+   "pose": "sweep:right_wrist_roll_joint=102",
+   "penetration_mm": 13.0
+  },
+  {
+   "pose": "sweep:right_wrist_roll_joint=113",
+   "penetration_mm": 15.5
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=18",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=28",
+   "penetration_mm": 19.8
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=37",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=46",
+   "penetration_mm": 17.5
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=55",
+   "penetration_mm": 15.0
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=65",
+   "penetration_mm": 17.7
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=74",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=83",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "sweep:right_wrist_yaw_joint=92",
+   "penetration_mm": 14.0
+  }
+ ],
+ "grid": [
+  {
+   "pose": "grid:left_elbow_joint=-60,left_hip_pitch_joint=-145",
+   "penetration_mm": 14.3
+  },
+  {
+   "pose": "grid:left_elbow_joint=-42,left_hip_pitch_joint=-145",
+   "penetration_mm": 17.2
+  },
+  {
+   "pose": "grid:left_elbow_joint=-24,left_hip_pitch_joint=-145",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:left_elbow_joint=-6,left_hip_pitch_joint=-145",
+   "penetration_mm": 14.5
+  },
+  {
+   "pose": "grid:left_elbow_joint=-6,left_hip_pitch_joint=-114",
+   "penetration_mm": 14.3
+  },
+  {
+   "pose": "grid:left_elbow_joint=12,left_hip_pitch_joint=-145",
+   "penetration_mm": 15.5
+  },
+  {
+   "pose": "grid:left_elbow_joint=12,left_hip_pitch_joint=-114",
+   "penetration_mm": 8.0
+  },
+  {
+   "pose": "grid:left_elbow_joint=30,left_hip_pitch_joint=-145",
+   "penetration_mm": 16.2
+  },
+  {
+   "pose": "grid:left_elbow_joint=30,left_hip_pitch_joint=-114",
+   "penetration_mm": 13.5
+  },
+  {
+   "pose": "grid:left_elbow_joint=30,left_hip_pitch_joint=-83",
+   "penetration_mm": 18.1
+  },
+  {
+   "pose": "grid:left_elbow_joint=48,left_hip_pitch_joint=-145",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "grid:left_elbow_joint=48,left_hip_pitch_joint=-114",
+   "penetration_mm": 17.6
+  },
+  {
+   "pose": "grid:left_elbow_joint=48,left_hip_pitch_joint=-83",
+   "penetration_mm": 20.2
+  },
+  {
+   "pose": "grid:left_elbow_joint=48,left_hip_pitch_joint=-52",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:left_elbow_joint=66,left_hip_pitch_joint=-145",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_elbow_joint=84,left_hip_pitch_joint=-145",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_elbow_joint=102,left_hip_pitch_joint=-145",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_elbow_joint=120,left_hip_pitch_joint=-145",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_elbow_joint=-60,left_wrist_pitch_joint=-92",
+   "penetration_mm": 9.4
+  },
+  {
+   "pose": "grid:left_elbow_joint=-60,left_wrist_pitch_joint=-74",
+   "penetration_mm": 17.6
+  },
+  {
+   "pose": "grid:left_elbow_joint=-60,left_wrist_pitch_joint=-55",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:left_elbow_joint=-42,left_wrist_pitch_joint=-92",
+   "penetration_mm": 14.4
+  },
+  {
+   "pose": "grid:left_elbow_joint=-42,left_wrist_pitch_joint=-74",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=-50",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=-42",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=-34",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=-26",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=-18",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=-10",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=-2",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=6",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=14",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=22",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_ankle_pitch_joint=30",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=-50",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=-42",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=-34",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=-26",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=-18",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=-10",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=-2",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=6",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=14",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=22",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_ankle_pitch_joint=30",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=-50",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=-42",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=-34",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=-26",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=-18",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=-10",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=-2",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=6",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=14",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=22",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_ankle_pitch_joint=30",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_hip_roll_joint=-30",
+   "penetration_mm": 36.5
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_hip_roll_joint=-10",
+   "penetration_mm": 25.5
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_hip_roll_joint=10",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_hip_roll_joint=30",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_hip_roll_joint=50",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_hip_roll_joint=70",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-114,left_hip_roll_joint=10",
+   "penetration_mm": 12.8
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-114,left_hip_roll_joint=30",
+   "penetration_mm": 11.8
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-114,left_hip_roll_joint=50",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-114,left_hip_roll_joint=70",
+   "penetration_mm": 20.5
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_hip_roll_joint=10",
+   "penetration_mm": 13.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_hip_roll_joint=30",
+   "penetration_mm": 14.7
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_hip_roll_joint=50",
+   "penetration_mm": 18.1
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_hip_roll_joint=70",
+   "penetration_mm": 18.0
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_hip_roll_joint=90",
+   "penetration_mm": 11.3
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_hip_roll_joint=10",
+   "penetration_mm": 9.2
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_hip_roll_joint=30",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_hip_roll_joint=50",
+   "penetration_mm": 18.8
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_hip_roll_joint=70",
+   "penetration_mm": 18.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_hip_roll_joint=90",
+   "penetration_mm": 14.3
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-21,left_hip_roll_joint=50",
+   "penetration_mm": 14.5
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-21,left_hip_roll_joint=70",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=10,left_hip_roll_joint=-30",
+   "penetration_mm": 15.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=10,left_hip_roll_joint=130",
+   "penetration_mm": 11.8
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=10,left_hip_roll_joint=150",
+   "penetration_mm": 11.1
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=10,left_hip_roll_joint=170",
+   "penetration_mm": 16.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=41,left_hip_roll_joint=130",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=41,left_hip_roll_joint=150",
+   "penetration_mm": 13.8
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=41,left_hip_roll_joint=170",
+   "penetration_mm": 13.2
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=72,left_hip_roll_joint=130",
+   "penetration_mm": 9.4
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=72,left_hip_roll_joint=150",
+   "penetration_mm": 19.7
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=72,left_hip_roll_joint=170",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=103,left_hip_roll_joint=150",
+   "penetration_mm": 14.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=103,left_hip_roll_joint=170",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=134,left_hip_roll_joint=150",
+   "penetration_mm": 13.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=134,left_hip_roll_joint=170",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_hip_roll_joint=-30",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=-5",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=12",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=29",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=46",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=63",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=80",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=97",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=114",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=131",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=148",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-114,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=-5",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=12",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=29",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=46",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=63",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=80",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=97",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=114",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=131",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=148",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,left_knee_joint=165",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=-5",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=12",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=29",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=46",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=63",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=80",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=97",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=114",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=131",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=148",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-21,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=10,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=41,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=72,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=103,left_knee_joint=131",
+   "penetration_mm": 24.5
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=103,left_knee_joint=148",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=103,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=134,left_knee_joint=97",
+   "penetration_mm": 14.5
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=134,left_knee_joint=114",
+   "penetration_mm": 31.2
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=134,left_knee_joint=131",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=134,left_knee_joint=148",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=134,left_knee_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_knee_joint=46",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_knee_joint=63",
+   "penetration_mm": 18.1
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_knee_joint=80",
+   "penetration_mm": 23.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_knee_joint=97",
+   "penetration_mm": 25.8
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_knee_joint=114",
+   "penetration_mm": 23.2
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_knee_joint=131",
+   "penetration_mm": 19.3
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_knee_joint=148",
+   "penetration_mm": 18.3
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=165,left_knee_joint=165",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=-145",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=-114",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=-83",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=-52",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=-21",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=10",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=41",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=72",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=103",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=134",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-145,right_hip_pitch_joint=165",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=-145",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=-114",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=-83",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=-52",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=-21",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=10",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=41",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=72",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=103",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=134",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-83,right_hip_pitch_joint=165",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=-145",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=-114",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=-83",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=-52",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=-21",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=10",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=41",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=72",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=103",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=134",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_pitch_joint=-52,right_hip_pitch_joint=165",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,left_hip_yaw_joint=-32",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,left_hip_yaw_joint=0",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,left_hip_yaw_joint=32",
+   "penetration_mm": 31.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,left_hip_yaw_joint=63",
+   "penetration_mm": 30.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,left_hip_yaw_joint=95",
+   "penetration_mm": 30.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,left_hip_yaw_joint=126",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,left_hip_yaw_joint=32",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,left_hip_yaw_joint=63",
+   "penetration_mm": 17.6
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=-158",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=-126",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=-95",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=-63",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=-32",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=0",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=32",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=63",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=95",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=126",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,left_hip_yaw_joint=158",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=-158",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=-126",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=-95",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=-63",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=-32",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=0",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=32",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=63",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=95",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=126",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,left_hip_yaw_joint=158",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=-158",
+   "penetration_mm": 23.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=-126",
+   "penetration_mm": 26.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=-95",
+   "penetration_mm": 27.6
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=-63",
+   "penetration_mm": 12.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=0",
+   "penetration_mm": 10.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=32",
+   "penetration_mm": 14.5
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=63",
+   "penetration_mm": 10.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=95",
+   "penetration_mm": 16.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=126",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,left_hip_yaw_joint=158",
+   "penetration_mm": 20.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=-10",
+   "penetration_mm": 18.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=10",
+   "penetration_mm": 33.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-30,right_hip_roll_joint=30",
+   "penetration_mm": 31.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=10",
+   "penetration_mm": 29.8
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=-10,right_hip_roll_joint=30",
+   "penetration_mm": 24.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=10,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=10,right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=10,right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=10,right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=10,right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=10,right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=10,right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=10,right_hip_roll_joint=30",
+   "penetration_mm": 21.0
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=30,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=30,right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=30,right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=30,right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=30,right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=30,right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=30,right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=50,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=50,right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=50,right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=50,right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=50,right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=50,right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=50,right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=70,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=70,right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=70,right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=70,right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=70,right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=70,right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=70,right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=90,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=90,right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=90,right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=90,right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=90,right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=90,right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=90,right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=110,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=110,right_hip_roll_joint=-150",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=110,right_hip_roll_joint=-130",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=110,right_hip_roll_joint=-110",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=110,right_hip_roll_joint=-90",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=110,right_hip_roll_joint=-70",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=110,right_hip_roll_joint=-50",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-170",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-150",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-130",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-110",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-90",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-70",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-50",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-30",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=-10",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=10",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=130,right_hip_roll_joint=30",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-170",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-150",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-130",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-110",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-90",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-70",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-50",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-30",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=-10",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=10",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=150,right_hip_roll_joint=30",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-170",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-150",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-130",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-110",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-90",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-70",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-50",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-30",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=-10",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=10",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_roll_joint=170,right_hip_roll_joint=30",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=-158,left_knee_joint=165",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=-126,left_knee_joint=165",
+   "penetration_mm": 16.7
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=-32,left_knee_joint=165",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=32,left_knee_joint=165",
+   "penetration_mm": 14.4
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=63,left_knee_joint=29",
+   "penetration_mm": 19.5
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=63,left_knee_joint=46",
+   "penetration_mm": 30.2
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=63,left_knee_joint=63",
+   "penetration_mm": 9.6
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=63,left_knee_joint=80",
+   "penetration_mm": 25.9
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=63,left_knee_joint=97",
+   "penetration_mm": 26.2
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=63,left_knee_joint=114",
+   "penetration_mm": 9.4
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=63,left_knee_joint=165",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=95,left_knee_joint=97",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=95,left_knee_joint=114",
+   "penetration_mm": 28.6
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=95,left_knee_joint=131",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=95,left_knee_joint=148",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=95,left_knee_joint=165",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=126,left_knee_joint=165",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=63,right_hip_yaw_joint=-63",
+   "penetration_mm": 19.2
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=95,right_hip_yaw_joint=-95",
+   "penetration_mm": 29.8
+  },
+  {
+   "pose": "grid:left_hip_yaw_joint=126,right_hip_yaw_joint=-126",
+   "penetration_mm": 18.6
+  },
+  {
+   "pose": "grid:left_knee_joint=165,left_ankle_pitch_joint=-10",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_knee_joint=165,left_ankle_pitch_joint=-2",
+   "penetration_mm": 13.6
+  },
+  {
+   "pose": "grid:left_knee_joint=165,left_ankle_pitch_joint=6",
+   "penetration_mm": 15.6
+  },
+  {
+   "pose": "grid:left_knee_joint=165,left_ankle_pitch_joint=14",
+   "penetration_mm": 17.8
+  },
+  {
+   "pose": "grid:left_knee_joint=165,left_ankle_pitch_joint=22",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:left_knee_joint=165,left_ankle_pitch_joint=30",
+   "penetration_mm": 20.5
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=-60",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=-42",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=-24",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=-6",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=12",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=30",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=48",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=66",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=84",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=102",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_elbow_joint=120",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_elbow_joint=-60",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_elbow_joint=-42",
+   "penetration_mm": 15.1
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_elbow_joint=-24",
+   "penetration_mm": 15.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_elbow_joint=-6",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_elbow_joint=12",
+   "penetration_mm": 15.6
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-111,left_elbow_joint=-60",
+   "penetration_mm": 27.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-111,left_elbow_joint=-42",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-111,left_elbow_joint=-24",
+   "penetration_mm": 12.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-78,left_elbow_joint=-60",
+   "penetration_mm": 16.2
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-78,left_elbow_joint=-42",
+   "penetration_mm": 16.6
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-45,left_elbow_joint=-60",
+   "penetration_mm": 16.2
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=21,left_elbow_joint=30",
+   "penetration_mm": 18.7
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=21,left_elbow_joint=48",
+   "penetration_mm": 13.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_elbow_joint=-60",
+   "penetration_mm": 11.2
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_elbow_joint=-42",
+   "penetration_mm": 18.6
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_elbow_joint=-24",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=87,left_elbow_joint=-60",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=87,left_elbow_joint=-42",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=120,left_elbow_joint=-60",
+   "penetration_mm": 13.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=-145",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=-114",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=-83",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=-52",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=-21",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=10",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=41",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=72",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=103",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=134",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_hip_pitch_joint=165",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-78,left_hip_pitch_joint=-145",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-45,left_hip_pitch_joint=-145",
+   "penetration_mm": 19.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-45,left_hip_pitch_joint=-114",
+   "penetration_mm": 20.9
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-12,left_hip_pitch_joint=-145",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-12,left_hip_pitch_joint=-114",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-12,left_hip_pitch_joint=-83",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_hip_pitch_joint=134",
+   "penetration_mm": 14.5
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_hip_pitch_joint=165",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=87,left_hip_pitch_joint=134",
+   "penetration_mm": 20.9
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=87,left_hip_pitch_joint=165",
+   "penetration_mm": 23.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=120,left_hip_pitch_joint=165",
+   "penetration_mm": 22.5
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_shoulder_roll_joint=-91",
+   "penetration_mm": 23.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_shoulder_roll_joint=-69",
+   "penetration_mm": 22.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_shoulder_roll_joint=-47",
+   "penetration_mm": 23.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_shoulder_roll_joint=-25",
+   "penetration_mm": 21.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_shoulder_roll_joint=-3",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-177,left_shoulder_roll_joint=19",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_shoulder_roll_joint=-91",
+   "penetration_mm": 22.3
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_shoulder_roll_joint=-69",
+   "penetration_mm": 22.3
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_shoulder_roll_joint=-47",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-144,left_shoulder_roll_joint=-25",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-111,left_shoulder_roll_joint=-91",
+   "penetration_mm": 22.3
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-111,left_shoulder_roll_joint=-69",
+   "penetration_mm": 23.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-111,left_shoulder_roll_joint=-47",
+   "penetration_mm": 23.5
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-78,left_shoulder_roll_joint=-91",
+   "penetration_mm": 21.7
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-78,left_shoulder_roll_joint=-69",
+   "penetration_mm": 23.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-78,left_shoulder_roll_joint=-47",
+   "penetration_mm": 23.3
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-78,left_shoulder_roll_joint=-25",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-45,left_shoulder_roll_joint=-91",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-45,left_shoulder_roll_joint=-69",
+   "penetration_mm": 23.1
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-45,left_shoulder_roll_joint=-47",
+   "penetration_mm": 22.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-45,left_shoulder_roll_joint=-25",
+   "penetration_mm": 19.3
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-12,left_shoulder_roll_joint=-91",
+   "penetration_mm": 21.7
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-12,left_shoulder_roll_joint=-69",
+   "penetration_mm": 22.9
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-12,left_shoulder_roll_joint=-47",
+   "penetration_mm": 20.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=-12,left_shoulder_roll_joint=-25",
+   "penetration_mm": 23.0
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=21,left_shoulder_roll_joint=-91",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=21,left_shoulder_roll_joint=-69",
+   "penetration_mm": 23.1
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=21,left_shoulder_roll_joint=-47",
+   "penetration_mm": 22.6
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=21,left_shoulder_roll_joint=-25",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=21,left_shoulder_roll_joint=-3",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_shoulder_roll_joint=-91",
+   "penetration_mm": 21.9
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_shoulder_roll_joint=-69",
+   "penetration_mm": 23.7
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_shoulder_roll_joint=-47",
+   "penetration_mm": 23.2
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=54,left_shoulder_roll_joint=-25",
+   "penetration_mm": 16.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=87,left_shoulder_roll_joint=-91",
+   "penetration_mm": 22.3
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=87,left_shoulder_roll_joint=-69",
+   "penetration_mm": 22.5
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=87,left_shoulder_roll_joint=-47",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=87,left_shoulder_roll_joint=-25",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=120,left_shoulder_roll_joint=-91",
+   "penetration_mm": 21.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=120,left_shoulder_roll_joint=-69",
+   "penetration_mm": 22.4
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=120,left_shoulder_roll_joint=-47",
+   "penetration_mm": 22.9
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=120,left_shoulder_roll_joint=-25",
+   "penetration_mm": 9.6
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=153,left_shoulder_roll_joint=-91",
+   "penetration_mm": 23.1
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=153,left_shoulder_roll_joint=-69",
+   "penetration_mm": 22.8
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=153,left_shoulder_roll_joint=-47",
+   "penetration_mm": 23.5
+  },
+  {
+   "pose": "grid:left_shoulder_pitch_joint=153,left_shoulder_roll_joint=-25",
+   "penetration_mm": 10.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=-60",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=-42",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=-24",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=-6",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=12",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=30",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=48",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=66",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=84",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=102",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_elbow_joint=120",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=-60",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=-42",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=-24",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=-6",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=12",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=30",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=48",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=66",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=84",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=102",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_elbow_joint=120",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=-60",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=-42",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=-24",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=-6",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=12",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=30",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=48",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=66",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=84",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=102",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_elbow_joint=120",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=-60",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=-42",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=-24",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=-6",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=12",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=30",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=48",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=66",
+   "penetration_mm": 9.5
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=84",
+   "penetration_mm": 19.4
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=102",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_elbow_joint=120",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=-60",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=-42",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=-24",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=-6",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=12",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=30",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=48",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=66",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=84",
+   "penetration_mm": 20.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=102",
+   "penetration_mm": 16.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_elbow_joint=120",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=-150",
+   "penetration_mm": 23.4
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=-120",
+   "penetration_mm": 22.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=-90",
+   "penetration_mm": 23.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=-60",
+   "penetration_mm": 22.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=-30",
+   "penetration_mm": 21.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=0",
+   "penetration_mm": 21.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=30",
+   "penetration_mm": 20.4
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=60",
+   "penetration_mm": 21.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=90",
+   "penetration_mm": 21.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=120",
+   "penetration_mm": 22.5
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,left_shoulder_yaw_joint=150",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=-150",
+   "penetration_mm": 23.4
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=-120",
+   "penetration_mm": 23.5
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=-90",
+   "penetration_mm": 23.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=-60",
+   "penetration_mm": 22.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=-30",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=0",
+   "penetration_mm": 22.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=30",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=60",
+   "penetration_mm": 23.5
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=90",
+   "penetration_mm": 22.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=120",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,left_shoulder_yaw_joint=150",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=-150",
+   "penetration_mm": 20.5
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=-120",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=-90",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=-60",
+   "penetration_mm": 20.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=-30",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=0",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=30",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=60",
+   "penetration_mm": 14.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=90",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=120",
+   "penetration_mm": 12.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,left_shoulder_yaw_joint=150",
+   "penetration_mm": 20.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=-150",
+   "penetration_mm": 11.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=-120",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=-90",
+   "penetration_mm": 12.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=-60",
+   "penetration_mm": 15.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=-30",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=0",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=30",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=60",
+   "penetration_mm": 9.3
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=90",
+   "penetration_mm": 19.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=120",
+   "penetration_mm": 22.5
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,left_shoulder_yaw_joint=150",
+   "penetration_mm": 22.4
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_shoulder_yaw_joint=-120",
+   "penetration_mm": 20.4
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_shoulder_yaw_joint=-90",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_shoulder_yaw_joint=-60",
+   "penetration_mm": 17.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,left_shoulder_yaw_joint=-30",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=19,left_shoulder_yaw_joint=-90",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=-30",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=-24",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=-18",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=-12",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=-6",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=0",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=6",
+   "penetration_mm": 22.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-91,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=-30",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=-24",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=-18",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=-12",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=-6",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=0",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=6",
+   "penetration_mm": 22.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-69,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=-30",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=-24",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=-18",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=-12",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=-6",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=0",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=6",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-47,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=-30",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=-24",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=-18",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=-12",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=-6",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=0",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=6",
+   "penetration_mm": 22.7
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-25,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=-30",
+   "penetration_mm": 8.0
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=-24",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=-18",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=-12",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=-6",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=0",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=6",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=-3,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=19,waist_roll_joint=-30",
+   "penetration_mm": 19.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=19,waist_roll_joint=-24",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=19,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=19,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=19,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=19,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=41,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=41,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=41,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=41,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=63,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=63,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=63,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=63,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=85,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=85,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=85,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=85,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=107,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=107,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=107,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=107,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=129,waist_roll_joint=12",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=129,waist_roll_joint=18",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=129,waist_roll_joint=24",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_roll_joint=129,waist_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-120,left_elbow_joint=-60",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-120,left_elbow_joint=-42",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-120,left_elbow_joint=-24",
+   "penetration_mm": 20.2
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-120,left_elbow_joint=-6",
+   "penetration_mm": 9.5
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-90,left_elbow_joint=-60",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-90,left_elbow_joint=-42",
+   "penetration_mm": 11.7
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-90,left_elbow_joint=-24",
+   "penetration_mm": 11.7
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-90,left_elbow_joint=-6",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-90,left_elbow_joint=12",
+   "penetration_mm": 13.7
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-90,left_elbow_joint=30",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-90,left_elbow_joint=48",
+   "penetration_mm": 16.8
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-90,left_elbow_joint=66",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-60,left_elbow_joint=-60",
+   "penetration_mm": 21.5
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-60,left_elbow_joint=-42",
+   "penetration_mm": 8.0
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-60,left_elbow_joint=-24",
+   "penetration_mm": 12.4
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=-60,left_elbow_joint=66",
+   "penetration_mm": 14.8
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=90,left_elbow_joint=120",
+   "penetration_mm": 19.0
+  },
+  {
+   "pose": "grid:left_shoulder_yaw_joint=120,left_elbow_joint=120",
+   "penetration_mm": 16.8
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=-37,left_wrist_yaw_joint=-92",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=-37,left_wrist_yaw_joint=-74",
+   "penetration_mm": 12.7
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=-18,left_wrist_yaw_joint=-92",
+   "penetration_mm": 12.7
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=-18,left_wrist_yaw_joint=-74",
+   "penetration_mm": 13.0
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=-18,left_wrist_yaw_joint=-55",
+   "penetration_mm": 15.1
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=0,left_wrist_yaw_joint=-92",
+   "penetration_mm": 17.5
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=0,left_wrist_yaw_joint=-74",
+   "penetration_mm": 15.4
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=0,left_wrist_yaw_joint=-55",
+   "penetration_mm": 11.2
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=0,left_wrist_yaw_joint=-37",
+   "penetration_mm": 18.8
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=18,left_wrist_yaw_joint=-92",
+   "penetration_mm": 19.4
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=18,left_wrist_yaw_joint=-74",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=18,left_wrist_yaw_joint=-55",
+   "penetration_mm": 13.3
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=18,left_wrist_yaw_joint=-37",
+   "penetration_mm": 18.0
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=37,left_wrist_yaw_joint=-92",
+   "penetration_mm": 14.7
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=37,left_wrist_yaw_joint=-74",
+   "penetration_mm": 19.1
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=37,left_wrist_yaw_joint=-55",
+   "penetration_mm": 19.9
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=37,left_wrist_yaw_joint=-37",
+   "penetration_mm": 13.0
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=55,left_wrist_yaw_joint=-92",
+   "penetration_mm": 16.7
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=55,left_wrist_yaw_joint=-74",
+   "penetration_mm": 10.2
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=55,left_wrist_yaw_joint=-55",
+   "penetration_mm": 18.1
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=74,left_wrist_yaw_joint=-92",
+   "penetration_mm": 18.6
+  },
+  {
+   "pose": "grid:left_wrist_pitch_joint=74,left_wrist_yaw_joint=-74",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "grid:right_elbow_joint=-60,right_hip_pitch_joint=-145",
+   "penetration_mm": 14.6
+  },
+  {
+   "pose": "grid:right_elbow_joint=-42,right_hip_pitch_joint=-145",
+   "penetration_mm": 17.1
+  },
+  {
+   "pose": "grid:right_elbow_joint=-24,right_hip_pitch_joint=-145",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:right_elbow_joint=-6,right_hip_pitch_joint=-145",
+   "penetration_mm": 16.6
+  },
+  {
+   "pose": "grid:right_elbow_joint=-6,right_hip_pitch_joint=-114",
+   "penetration_mm": 19.6
+  },
+  {
+   "pose": "grid:right_elbow_joint=12,right_hip_pitch_joint=-145",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_elbow_joint=12,right_hip_pitch_joint=-114",
+   "penetration_mm": 9.3
+  },
+  {
+   "pose": "grid:right_elbow_joint=12,right_hip_pitch_joint=-83",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_elbow_joint=30,right_hip_pitch_joint=-145",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:right_elbow_joint=30,right_hip_pitch_joint=-114",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:right_elbow_joint=30,right_hip_pitch_joint=-83",
+   "penetration_mm": 14.8
+  },
+  {
+   "pose": "grid:right_elbow_joint=30,right_hip_pitch_joint=-52",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:right_elbow_joint=48,right_hip_pitch_joint=-145",
+   "penetration_mm": 14.0
+  },
+  {
+   "pose": "grid:right_elbow_joint=48,right_hip_pitch_joint=-114",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_elbow_joint=48,right_hip_pitch_joint=-83",
+   "penetration_mm": 18.3
+  },
+  {
+   "pose": "grid:right_elbow_joint=48,right_hip_pitch_joint=-52",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:right_elbow_joint=-60,right_wrist_pitch_joint=-92",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:right_elbow_joint=-60,right_wrist_pitch_joint=-74",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_elbow_joint=-60,right_wrist_pitch_joint=-55",
+   "penetration_mm": 11.3
+  },
+  {
+   "pose": "grid:right_elbow_joint=-60,right_wrist_pitch_joint=-37",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:right_elbow_joint=-42,right_wrist_pitch_joint=-92",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:right_elbow_joint=-42,right_wrist_pitch_joint=-74",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "grid:right_elbow_joint=-24,right_wrist_pitch_joint=-92",
+   "penetration_mm": 9.8
+  },
+  {
+   "pose": "grid:right_elbow_joint=48,right_wrist_roll_joint=45",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:right_elbow_joint=48,right_wrist_roll_joint=68",
+   "penetration_mm": 13.4
+  },
+  {
+   "pose": "grid:right_elbow_joint=66,right_wrist_roll_joint=90",
+   "penetration_mm": 11.1
+  },
+  {
+   "pose": "grid:right_elbow_joint=66,right_wrist_roll_joint=113",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-145,right_hip_roll_joint=-90",
+   "penetration_mm": 9.8
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-145,right_hip_roll_joint=-70",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-145,right_hip_roll_joint=-50",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-145,right_hip_roll_joint=-30",
+   "penetration_mm": 16.1
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-145,right_hip_roll_joint=-10",
+   "penetration_mm": 15.1
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-145,right_hip_roll_joint=10",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-145,right_hip_roll_joint=30",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-114,right_hip_roll_joint=-110",
+   "penetration_mm": 11.7
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-114,right_hip_roll_joint=-90",
+   "penetration_mm": 21.1
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-114,right_hip_roll_joint=-70",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-114,right_hip_roll_joint=-50",
+   "penetration_mm": 11.7
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-114,right_hip_roll_joint=-30",
+   "penetration_mm": 10.5
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-114,right_hip_roll_joint=-10",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-83,right_hip_roll_joint=-110",
+   "penetration_mm": 18.4
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-83,right_hip_roll_joint=-90",
+   "penetration_mm": 21.1
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-83,right_hip_roll_joint=-70",
+   "penetration_mm": 20.0
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-83,right_hip_roll_joint=-50",
+   "penetration_mm": 21.0
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-83,right_hip_roll_joint=-30",
+   "penetration_mm": 11.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-52,right_hip_roll_joint=-130",
+   "penetration_mm": 13.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-52,right_hip_roll_joint=-110",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-52,right_hip_roll_joint=-90",
+   "penetration_mm": 13.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-52,right_hip_roll_joint=-70",
+   "penetration_mm": 13.2
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-52,right_hip_roll_joint=-50",
+   "penetration_mm": 19.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-52,right_hip_roll_joint=-30",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-21,right_hip_roll_joint=-150",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-21,right_hip_roll_joint=-130",
+   "penetration_mm": 21.3
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-21,right_hip_roll_joint=-110",
+   "penetration_mm": 15.5
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-21,right_hip_roll_joint=-90",
+   "penetration_mm": 15.8
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-21,right_hip_roll_joint=-70",
+   "penetration_mm": 17.0
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-21,right_hip_roll_joint=-50",
+   "penetration_mm": 17.8
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-21,right_hip_roll_joint=-30",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=10,right_hip_roll_joint=-170",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=10,right_hip_roll_joint=-150",
+   "penetration_mm": 19.3
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=10,right_hip_roll_joint=-130",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=10,right_hip_roll_joint=-110",
+   "penetration_mm": 13.4
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=10,right_hip_roll_joint=-90",
+   "penetration_mm": 14.6
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=10,right_hip_roll_joint=-70",
+   "penetration_mm": 16.6
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=10,right_hip_roll_joint=30",
+   "penetration_mm": 18.8
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=41,right_hip_roll_joint=-170",
+   "penetration_mm": 13.4
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=41,right_hip_roll_joint=-150",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=41,right_hip_roll_joint=-130",
+   "penetration_mm": 19.4
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=41,right_hip_roll_joint=-110",
+   "penetration_mm": 20.1
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=41,right_hip_roll_joint=-90",
+   "penetration_mm": 14.4
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=72,right_hip_roll_joint=-150",
+   "penetration_mm": 19.8
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=72,right_hip_roll_joint=-130",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=72,right_hip_roll_joint=-110",
+   "penetration_mm": 14.4
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=103,right_hip_roll_joint=-150",
+   "penetration_mm": 21.3
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=103,right_hip_roll_joint=-130",
+   "penetration_mm": 20.2
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=103,right_hip_roll_joint=-110",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=134,right_hip_roll_joint=-150",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=134,right_hip_roll_joint=-130",
+   "penetration_mm": 9.3
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=134,right_hip_roll_joint=-110",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_hip_roll_joint=-130",
+   "penetration_mm": 16.3
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_hip_roll_joint=10",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_hip_roll_joint=30",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-145,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-114,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-83,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-52,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=-21,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=10,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=41,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=72,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=103,right_knee_joint=131",
+   "penetration_mm": 32.3
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=103,right_knee_joint=148",
+   "penetration_mm": 15.1
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=103,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=134,right_knee_joint=97",
+   "penetration_mm": 19.1
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=134,right_knee_joint=114",
+   "penetration_mm": 38.2
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=134,right_knee_joint=131",
+   "penetration_mm": 35.7
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=134,right_knee_joint=148",
+   "penetration_mm": 36.7
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=134,right_knee_joint=165",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_knee_joint=46",
+   "penetration_mm": 18.0
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_knee_joint=63",
+   "penetration_mm": 40.4
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_knee_joint=80",
+   "penetration_mm": 41.0
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_knee_joint=97",
+   "penetration_mm": 47.7
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_knee_joint=114",
+   "penetration_mm": 44.9
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_knee_joint=131",
+   "penetration_mm": 47.2
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_knee_joint=148",
+   "penetration_mm": 37.0
+  },
+  {
+   "pose": "grid:right_hip_pitch_joint=165,right_knee_joint=165",
+   "penetration_mm": 32.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=-158",
+   "penetration_mm": 23.5
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=-126",
+   "penetration_mm": 27.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=-95",
+   "penetration_mm": 15.8
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=-63",
+   "penetration_mm": 13.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=-32",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=0",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=32",
+   "penetration_mm": 12.3
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=63",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=95",
+   "penetration_mm": 33.0
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=126",
+   "penetration_mm": 42.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-170,right_hip_yaw_joint=158",
+   "penetration_mm": 17.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=-158",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=-126",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=-95",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=-63",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=-32",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=0",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=32",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=63",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=95",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=126",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-150,right_hip_yaw_joint=158",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=-158",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=-126",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=-95",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=-63",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=-32",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=0",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=32",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=63",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=95",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=126",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-130,right_hip_yaw_joint=158",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=-158",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=-126",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=-95",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=-63",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=-32",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=0",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=32",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=63",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=95",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=126",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-110,right_hip_yaw_joint=158",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=-158",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=-126",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=-95",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=-63",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=-32",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=0",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=32",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=63",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=95",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=126",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-90,right_hip_yaw_joint=158",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=-158",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=-126",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=-95",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=-63",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=-32",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=0",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=32",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=63",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=95",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=126",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-70,right_hip_yaw_joint=158",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=-158",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=-126",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=-95",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=-63",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=-32",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=0",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=32",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=63",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=95",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=126",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=-50,right_hip_yaw_joint=158",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=10,right_hip_yaw_joint=-63",
+   "penetration_mm": 16.1
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=10,right_hip_yaw_joint=-32",
+   "penetration_mm": 19.4
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=30,right_hip_yaw_joint=-126",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=30,right_hip_yaw_joint=-95",
+   "penetration_mm": 24.0
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=30,right_hip_yaw_joint=-63",
+   "penetration_mm": 18.3
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=30,right_hip_yaw_joint=-32",
+   "penetration_mm": 17.0
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=30,right_hip_yaw_joint=0",
+   "penetration_mm": 13.5
+  },
+  {
+   "pose": "grid:right_hip_roll_joint=30,right_hip_yaw_joint=32",
+   "penetration_mm": 18.3
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-126,right_knee_joint=165",
+   "penetration_mm": 16.7
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-95,right_knee_joint=97",
+   "penetration_mm": 18.4
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-95,right_knee_joint=114",
+   "penetration_mm": 27.3
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-95,right_knee_joint=131",
+   "penetration_mm": 19.0
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-95,right_knee_joint=148",
+   "penetration_mm": 9.2
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-95,right_knee_joint=165",
+   "penetration_mm": 16.2
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-63,right_knee_joint=29",
+   "penetration_mm": 19.5
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-63,right_knee_joint=46",
+   "penetration_mm": 19.7
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-63,right_knee_joint=63",
+   "penetration_mm": 19.4
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-63,right_knee_joint=80",
+   "penetration_mm": 23.7
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-63,right_knee_joint=97",
+   "penetration_mm": 28.4
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-63,right_knee_joint=148",
+   "penetration_mm": 8.0
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-63,right_knee_joint=165",
+   "penetration_mm": 9.5
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=-32,right_knee_joint=165",
+   "penetration_mm": 13.5
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=0,right_knee_joint=165",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=32,right_knee_joint=165",
+   "penetration_mm": 9.9
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=95,right_knee_joint=165",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "grid:right_hip_yaw_joint=126,right_knee_joint=165",
+   "penetration_mm": 15.3
+  },
+  {
+   "pose": "grid:right_knee_joint=165,right_ankle_pitch_joint=-10",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:right_knee_joint=165,right_ankle_pitch_joint=-2",
+   "penetration_mm": 15.8
+  },
+  {
+   "pose": "grid:right_knee_joint=165,right_ankle_pitch_joint=6",
+   "penetration_mm": 19.6
+  },
+  {
+   "pose": "grid:right_knee_joint=165,right_ankle_pitch_joint=14",
+   "penetration_mm": 20.9
+  },
+  {
+   "pose": "grid:right_knee_joint=165,right_ankle_pitch_joint=22",
+   "penetration_mm": 21.5
+  },
+  {
+   "pose": "grid:right_knee_joint=165,right_ankle_pitch_joint=30",
+   "penetration_mm": 21.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=-60",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=-42",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=-24",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=-6",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=12",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=30",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=48",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=66",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=84",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=102",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_elbow_joint=120",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_elbow_joint=-60",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_elbow_joint=-42",
+   "penetration_mm": 16.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_elbow_joint=-24",
+   "penetration_mm": 16.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_elbow_joint=-6",
+   "penetration_mm": 16.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_elbow_joint=12",
+   "penetration_mm": 16.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-111,right_elbow_joint=-60",
+   "penetration_mm": 13.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-111,right_elbow_joint=-42",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-111,right_elbow_joint=-24",
+   "penetration_mm": 12.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-78,right_elbow_joint=-60",
+   "penetration_mm": 19.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-78,right_elbow_joint=-42",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=21,right_elbow_joint=30",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=54,right_elbow_joint=-60",
+   "penetration_mm": 14.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=54,right_elbow_joint=-42",
+   "penetration_mm": 18.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=87,right_elbow_joint=-60",
+   "penetration_mm": 16.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=87,right_elbow_joint=-42",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=-145",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=-114",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=-83",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=-52",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=-21",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=10",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=41",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=72",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=103",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=134",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_hip_pitch_joint=165",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-78,right_hip_pitch_joint=-145",
+   "penetration_mm": 11.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-45,right_hip_pitch_joint=-145",
+   "penetration_mm": 13.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-45,right_hip_pitch_joint=-114",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-12,right_hip_pitch_joint=-145",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-12,right_hip_pitch_joint=-114",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=54,right_hip_pitch_joint=134",
+   "penetration_mm": 15.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=54,right_hip_pitch_joint=165",
+   "penetration_mm": 14.2
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=87,right_hip_pitch_joint=134",
+   "penetration_mm": 21.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=87,right_hip_pitch_joint=165",
+   "penetration_mm": 29.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=120,right_hip_pitch_joint=165",
+   "penetration_mm": 24.9
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=153,right_hip_pitch_joint=165",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_shoulder_roll_joint=-19",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_shoulder_roll_joint=3",
+   "penetration_mm": 15.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_shoulder_roll_joint=25",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_shoulder_roll_joint=47",
+   "penetration_mm": 25.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-177,right_shoulder_roll_joint=91",
+   "penetration_mm": 27.1
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_shoulder_roll_joint=25",
+   "penetration_mm": 16.3
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_shoulder_roll_joint=47",
+   "penetration_mm": 28.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-144,right_shoulder_roll_joint=91",
+   "penetration_mm": 27.7
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-111,right_shoulder_roll_joint=47",
+   "penetration_mm": 27.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-111,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-111,right_shoulder_roll_joint=91",
+   "penetration_mm": 27.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-78,right_shoulder_roll_joint=25",
+   "penetration_mm": 10.7
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-78,right_shoulder_roll_joint=47",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-78,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.5
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-78,right_shoulder_roll_joint=91",
+   "penetration_mm": 26.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-45,right_shoulder_roll_joint=25",
+   "penetration_mm": 20.3
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-45,right_shoulder_roll_joint=47",
+   "penetration_mm": 29.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-45,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-45,right_shoulder_roll_joint=91",
+   "penetration_mm": 27.9
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-12,right_shoulder_roll_joint=25",
+   "penetration_mm": 26.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-12,right_shoulder_roll_joint=47",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-12,right_shoulder_roll_joint=69",
+   "penetration_mm": 29.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=-12,right_shoulder_roll_joint=91",
+   "penetration_mm": 26.9
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=21,right_shoulder_roll_joint=3",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=21,right_shoulder_roll_joint=25",
+   "penetration_mm": 18.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=21,right_shoulder_roll_joint=47",
+   "penetration_mm": 23.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=21,right_shoulder_roll_joint=69",
+   "penetration_mm": 28.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=21,right_shoulder_roll_joint=91",
+   "penetration_mm": 26.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=54,right_shoulder_roll_joint=25",
+   "penetration_mm": 17.2
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=54,right_shoulder_roll_joint=47",
+   "penetration_mm": 29.7
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=54,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=54,right_shoulder_roll_joint=91",
+   "penetration_mm": 27.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=87,right_shoulder_roll_joint=25",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=87,right_shoulder_roll_joint=47",
+   "penetration_mm": 29.9
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=87,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=87,right_shoulder_roll_joint=91",
+   "penetration_mm": 26.6
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=120,right_shoulder_roll_joint=25",
+   "penetration_mm": 11.3
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=120,right_shoulder_roll_joint=47",
+   "penetration_mm": 28.2
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=120,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=120,right_shoulder_roll_joint=91",
+   "penetration_mm": 26.7
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=153,right_shoulder_roll_joint=25",
+   "penetration_mm": 11.4
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=153,right_shoulder_roll_joint=47",
+   "penetration_mm": 26.8
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=153,right_shoulder_roll_joint=69",
+   "penetration_mm": 25.7
+  },
+  {
+   "pose": "grid:right_shoulder_pitch_joint=153,right_shoulder_roll_joint=91",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=-60",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=-42",
+   "penetration_mm": 11.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=-24",
+   "penetration_mm": 10.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=-6",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=12",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=30",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=48",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=66",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=84",
+   "penetration_mm": 19.4
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=102",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_elbow_joint=120",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=-60",
+   "penetration_mm": 25.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=-42",
+   "penetration_mm": 25.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=-24",
+   "penetration_mm": 25.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=-6",
+   "penetration_mm": 25.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=12",
+   "penetration_mm": 25.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=30",
+   "penetration_mm": 25.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=48",
+   "penetration_mm": 25.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=66",
+   "penetration_mm": 14.4
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=84",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=102",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_elbow_joint=120",
+   "penetration_mm": 25.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=-60",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=-42",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=-24",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=-6",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=12",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=30",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=48",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=66",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=84",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=102",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_elbow_joint=120",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=-60",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=-42",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=-24",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=-6",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=12",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=30",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=48",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=66",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=84",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=102",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_elbow_joint=120",
+   "penetration_mm": 29.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=-60",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=-42",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=-24",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=-6",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=12",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=30",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=48",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=66",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=84",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=102",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_elbow_joint=120",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=-19,right_shoulder_yaw_joint=90",
+   "penetration_mm": 13.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_shoulder_yaw_joint=0",
+   "penetration_mm": 13.1
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_shoulder_yaw_joint=30",
+   "penetration_mm": 10.7
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_shoulder_yaw_joint=60",
+   "penetration_mm": 20.1
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_shoulder_yaw_joint=90",
+   "penetration_mm": 17.1
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=3,right_shoulder_yaw_joint=120",
+   "penetration_mm": 20.1
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=-150",
+   "penetration_mm": 26.9
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=-120",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=-90",
+   "penetration_mm": 19.7
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=-60",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=-30",
+   "penetration_mm": 14.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=0",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=30",
+   "penetration_mm": 9.4
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=60",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=90",
+   "penetration_mm": 15.9
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=120",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=25,right_shoulder_yaw_joint=150",
+   "penetration_mm": 10.7
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=-150",
+   "penetration_mm": 12.0
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=-120",
+   "penetration_mm": 9.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=-90",
+   "penetration_mm": 11.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=-60",
+   "penetration_mm": 13.1
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=-30",
+   "penetration_mm": 13.6
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=0",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=30",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=60",
+   "penetration_mm": 11.4
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=90",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=120",
+   "penetration_mm": 11.7
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=47,right_shoulder_yaw_joint=150",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=-150",
+   "penetration_mm": 28.1
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=-120",
+   "penetration_mm": 27.7
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=-90",
+   "penetration_mm": 28.8
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=-60",
+   "penetration_mm": 29.4
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=-30",
+   "penetration_mm": 30.2
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=0",
+   "penetration_mm": 29.9
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=30",
+   "penetration_mm": 29.4
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=60",
+   "penetration_mm": 28.8
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=90",
+   "penetration_mm": 28.3
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=120",
+   "penetration_mm": 28.4
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=69,right_shoulder_yaw_joint=150",
+   "penetration_mm": 29.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=-150",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=-120",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=-90",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=-60",
+   "penetration_mm": 26.8
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=-30",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=0",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=30",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=60",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=90",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=120",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_roll_joint=91,right_shoulder_yaw_joint=150",
+   "penetration_mm": 26.5
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=-120,right_elbow_joint=102",
+   "penetration_mm": 11.1
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=-120,right_elbow_joint=120",
+   "penetration_mm": 19.1
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=-90,right_elbow_joint=120",
+   "penetration_mm": 15.5
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=60,right_elbow_joint=-60",
+   "penetration_mm": 20.9
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=60,right_elbow_joint=-42",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=60,right_elbow_joint=-24",
+   "penetration_mm": 10.9
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=60,right_elbow_joint=48",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=60,right_elbow_joint=66",
+   "penetration_mm": 12.2
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=90,right_elbow_joint=-60",
+   "penetration_mm": 9.7
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=90,right_elbow_joint=-42",
+   "penetration_mm": 13.4
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=90,right_elbow_joint=-24",
+   "penetration_mm": 12.1
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=90,right_elbow_joint=-6",
+   "penetration_mm": 21.3
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=90,right_elbow_joint=12",
+   "penetration_mm": 21.6
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=90,right_elbow_joint=30",
+   "penetration_mm": 14.0
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=90,right_elbow_joint=48",
+   "penetration_mm": 12.7
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=90,right_elbow_joint=66",
+   "penetration_mm": 17.8
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=120,right_elbow_joint=-60",
+   "penetration_mm": 20.6
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=120,right_elbow_joint=-42",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=120,right_elbow_joint=-24",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:right_shoulder_yaw_joint=120,right_elbow_joint=-6",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-92,right_wrist_yaw_joint=74",
+   "penetration_mm": 12.7
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-92,right_wrist_yaw_joint=92",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-74,right_wrist_yaw_joint=74",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-74,right_wrist_yaw_joint=92",
+   "penetration_mm": 18.2
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-55,right_wrist_yaw_joint=55",
+   "penetration_mm": 16.5
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-55,right_wrist_yaw_joint=74",
+   "penetration_mm": 13.1
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-55,right_wrist_yaw_joint=92",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-37,right_wrist_yaw_joint=37",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-37,right_wrist_yaw_joint=55",
+   "penetration_mm": 14.2
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-37,right_wrist_yaw_joint=74",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-37,right_wrist_yaw_joint=92",
+   "penetration_mm": 16.5
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-18,right_wrist_yaw_joint=18",
+   "penetration_mm": 14.9
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-18,right_wrist_yaw_joint=37",
+   "penetration_mm": 16.8
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-18,right_wrist_yaw_joint=55",
+   "penetration_mm": 18.2
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-18,right_wrist_yaw_joint=74",
+   "penetration_mm": 16.8
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=-18,right_wrist_yaw_joint=92",
+   "penetration_mm": 17.3
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=0,right_wrist_yaw_joint=18",
+   "penetration_mm": 15.9
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=0,right_wrist_yaw_joint=37",
+   "penetration_mm": 16.0
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=0,right_wrist_yaw_joint=55",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=0,right_wrist_yaw_joint=74",
+   "penetration_mm": 16.6
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=0,right_wrist_yaw_joint=92",
+   "penetration_mm": 17.6
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=18,right_wrist_yaw_joint=37",
+   "penetration_mm": 15.4
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=18,right_wrist_yaw_joint=55",
+   "penetration_mm": 11.0
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=18,right_wrist_yaw_joint=74",
+   "penetration_mm": 17.3
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=18,right_wrist_yaw_joint=92",
+   "penetration_mm": 11.7
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=37,right_wrist_yaw_joint=55",
+   "penetration_mm": 12.5
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=37,right_wrist_yaw_joint=74",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=37,right_wrist_yaw_joint=92",
+   "penetration_mm": 14.2
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=55,right_wrist_yaw_joint=74",
+   "penetration_mm": 13.3
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=55,right_wrist_yaw_joint=92",
+   "penetration_mm": 17.9
+  },
+  {
+   "pose": "grid:right_wrist_pitch_joint=74,right_wrist_yaw_joint=92",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-30,left_hip_pitch_joint=-114",
+   "penetration_mm": 8.9
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-30,left_hip_pitch_joint=165",
+   "penetration_mm": 23.6
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-24,left_hip_pitch_joint=-114",
+   "penetration_mm": 9.3
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-24,left_hip_pitch_joint=165",
+   "penetration_mm": 25.1
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-18,left_hip_pitch_joint=-114",
+   "penetration_mm": 8.0
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-18,left_hip_pitch_joint=165",
+   "penetration_mm": 24.6
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-12,left_hip_pitch_joint=-114",
+   "penetration_mm": 8.3
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-12,left_hip_pitch_joint=-83",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-12,left_hip_pitch_joint=165",
+   "penetration_mm": 21.6
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-6,left_hip_pitch_joint=-114",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:waist_pitch_joint=-6,left_hip_pitch_joint=165",
+   "penetration_mm": 14.0
+  },
+  {
+   "pose": "grid:waist_pitch_joint=0,left_hip_pitch_joint=-83",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_pitch_joint=0,left_hip_pitch_joint=165",
+   "penetration_mm": 8.0
+  },
+  {
+   "pose": "grid:waist_pitch_joint=6,left_hip_pitch_joint=-145",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_pitch_joint=6,left_hip_pitch_joint=-83",
+   "penetration_mm": 9.4
+  },
+  {
+   "pose": "grid:waist_pitch_joint=12,left_hip_pitch_joint=-145",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "grid:waist_pitch_joint=12,left_hip_pitch_joint=-83",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "grid:waist_pitch_joint=18,left_hip_pitch_joint=-145",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_pitch_joint=18,left_hip_pitch_joint=-83",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:waist_pitch_joint=24,left_hip_pitch_joint=-145",
+   "penetration_mm": 9.6
+  },
+  {
+   "pose": "grid:waist_pitch_joint=30,left_hip_pitch_joint=-145",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=-30",
+   "penetration_mm": 19.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=-10",
+   "penetration_mm": 19.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=10",
+   "penetration_mm": 19.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=30",
+   "penetration_mm": 18.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=50",
+   "penetration_mm": 20.7
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=70",
+   "penetration_mm": 21.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=90",
+   "penetration_mm": 13.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=110",
+   "penetration_mm": 14.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=130",
+   "penetration_mm": 10.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=150",
+   "penetration_mm": 16.7
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,left_hip_roll_joint=170",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=-30",
+   "penetration_mm": 12.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=-10",
+   "penetration_mm": 14.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=10",
+   "penetration_mm": 15.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=30",
+   "penetration_mm": 15.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=50",
+   "penetration_mm": 17.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=70",
+   "penetration_mm": 18.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=90",
+   "penetration_mm": 20.7
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=110",
+   "penetration_mm": 14.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=130",
+   "penetration_mm": 15.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=150",
+   "penetration_mm": 15.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,left_hip_roll_joint=170",
+   "penetration_mm": 14.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=-10",
+   "penetration_mm": 8.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=10",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=30",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=50",
+   "penetration_mm": 8.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=70",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=90",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=110",
+   "penetration_mm": 19.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=130",
+   "penetration_mm": 15.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=150",
+   "penetration_mm": 13.7
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,left_hip_roll_joint=170",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,left_hip_roll_joint=90",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,left_hip_roll_joint=110",
+   "penetration_mm": 15.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,left_hip_roll_joint=130",
+   "penetration_mm": 11.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,left_hip_roll_joint=150",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,left_hip_roll_joint=170",
+   "penetration_mm": 10.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=-6,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=-6,left_hip_roll_joint=110",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=-6,left_hip_roll_joint=130",
+   "penetration_mm": 15.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=-6,left_hip_roll_joint=150",
+   "penetration_mm": 14.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=-6,left_hip_roll_joint=170",
+   "penetration_mm": 12.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=0,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=0,left_hip_roll_joint=130",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=0,left_hip_roll_joint=150",
+   "penetration_mm": 10.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=0,left_hip_roll_joint=170",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=6,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=6,left_hip_roll_joint=150",
+   "penetration_mm": 8.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=-10",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=10",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=50",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=70",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=90",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=110",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=130",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=150",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,left_hip_roll_joint=170",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=-10",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=10",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=30",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=50",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=70",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=90",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=110",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=130",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=150",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,left_hip_roll_joint=170",
+   "penetration_mm": 20.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=-10",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=10",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=30",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=50",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=70",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=90",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=110",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=130",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=150",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,left_hip_roll_joint=170",
+   "penetration_mm": 8.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=-30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=-10",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=10",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=30",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=50",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=70",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=90",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=110",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=130",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=150",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,left_hip_roll_joint=170",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,waist_pitch_joint=0",
+   "penetration_mm": 10.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,waist_pitch_joint=6",
+   "penetration_mm": 18.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,waist_pitch_joint=12",
+   "penetration_mm": 20.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,waist_pitch_joint=18",
+   "penetration_mm": 17.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,waist_pitch_joint=24",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=-30,waist_pitch_joint=30",
+   "penetration_mm": 19.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,waist_pitch_joint=6",
+   "penetration_mm": 12.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,waist_pitch_joint=12",
+   "penetration_mm": 18.7
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,waist_pitch_joint=18",
+   "penetration_mm": 21.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,waist_pitch_joint=24",
+   "penetration_mm": 14.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=-24,waist_pitch_joint=30",
+   "penetration_mm": 17.7
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,waist_pitch_joint=12",
+   "penetration_mm": 13.3
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,waist_pitch_joint=18",
+   "penetration_mm": 20.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,waist_pitch_joint=24",
+   "penetration_mm": 16.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=-18,waist_pitch_joint=30",
+   "penetration_mm": 16.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,waist_pitch_joint=12",
+   "penetration_mm": 8.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,waist_pitch_joint=18",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,waist_pitch_joint=24",
+   "penetration_mm": 20.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=-12,waist_pitch_joint=30",
+   "penetration_mm": 12.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=-6,waist_pitch_joint=24",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=-6,waist_pitch_joint=30",
+   "penetration_mm": 13.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,waist_pitch_joint=6",
+   "penetration_mm": 9.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,waist_pitch_joint=12",
+   "penetration_mm": 13.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,waist_pitch_joint=18",
+   "penetration_mm": 13.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,waist_pitch_joint=24",
+   "penetration_mm": 14.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=12,waist_pitch_joint=30",
+   "penetration_mm": 17.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,waist_pitch_joint=0",
+   "penetration_mm": 16.4
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,waist_pitch_joint=6",
+   "penetration_mm": 19.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,waist_pitch_joint=12",
+   "penetration_mm": 12.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,waist_pitch_joint=18",
+   "penetration_mm": 20.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,waist_pitch_joint=24",
+   "penetration_mm": 17.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=18,waist_pitch_joint=30",
+   "penetration_mm": 19.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,waist_pitch_joint=-12",
+   "penetration_mm": 9.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,waist_pitch_joint=-6",
+   "penetration_mm": 16.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,waist_pitch_joint=0",
+   "penetration_mm": 21.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,waist_pitch_joint=6",
+   "penetration_mm": 19.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,waist_pitch_joint=12",
+   "penetration_mm": 14.5
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,waist_pitch_joint=18",
+   "penetration_mm": 20.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,waist_pitch_joint=24",
+   "penetration_mm": 18.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=24,waist_pitch_joint=30",
+   "penetration_mm": 17.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=-18",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=-12",
+   "penetration_mm": 14.6
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=-6",
+   "penetration_mm": 21.1
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=0",
+   "penetration_mm": 19.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=6",
+   "penetration_mm": 14.9
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=12",
+   "penetration_mm": 15.8
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=18",
+   "penetration_mm": 21.2
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=24",
+   "penetration_mm": 9.0
+  },
+  {
+   "pose": "grid:waist_roll_joint=30,waist_pitch_joint=30",
+   "penetration_mm": 9.4
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-150,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-120,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-90,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-60,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-30,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=0,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=30,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=60,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=90,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=120,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=150,left_shoulder_pitch_joint=-177",
+   "penetration_mm": 10.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-150,waist_roll_joint=-30",
+   "penetration_mm": 20.9
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-150,waist_roll_joint=-24",
+   "penetration_mm": 19.8
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-150,waist_roll_joint=-18",
+   "penetration_mm": 14.3
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-120,waist_roll_joint=-30",
+   "penetration_mm": 15.6
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-120,waist_roll_joint=-24",
+   "penetration_mm": 18.2
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-120,waist_roll_joint=-18",
+   "penetration_mm": 15.6
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-90,waist_roll_joint=-30",
+   "penetration_mm": 8.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-90,waist_roll_joint=-24",
+   "penetration_mm": 19.0
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-30,waist_roll_joint=18",
+   "penetration_mm": 15.7
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-30,waist_roll_joint=24",
+   "penetration_mm": 21.5
+  },
+  {
+   "pose": "grid:waist_yaw_joint=-30,waist_roll_joint=30",
+   "penetration_mm": 20.7
+  },
+  {
+   "pose": "grid:waist_yaw_joint=0,waist_roll_joint=-30",
+   "penetration_mm": 21.4
+  },
+  {
+   "pose": "grid:waist_yaw_joint=0,waist_roll_joint=-24",
+   "penetration_mm": 16.3
+  },
+  {
+   "pose": "grid:waist_yaw_joint=0,waist_roll_joint=-18",
+   "penetration_mm": 8.6
+  },
+  {
+   "pose": "grid:waist_yaw_joint=0,waist_roll_joint=12",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "grid:waist_yaw_joint=0,waist_roll_joint=18",
+   "penetration_mm": 19.7
+  },
+  {
+   "pose": "grid:waist_yaw_joint=0,waist_roll_joint=24",
+   "penetration_mm": 19.6
+  },
+  {
+   "pose": "grid:waist_yaw_joint=0,waist_roll_joint=30",
+   "penetration_mm": 8.4
+  },
+  {
+   "pose": "grid:waist_yaw_joint=30,waist_roll_joint=-30",
+   "penetration_mm": 19.5
+  },
+  {
+   "pose": "grid:waist_yaw_joint=30,waist_roll_joint=-24",
+   "penetration_mm": 20.1
+  },
+  {
+   "pose": "grid:waist_yaw_joint=30,waist_roll_joint=-18",
+   "penetration_mm": 16.1
+  },
+  {
+   "pose": "grid:waist_yaw_joint=60,waist_roll_joint=-30",
+   "penetration_mm": 12.6
+  },
+  {
+   "pose": "grid:waist_yaw_joint=60,waist_roll_joint=-24",
+   "penetration_mm": 8.7
+  },
+  {
+   "pose": "grid:waist_yaw_joint=90,waist_roll_joint=24",
+   "penetration_mm": 10.6
+  },
+  {
+   "pose": "grid:waist_yaw_joint=90,waist_roll_joint=30",
+   "penetration_mm": 16.9
+  },
+  {
+   "pose": "grid:waist_yaw_joint=120,waist_roll_joint=18",
+   "penetration_mm": 9.2
+  },
+  {
+   "pose": "grid:waist_yaw_joint=120,waist_roll_joint=24",
+   "penetration_mm": 17.4
+  },
+  {
+   "pose": "grid:waist_yaw_joint=120,waist_roll_joint=30",
+   "penetration_mm": 11.1
+  },
+  {
+   "pose": "grid:waist_yaw_joint=150,waist_roll_joint=18",
+   "penetration_mm": 19.3
+  },
+  {
+   "pose": "grid:waist_yaw_joint=150,waist_roll_joint=24",
+   "penetration_mm": 18.5
+  },
+  {
+   "pose": "grid:waist_yaw_joint=150,waist_roll_joint=30",
+   "penetration_mm": 16.0
+  }
+ ],
+ "canon": [
+  {
+   "pose": "canon:crouch",
+   "penetration_mm": 10.4
+  },
+  {
+   "pose": "canon:knees_together",
+   "penetration_mm": 21.9
+  },
+  {
+   "pose": "canon:wide_stance",
+   "penetration_mm": 10.7
+  },
+  {
+   "pose": "canon:arms_crossed",
+   "penetration_mm": 23.9
+  },
+  {
+   "pose": "canon:arms_down_tight",
+   "penetration_mm": 9.9
+  },
+  {
+   "pose": "canon:arms_up",
+   "penetration_mm": 20.7
+  },
+  {
+   "pose": "canon:waist_bend_side",
+   "penetration_mm": 10.1
+  },
+  {
+   "pose": "canon:elbow_to_hip",
+   "penetration_mm": 23.4
+  },
+  {
+   "pose": "canon:reach_across",
+   "penetration_mm": 23.2
+  }
+ ]
+}

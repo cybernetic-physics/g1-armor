@@ -1,0 +1,361 @@
+[
+ {
+  "id": "TF-01",
+  "name": "torso_front",
+  "link": "torso_link",
+  "side": "C",
+  "t": 3.175,
+  "box": [
+   0.0,
+   -0.12,
+   0.08,
+   0.2,
+   0.12,
+   0.3
+  ],
+  "setback": 0.005,
+  "status": "ok",
+  "region_area_cm2": 35.6,
+  "n_pieces": 1,
+  "dropped_tiny_pieces": [],
+  "pieces": [
+   {
+    "id": "TF-01",
+    "area3d_cm2": 28.39,
+    "area2d_cm2": 28.39,
+    "flat_bbox_mm": [
+     92.4,
+     55.4
+    ],
+    "max_stretch_pct": 0.65,
+    "max_compress_pct": 0.23,
+    "rms_log_stretch": 0.0009,
+    "max_angular_deg": 0.43,
+    "edge_elong_max_pct": 0.52,
+    "edge_elong_min_pct": -0.17,
+    "stretch_class": "zero",
+    "refit_dev_max_mm": 0.5,
+    "refit_dev_mean_mm": 0.14,
+    "refit_boundary_len_ratio": 1.0012,
+    "foam_volume_cm3": 9.18,
+    "solid_watertight": true,
+    "mass_g_at_density": {
+     "120": 1.1,
+     "180": 1.7,
+     "250": 2.3
+    }
+   }
+  ]
+ },
+ {
+  "id": "LFA-01",
+  "name": "left_forearm_outer",
+  "link": "left_elbow_link",
+  "side": "L",
+  "t": 3.175,
+  "box": [
+   -0.05,
+   -0.2,
+   -0.2,
+   0.2,
+   0.2,
+   0.2
+  ],
+  "setback": 0.005,
+  "status": "ok",
+  "region_area_cm2": 56.4,
+  "n_pieces": 2,
+  "dropped_tiny_pieces": [
+   6.4,
+   7.9
+  ],
+  "pieces": [
+   {
+    "id": "LFA-01a",
+    "area3d_cm2": 22.01,
+    "area2d_cm2": 22.01,
+    "flat_bbox_mm": [
+     82.7,
+     49.3
+    ],
+    "max_stretch_pct": 2.32,
+    "max_compress_pct": 1.61,
+    "rms_log_stretch": 0.0015,
+    "max_angular_deg": 1.54,
+    "edge_elong_max_pct": 1.15,
+    "edge_elong_min_pct": -0.55,
+    "stretch_class": "minor",
+    "refit_dev_max_mm": 1.08,
+    "refit_dev_mean_mm": 0.25,
+    "refit_boundary_len_ratio": 1.0017,
+    "foam_volume_cm3": 7.22,
+    "solid_watertight": true,
+    "mass_g_at_density": {
+     "120": 0.9,
+     "180": 1.3,
+     "250": 1.8
+    }
+   },
+   {
+    "id": "LFA-01b",
+    "area3d_cm2": 8.38,
+    "area2d_cm2": 8.38,
+    "flat_bbox_mm": [
+     49.8,
+     33.4
+    ],
+    "max_stretch_pct": 5.54,
+    "max_compress_pct": 7.61,
+    "rms_log_stretch": 0.0091,
+    "max_angular_deg": 6.52,
+    "edge_elong_max_pct": 4.29,
+    "edge_elong_min_pct": -4.62,
+    "stretch_class": "moderate",
+    "refit_dev_max_mm": 2.49,
+    "refit_dev_mean_mm": 0.49,
+    "refit_boundary_len_ratio": 1.0003,
+    "foam_volume_cm3": 2.8,
+    "solid_watertight": false,
+    "mass_g_at_density": {
+     "120": 0.3,
+     "180": 0.5,
+     "250": 0.7
+    }
+   }
+  ]
+ },
+ {
+  "id": "LKN-01",
+  "name": "left_knee_outer",
+  "link": "left_knee_link",
+  "side": "L",
+  "t": 6.35,
+  "box": [
+   -0.2,
+   -0.2,
+   -0.4,
+   0.2,
+   0.2,
+   0.05
+  ],
+  "setback": 0.005,
+  "status": "ok",
+  "region_area_cm2": 542.4,
+  "n_pieces": 8,
+  "dropped_tiny_pieces": [
+   6.6,
+   6.7,
+   6.3
+  ],
+  "pieces": [
+   {
+    "id": "LKN-01a",
+    "area3d_cm2": 105.37,
+    "area2d_cm2": 105.37,
+    "flat_bbox_mm": [
+     182.2,
+     85.3
+    ],
+    "max_stretch_pct": 0.56,
+    "max_compress_pct": 0.6,
+    "rms_log_stretch": 0.0005,
+    "max_angular_deg": 0.46,
+    "edge_elong_max_pct": 0.4,
+    "edge_elong_min_pct": -0.48,
+    "stretch_class": "zero",
+    "refit_dev_max_mm": 1.24,
+    "refit_dev_mean_mm": 0.28,
+    "refit_boundary_len_ratio": 1.0003,
+    "foam_volume_cm3": 68.35,
+    "solid_watertight": false,
+    "mass_g_at_density": {
+     "120": 8.2,
+     "180": 12.3,
+     "250": 17.1
+    }
+   },
+   {
+    "id": "LKN-01b",
+    "area3d_cm2": 18.1,
+    "area2d_cm2": 18.1,
+    "flat_bbox_mm": [
+     187.1,
+     23.4
+    ],
+    "max_stretch_pct": 5.6,
+    "max_compress_pct": 4.2,
+    "rms_log_stretch": 0.0043,
+    "max_angular_deg": 5.02,
+    "edge_elong_max_pct": 5.26,
+    "edge_elong_min_pct": -2.43,
+    "stretch_class": "moderate",
+    "refit_dev_max_mm": 2.44,
+    "refit_dev_mean_mm": 0.55,
+    "refit_boundary_len_ratio": 1.0006,
+    "foam_volume_cm3": 12.92,
+    "solid_watertight": false,
+    "mass_g_at_density": {
+     "120": 1.5,
+     "180": 2.3,
+     "250": 3.2
+    }
+   },
+   {
+    "id": "LKN-01c",
+    "area3d_cm2": 30.45,
+    "area2d_cm2": 30.45,
+    "flat_bbox_mm": [
+     99.0,
+     62.3
+    ],
+    "max_stretch_pct": 0.86,
+    "max_compress_pct": 1.69,
+    "rms_log_stretch": 0.0015,
+    "max_angular_deg": 1.28,
+    "edge_elong_max_pct": 0.7,
+    "edge_elong_min_pct": -1.44,
+    "stretch_class": "minor",
+    "refit_dev_max_mm": 2.51,
+    "refit_dev_mean_mm": 0.34,
+    "refit_boundary_len_ratio": 0.9985,
+    "foam_volume_cm3": 19.96,
+    "solid_watertight": false,
+    "mass_g_at_density": {
+     "120": 2.4,
+     "180": 3.6,
+     "250": 5.0
+    }
+   },
+   {
+    "id": "LKN-01d",
+    "area3d_cm2": 53.95,
+    "area2d_cm2": 53.95,
+    "flat_bbox_mm": [
+     100.4,
+     72.5
+    ],
+    "max_stretch_pct": 5.52,
+    "max_compress_pct": 5.96,
+    "rms_log_stretch": 0.0069,
+    "max_angular_deg": 6.26,
+    "edge_elong_max_pct": 5.42,
+    "edge_elong_min_pct": -4.88,
+    "stretch_class": "moderate",
+    "refit_dev_max_mm": 5.37,
+    "refit_dev_mean_mm": 0.95,
+    "refit_boundary_len_ratio": 0.999,
+    "foam_volume_cm3": 35.26,
+    "solid_watertight": false,
+    "mass_g_at_density": {
+     "120": 4.2,
+     "180": 6.3,
+     "250": 8.8
+    }
+   },
+   {
+    "id": "LKN-01e",
+    "area3d_cm2": 105.3,
+    "area2d_cm2": 105.3,
+    "flat_bbox_mm": [
+     218.4,
+     86.9
+    ],
+    "max_stretch_pct": 2.65,
+    "max_compress_pct": 3.97,
+    "rms_log_stretch": 0.0025,
+    "max_angular_deg": 3.15,
+    "edge_elong_max_pct": 1.59,
+    "edge_elong_min_pct": -3.52,
+    "stretch_class": "minor",
+    "refit_dev_max_mm": 2.16,
+    "refit_dev_mean_mm": 0.59,
+    "refit_boundary_len_ratio": 1.0023,
+    "foam_volume_cm3": 71.85,
+    "solid_watertight": true,
+    "mass_g_at_density": {
+     "120": 8.6,
+     "180": 12.9,
+     "250": 18.0
+    }
+   },
+   {
+    "id": "LKN-01f",
+    "area3d_cm2": 148.12,
+    "area2d_cm2": 148.12,
+    "flat_bbox_mm": [
+     263.2,
+     86.5
+    ],
+    "max_stretch_pct": 0.84,
+    "max_compress_pct": 1.21,
+    "rms_log_stretch": 0.0005,
+    "max_angular_deg": 1.0,
+    "edge_elong_max_pct": 0.49,
+    "edge_elong_min_pct": -0.89,
+    "stretch_class": "minor",
+    "refit_dev_max_mm": 2.14,
+    "refit_dev_mean_mm": 0.38,
+    "refit_boundary_len_ratio": 1.0001,
+    "foam_volume_cm3": 95.73,
+    "solid_watertight": false,
+    "mass_g_at_density": {
+     "120": 11.5,
+     "180": 17.2,
+     "250": 23.9
+    }
+   },
+   {
+    "id": "LKN-01g",
+    "area3d_cm2": 11.11,
+    "area2d_cm2": 11.11,
+    "flat_bbox_mm": [
+     141.8,
+     20.9
+    ],
+    "max_stretch_pct": 0.87,
+    "max_compress_pct": 1.08,
+    "rms_log_stretch": 0.0013,
+    "max_angular_deg": 0.91,
+    "edge_elong_max_pct": 0.48,
+    "edge_elong_min_pct": -0.45,
+    "stretch_class": "minor",
+    "refit_dev_max_mm": 0.7,
+    "refit_dev_mean_mm": 0.24,
+    "refit_boundary_len_ratio": 1.0005,
+    "foam_volume_cm3": 8.23,
+    "solid_watertight": true,
+    "mass_g_at_density": {
+     "120": 1.0,
+     "180": 1.5,
+     "250": 2.1
+    }
+   },
+   {
+    "id": "LKN-01h",
+    "area3d_cm2": 11.61,
+    "area2d_cm2": 11.61,
+    "flat_bbox_mm": [
+     214.6,
+     24.4
+    ],
+    "max_stretch_pct": 2.29,
+    "max_compress_pct": 2.66,
+    "rms_log_stretch": 0.0038,
+    "max_angular_deg": 2.5,
+    "edge_elong_max_pct": 1.57,
+    "edge_elong_min_pct": -2.66,
+    "stretch_class": "minor",
+    "refit_dev_max_mm": 2.64,
+    "refit_dev_mean_mm": 0.47,
+    "refit_boundary_len_ratio": 0.9999,
+    "foam_volume_cm3": 8.58,
+    "solid_watertight": false,
+    "mass_g_at_density": {
+     "120": 1.0,
+     "180": 1.5,
+     "250": 2.1
+    }
+   }
+  ]
+ }
+]

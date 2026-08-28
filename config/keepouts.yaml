@@ -1,0 +1,47 @@
+# Category D keep-outs. Boxes are in the URDF link frame, metres: [xmin, ymin, zmin, xmax, ymax, zmax].
+# ASSUMPTION flags mark items to verify against the physical robot before cutting.
+- link: head_link
+  why: Mid360 LiDAR (top) + D435 depth camera (face) + speaker/mic — entire head is a sensor housing
+  box: [-1, -1, -1, 1, 1, 1]
+- link: torso_link
+  why: neck / head mount and LiDAR lower FOV skirt
+  box: [-0.2, -0.2, 0.36, 0.2, 0.2, 1.0]
+- link: torso_link
+  why: rear battery latch, power button, USB/charging ports (ASSUMPTION - verify exact extent on robot)
+  box: [-0.2, -0.2, 0.19, -0.03, 0.2, 0.36]
+- link: torso_link
+  why: shoulder yokes — joint gap and shoulder-pitch swept volume
+  box: [-0.2, 0.085, 0.24, 0.2, 0.2, 0.36]
+- link: torso_link
+  why: shoulder yokes — joint gap and shoulder-pitch swept volume
+  box: [-0.2, -0.2, 0.24, 0.2, -0.085, 0.36]
+- link: pelvis_contour_link
+  why: waist joint gap (top face) and hip pitch seats
+  box: [-1, -1, 0.02, 1, 1, 1]
+- link: left_hand_palm_link
+  why: gripping surface / Dex3 tactile
+  box: [-1, -1, -1, 1, 1, 1]
+- link: right_hand_palm_link
+  why: gripping surface / Dex3 tactile
+  box: [-1, -1, -1, 1, 1, 1]
+- link: left_ankle_roll_link
+  why: foot sole friction and toe/heel contact geometry
+  box: [-1, -1, -1, 1, 1, 1]
+- link: right_ankle_roll_link
+  why: foot sole friction and toe/heel contact geometry
+  box: [-1, -1, -1, 1, 1, 1]
+- link: pelvis
+  why: internal frame under pelvis_contour shell; hip pitch actuators
+  box: [-1, -1, -1, 1, 1, 1]
+- link: waist_yaw_link
+  why: internal
+  box: [-1, -1, -1, 1, 1, 1]
+- link: waist_roll_link
+  why: internal
+  box: [-1, -1, -1, 1, 1, 1]
+- link: left_ankle_pitch_link
+  why: internal gimbal block
+  box: [-1, -1, -1, 1, 1, 1]
+- link: right_ankle_pitch_link
+  why: internal gimbal block
+  box: [-1, -1, -1, 1, 1, 1]

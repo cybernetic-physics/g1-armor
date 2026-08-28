@@ -1,0 +1,2017 @@
+{
+ "urdf": "/home/sparkz/wagmi/cad/g1-armor/assets/g1/g1_body29_hand14.urdf",
+ "meshdir": "/home/sparkz/wagmi/cad/g1-armor/assets/g1/meshes",
+ "q_order": [
+  "left_hip_pitch_joint",
+  "left_hip_roll_joint",
+  "left_hip_yaw_joint",
+  "left_knee_joint",
+  "left_ankle_pitch_joint",
+  "left_ankle_roll_joint",
+  "right_hip_pitch_joint",
+  "right_hip_roll_joint",
+  "right_hip_yaw_joint",
+  "right_knee_joint",
+  "right_ankle_pitch_joint",
+  "right_ankle_roll_joint",
+  "waist_yaw_joint",
+  "waist_roll_joint",
+  "waist_pitch_joint",
+  "left_shoulder_pitch_joint",
+  "left_shoulder_roll_joint",
+  "left_shoulder_yaw_joint",
+  "left_elbow_joint",
+  "left_wrist_roll_joint",
+  "left_wrist_pitch_joint",
+  "left_wrist_yaw_joint",
+  "right_shoulder_pitch_joint",
+  "right_shoulder_roll_joint",
+  "right_shoulder_yaw_joint",
+  "right_elbow_joint",
+  "right_wrist_roll_joint",
+  "right_wrist_pitch_joint",
+  "right_wrist_yaw_joint"
+ ],
+ "hand_order": [
+  "left_hand_thumb_0_joint",
+  "left_hand_thumb_1_joint",
+  "left_hand_thumb_2_joint",
+  "left_hand_middle_0_joint",
+  "left_hand_middle_1_joint",
+  "left_hand_index_0_joint",
+  "left_hand_index_1_joint",
+  "right_hand_thumb_0_joint",
+  "right_hand_thumb_1_joint",
+  "right_hand_thumb_2_joint",
+  "right_hand_middle_0_joint",
+  "right_hand_middle_1_joint",
+  "right_hand_index_0_joint",
+  "right_hand_index_1_joint"
+ ],
+ "links": [
+  {
+   "link": "pelvis",
+   "parent_joint": null,
+   "joint_type": "root",
+   "visual": [
+    "pelvis.STL"
+   ],
+   "collision": [],
+   "mass_kg": 3.813,
+   "faces": 21216,
+   "area_cm2": 800.5,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    97.5,
+    128.9,
+    150.0
+   ],
+   "role": "mostly covered by pelvis_contour_link shell"
+  },
+  {
+   "link": "pelvis_contour_link",
+   "parent_joint": "pelvis_contour_joint",
+   "joint_type": "fixed",
+   "visual": [
+    "pelvis_contour_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "pelvis_contour_link.STL"
+    ]
+   ],
+   "mass_kg": 0.001,
+   "faces": 36102,
+   "area_cm2": 787.3,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    119.6,
+    135.5,
+    124.2
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_hip_pitch_link",
+   "parent_joint": "left_hip_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hip_pitch_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hip_pitch_link.STL"
+    ]
+   ],
+   "mass_kg": 1.35,
+   "faces": 3632,
+   "area_cm2": 529.1,
+   "watertight": false,
+   "bodies": 2,
+   "extents_mm": [
+    82.6,
+    98.8,
+    117.2
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_hip_roll_link",
+   "parent_joint": "left_hip_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hip_roll_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hip_roll_link.STL"
+    ]
+   ],
+   "mass_kg": 1.52,
+   "faces": 3842,
+   "area_cm2": 777.0,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    106.5,
+    97.9,
+    170.6
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_hip_yaw_link",
+   "parent_joint": "left_hip_yaw_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hip_yaw_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hip_yaw_link.STL"
+    ]
+   ],
+   "mass_kg": 1.702,
+   "faces": 5924,
+   "area_cm2": 1363.2,
+   "watertight": false,
+   "bodies": 5,
+   "extents_mm": [
+    179.6,
+    88.7,
+    226.2
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_knee_link",
+   "parent_joint": "left_knee_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_knee_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_knee_link.STL"
+    ]
+   ],
+   "mass_kg": 1.932,
+   "faces": 17096,
+   "area_cm2": 1753.4,
+   "watertight": true,
+   "bodies": 8,
+   "extents_mm": [
+    103.8,
+    71.7,
+    355.1
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_ankle_pitch_link",
+   "parent_joint": "left_ankle_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_ankle_pitch_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_ankle_pitch_link.STL"
+    ]
+   ],
+   "mass_kg": 0.074,
+   "faces": 1422,
+   "area_cm2": 39.5,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    36.0,
+    13.0,
+    37.4
+   ],
+   "role": "internal (ankle gimbal block)"
+  },
+  {
+   "link": "left_ankle_roll_link",
+   "parent_joint": "left_ankle_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_ankle_roll_link.STL"
+   ],
+   "collision": [
+    [
+     "sphere",
+     {
+      "radius": "0.005"
+     }
+    ],
+    [
+     "sphere",
+     {
+      "radius": "0.005"
+     }
+    ],
+    [
+     "sphere",
+     {
+      "radius": "0.005"
+     }
+    ],
+    [
+     "sphere",
+     {
+      "radius": "0.005"
+     }
+    ]
+   ],
+   "mass_kg": 0.608,
+   "faces": 13066,
+   "area_cm2": 912.2,
+   "watertight": false,
+   "bodies": 5,
+   "extents_mm": [
+    208.2,
+    75.6,
+    59.0
+   ],
+   "role": "foot (no foam: sole friction; toe/heel bumper later)"
+  },
+  {
+   "link": "right_hip_pitch_link",
+   "parent_joint": "right_hip_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hip_pitch_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hip_pitch_link.STL"
+    ]
+   ],
+   "mass_kg": 1.35,
+   "faces": 3624,
+   "area_cm2": 529.1,
+   "watertight": false,
+   "bodies": 2,
+   "extents_mm": [
+    82.6,
+    98.8,
+    117.2
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_hip_roll_link",
+   "parent_joint": "right_hip_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hip_roll_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hip_roll_link.STL"
+    ]
+   ],
+   "mass_kg": 1.52,
+   "faces": 3852,
+   "area_cm2": 777.0,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    106.5,
+    97.9,
+    170.6
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_hip_yaw_link",
+   "parent_joint": "right_hip_yaw_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hip_yaw_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hip_yaw_link.STL"
+    ]
+   ],
+   "mass_kg": 1.702,
+   "faces": 5924,
+   "area_cm2": 1363.2,
+   "watertight": false,
+   "bodies": 5,
+   "extents_mm": [
+    179.6,
+    88.7,
+    226.2
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_knee_link",
+   "parent_joint": "right_knee_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_knee_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_knee_link.STL"
+    ]
+   ],
+   "mass_kg": 1.932,
+   "faces": 17044,
+   "area_cm2": 1753.4,
+   "watertight": true,
+   "bodies": 8,
+   "extents_mm": [
+    103.8,
+    71.7,
+    355.1
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_ankle_pitch_link",
+   "parent_joint": "right_ankle_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_ankle_pitch_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_ankle_pitch_link.STL"
+    ]
+   ],
+   "mass_kg": 0.074,
+   "faces": 1422,
+   "area_cm2": 39.5,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    36.0,
+    13.0,
+    37.4
+   ],
+   "role": "internal (ankle gimbal block)"
+  },
+  {
+   "link": "right_ankle_roll_link",
+   "parent_joint": "right_ankle_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_ankle_roll_link.STL"
+   ],
+   "collision": [
+    [
+     "sphere",
+     {
+      "radius": "0.005"
+     }
+    ],
+    [
+     "sphere",
+     {
+      "radius": "0.005"
+     }
+    ],
+    [
+     "sphere",
+     {
+      "radius": "0.005"
+     }
+    ],
+    [
+     "sphere",
+     {
+      "radius": "0.005"
+     }
+    ]
+   ],
+   "mass_kg": 0.608,
+   "faces": 13074,
+   "area_cm2": 912.2,
+   "watertight": false,
+   "bodies": 5,
+   "extents_mm": [
+    208.2,
+    75.6,
+    59.0
+   ],
+   "role": "foot (no foam: sole friction; toe/heel bumper later)"
+  },
+  {
+   "link": "waist_yaw_link",
+   "parent_joint": "waist_yaw_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "waist_yaw_link_rev_1_0.STL"
+   ],
+   "collision": [],
+   "mass_kg": 0.214,
+   "faces": 12398,
+   "area_cm2": 513.2,
+   "watertight": false,
+   "bodies": 6,
+   "extents_mm": [
+    84.9,
+    84.9,
+    54.2
+   ],
+   "role": "internal (inside pelvis/torso gap)"
+  },
+  {
+   "link": "waist_roll_link",
+   "parent_joint": "waist_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "waist_roll_link_rev_1_0.STL"
+   ],
+   "collision": [],
+   "mass_kg": 0.086,
+   "faces": 1716,
+   "area_cm2": 30.8,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    34.0,
+    20.0,
+    24.0
+   ],
+   "role": "internal (inside pelvis/torso gap)"
+  },
+  {
+   "link": "torso_link",
+   "parent_joint": "waist_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "torso_link_rev_1_0.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "torso_link_rev_1_0.STL"
+    ]
+   ],
+   "mass_kg": 6.78,
+   "faces": 51410,
+   "area_cm2": 7528.8,
+   "watertight": false,
+   "bodies": 21,
+   "extents_mm": [
+    150.3,
+    215.4,
+    320.5
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "logo_link",
+   "parent_joint": "logo_joint",
+   "joint_type": "fixed",
+   "visual": [
+    "logo_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "logo_link.STL"
+    ]
+   ],
+   "mass_kg": 0.001,
+   "faces": 4866,
+   "area_cm2": 115.1,
+   "watertight": false,
+   "bodies": 14,
+   "extents_mm": [
+    149.4,
+    149.3,
+    29.2
+   ],
+   "role": "cosmetic insert on torso (part of torso shell)"
+  },
+  {
+   "link": "head_link",
+   "parent_joint": "head_joint",
+   "joint_type": "fixed",
+   "visual": [
+    "head_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "head_link.STL"
+    ]
+   ],
+   "mass_kg": 1.036,
+   "faces": 18654,
+   "area_cm2": 987.9,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    140.3,
+    155.6,
+    205.8
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "imu_in_torso",
+   "parent_joint": "imu_in_torso_joint",
+   "joint_type": "fixed",
+   "visual": [],
+   "collision": [],
+   "mass_kg": 0.0,
+   "faces": 0,
+   "area_cm2": 0,
+   "watertight": null,
+   "bodies": 0,
+   "extents_mm": null,
+   "role": "sensor-frame"
+  },
+  {
+   "link": "imu_in_pelvis",
+   "parent_joint": "imu_in_pelvis_joint",
+   "joint_type": "fixed",
+   "visual": [],
+   "collision": [],
+   "mass_kg": 0.0,
+   "faces": 0,
+   "area_cm2": 0,
+   "watertight": null,
+   "bodies": 0,
+   "extents_mm": null,
+   "role": "sensor-frame"
+  },
+  {
+   "link": "d435_link",
+   "parent_joint": "d435_joint",
+   "joint_type": "fixed",
+   "visual": [],
+   "collision": [],
+   "mass_kg": 0.0,
+   "faces": 0,
+   "area_cm2": 0,
+   "watertight": null,
+   "bodies": 0,
+   "extents_mm": null,
+   "role": "sensor-frame"
+  },
+  {
+   "link": "mid360_link",
+   "parent_joint": "mid360_joint",
+   "joint_type": "fixed",
+   "visual": [],
+   "collision": [],
+   "mass_kg": 0.0,
+   "faces": 0,
+   "area_cm2": 0,
+   "watertight": null,
+   "bodies": 0,
+   "extents_mm": null,
+   "role": "sensor-frame"
+  },
+  {
+   "link": "left_shoulder_pitch_link",
+   "parent_joint": "left_shoulder_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_shoulder_pitch_link.STL"
+   ],
+   "collision": [
+    [
+     "cylinder",
+     {
+      "radius": "0.03",
+      "length": "0.05"
+     }
+    ]
+   ],
+   "mass_kg": 0.718,
+   "faces": 3534,
+   "area_cm2": 252.0,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    62.0,
+    74.5,
+    90.4
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_shoulder_roll_link",
+   "parent_joint": "left_shoulder_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_shoulder_roll_link.STL"
+   ],
+   "collision": [
+    [
+     "cylinder",
+     {
+      "radius": "0.03",
+      "length": "0.03"
+     }
+    ]
+   ],
+   "mass_kg": 0.643,
+   "faces": 8004,
+   "area_cm2": 492.6,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    81.2,
+    72.9,
+    136.6
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_shoulder_yaw_link",
+   "parent_joint": "left_shoulder_yaw_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_shoulder_yaw_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_shoulder_yaw_link.STL"
+    ]
+   ],
+   "mass_kg": 0.734,
+   "faces": 4982,
+   "area_cm2": 660.4,
+   "watertight": false,
+   "bodies": 2,
+   "extents_mm": [
+    81.2,
+    74.5,
+    145.3
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_elbow_link",
+   "parent_joint": "left_elbow_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_elbow_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_elbow_link.STL"
+    ]
+   ],
+   "mass_kg": 0.6,
+   "faces": 1774,
+   "area_cm2": 266.4,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    129.8,
+    66.0,
+    75.2
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_wrist_roll_link",
+   "parent_joint": "left_wrist_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_wrist_roll_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_wrist_roll_link.STL"
+    ]
+   ],
+   "mass_kg": 0.08544498,
+   "faces": 7122,
+   "area_cm2": 163.8,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    56.0,
+    60.5,
+    60.0
+   ],
+   "role": "wrist gimbal (tight; abrasion skin at most)"
+  },
+  {
+   "link": "left_wrist_pitch_link",
+   "parent_joint": "left_wrist_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_wrist_pitch_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_wrist_pitch_link.STL"
+    ]
+   ],
+   "mass_kg": 0.48404956,
+   "faces": 1718,
+   "area_cm2": 204.3,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    103.0,
+    57.0,
+    57.0
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "left_wrist_yaw_link",
+   "parent_joint": "left_wrist_yaw_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_wrist_yaw_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_wrist_yaw_link.STL"
+    ]
+   ],
+   "mass_kg": 0.08457647,
+   "faces": 6372,
+   "area_cm2": 161.2,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    59.5,
+    53.9,
+    60.5
+   ],
+   "role": "wrist gimbal (tight; abrasion skin at most)"
+  },
+  {
+   "link": "left_hand_palm_link",
+   "parent_joint": "left_hand_palm_joint",
+   "joint_type": "fixed",
+   "visual": [
+    "left_hand_palm_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hand_palm_link.STL"
+    ]
+   ],
+   "mass_kg": 0.37283854,
+   "faces": 42802,
+   "area_cm2": 436.0,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    86.7,
+    41.7,
+    87.8
+   ],
+   "role": "Dex3 palm (no foam: gripping/contact)"
+  },
+  {
+   "link": "left_hand_thumb_0_link",
+   "parent_joint": "left_hand_thumb_0_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hand_thumb_0_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hand_thumb_0_link.STL"
+    ]
+   ],
+   "mass_kg": 0.08623657,
+   "faces": 176,
+   "area_cm2": 29.7,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    21.6,
+    28.3,
+    19.0
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "left_hand_thumb_1_link",
+   "parent_joint": "left_hand_thumb_1_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hand_thumb_1_link.STL"
+   ],
+   "collision": [
+    [
+     "box",
+     {
+      "size": "0.02 0.03 0.02"
+     }
+    ]
+   ],
+   "mass_kg": 0.0588507,
+   "faces": 9518,
+   "area_cm2": 64.9,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    27.3,
+    61.8,
+    25.7
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "left_hand_thumb_2_link",
+   "parent_joint": "left_hand_thumb_2_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hand_thumb_2_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hand_thumb_2_link.STL"
+    ]
+   ],
+   "mass_kg": 0.02030626,
+   "faces": 30434,
+   "area_cm2": 67.0,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    17.7,
+    59.0,
+    26.0
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "left_hand_middle_0_link",
+   "parent_joint": "left_hand_middle_0_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hand_middle_0_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hand_middle_0_link.STL"
+    ]
+   ],
+   "mass_kg": 0.0588507,
+   "faces": 9518,
+   "area_cm2": 64.9,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    61.8,
+    27.3,
+    25.7
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "left_hand_middle_1_link",
+   "parent_joint": "left_hand_middle_1_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hand_middle_1_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hand_middle_1_link.STL"
+    ]
+   ],
+   "mass_kg": 0.02030626,
+   "faces": 30434,
+   "area_cm2": 67.0,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    59.0,
+    17.7,
+    26.0
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "left_hand_index_0_link",
+   "parent_joint": "left_hand_index_0_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hand_index_0_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hand_index_0_link.STL"
+    ]
+   ],
+   "mass_kg": 0.0588507,
+   "faces": 9518,
+   "area_cm2": 64.9,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    61.8,
+    27.3,
+    25.7
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "left_hand_index_1_link",
+   "parent_joint": "left_hand_index_1_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "left_hand_index_1_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "left_hand_index_1_link.STL"
+    ]
+   ],
+   "mass_kg": 0.02030626,
+   "faces": 30434,
+   "area_cm2": 67.0,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    59.0,
+    17.7,
+    26.0
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "right_shoulder_pitch_link",
+   "parent_joint": "right_shoulder_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_shoulder_pitch_link.STL"
+   ],
+   "collision": [
+    [
+     "cylinder",
+     {
+      "radius": "0.03",
+      "length": "0.05"
+     }
+    ]
+   ],
+   "mass_kg": 0.718,
+   "faces": 3534,
+   "area_cm2": 252.0,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    62.0,
+    74.5,
+    90.4
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_shoulder_roll_link",
+   "parent_joint": "right_shoulder_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_shoulder_roll_link.STL"
+   ],
+   "collision": [
+    [
+     "cylinder",
+     {
+      "radius": "0.03",
+      "length": "0.03"
+     }
+    ]
+   ],
+   "mass_kg": 0.643,
+   "faces": 8036,
+   "area_cm2": 492.6,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    81.2,
+    72.9,
+    136.6
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_shoulder_yaw_link",
+   "parent_joint": "right_shoulder_yaw_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_shoulder_yaw_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_shoulder_yaw_link.STL"
+    ]
+   ],
+   "mass_kg": 0.734,
+   "faces": 4998,
+   "area_cm2": 660.4,
+   "watertight": false,
+   "bodies": 2,
+   "extents_mm": [
+    81.2,
+    74.5,
+    145.3
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_elbow_link",
+   "parent_joint": "right_elbow_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_elbow_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_elbow_link.STL"
+    ]
+   ],
+   "mass_kg": 0.6,
+   "faces": 1774,
+   "area_cm2": 266.4,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    129.8,
+    66.0,
+    75.2
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_wrist_roll_link",
+   "parent_joint": "right_wrist_roll_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_wrist_roll_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_wrist_roll_link.STL"
+    ]
+   ],
+   "mass_kg": 0.08544498,
+   "faces": 7120,
+   "area_cm2": 163.8,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    56.0,
+    60.5,
+    60.0
+   ],
+   "role": "wrist gimbal (tight; abrasion skin at most)"
+  },
+  {
+   "link": "right_wrist_pitch_link",
+   "parent_joint": "right_wrist_pitch_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_wrist_pitch_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_wrist_pitch_link.STL"
+    ]
+   ],
+   "mass_kg": 0.48404956,
+   "faces": 1590,
+   "area_cm2": 204.3,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    103.0,
+    57.0,
+    57.0
+   ],
+   "role": "exterior bodywork"
+  },
+  {
+   "link": "right_wrist_yaw_link",
+   "parent_joint": "right_wrist_yaw_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_wrist_yaw_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_wrist_yaw_link.STL"
+    ]
+   ],
+   "mass_kg": 0.08457647,
+   "faces": 6828,
+   "area_cm2": 161.2,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    59.5,
+    53.9,
+    60.5
+   ],
+   "role": "wrist gimbal (tight; abrasion skin at most)"
+  },
+  {
+   "link": "right_hand_palm_link",
+   "parent_joint": "right_hand_palm_joint",
+   "joint_type": "fixed",
+   "visual": [
+    "right_hand_palm_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hand_palm_link.STL"
+    ]
+   ],
+   "mass_kg": 0.37283854,
+   "faces": 42802,
+   "area_cm2": 436.0,
+   "watertight": false,
+   "bodies": 1,
+   "extents_mm": [
+    86.7,
+    41.7,
+    87.8
+   ],
+   "role": "Dex3 palm (no foam: gripping/contact)"
+  },
+  {
+   "link": "right_hand_thumb_0_link",
+   "parent_joint": "right_hand_thumb_0_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hand_thumb_0_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hand_thumb_0_link.STL"
+    ]
+   ],
+   "mass_kg": 0.08623657,
+   "faces": 176,
+   "area_cm2": 29.7,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    21.6,
+    28.3,
+    19.0
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "right_hand_thumb_1_link",
+   "parent_joint": "right_hand_thumb_1_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hand_thumb_1_link.STL"
+   ],
+   "collision": [
+    [
+     "box",
+     {
+      "size": "0.02 0.03 0.02"
+     }
+    ]
+   ],
+   "mass_kg": 0.0588507,
+   "faces": 9518,
+   "area_cm2": 64.9,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    27.3,
+    61.8,
+    25.7
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "right_hand_thumb_2_link",
+   "parent_joint": "right_hand_thumb_2_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hand_thumb_2_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hand_thumb_2_link.STL"
+    ]
+   ],
+   "mass_kg": 0.02030626,
+   "faces": 30434,
+   "area_cm2": 67.0,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    17.7,
+    59.0,
+    26.0
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "right_hand_middle_0_link",
+   "parent_joint": "right_hand_middle_0_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hand_middle_0_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hand_middle_0_link.STL"
+    ]
+   ],
+   "mass_kg": 0.0588507,
+   "faces": 9518,
+   "area_cm2": 64.9,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    61.8,
+    27.3,
+    25.7
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "right_hand_middle_1_link",
+   "parent_joint": "right_hand_middle_1_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hand_middle_1_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hand_middle_1_link.STL"
+    ]
+   ],
+   "mass_kg": 0.02030626,
+   "faces": 30434,
+   "area_cm2": 67.0,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    59.0,
+    17.7,
+    26.0
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "right_hand_index_0_link",
+   "parent_joint": "right_hand_index_0_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hand_index_0_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hand_index_0_link.STL"
+    ]
+   ],
+   "mass_kg": 0.0588507,
+   "faces": 9518,
+   "area_cm2": 64.9,
+   "watertight": true,
+   "bodies": 1,
+   "extents_mm": [
+    61.8,
+    27.3,
+    25.7
+   ],
+   "role": "finger (no foam: contact surface)"
+  },
+  {
+   "link": "right_hand_index_1_link",
+   "parent_joint": "right_hand_index_1_joint",
+   "joint_type": "revolute",
+   "visual": [
+    "right_hand_index_1_link.STL"
+   ],
+   "collision": [
+    [
+     "mesh",
+     "right_hand_index_1_link.STL"
+    ]
+   ],
+   "mass_kg": 0.02030626,
+   "faces": 30434,
+   "area_cm2": 67.0,
+   "watertight": true,
+   "bodies": 2,
+   "extents_mm": [
+    59.0,
+    17.7,
+    26.0
+   ],
+   "role": "finger (no foam: contact surface)"
+  }
+ ],
+ "joints": [
+  {
+   "name": "pelvis_contour_joint",
+   "type": "fixed",
+   "parent": "pelvis",
+   "child": "pelvis_contour_link",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "left_hip_pitch_joint",
+   "type": "revolute",
+   "parent": "pelvis",
+   "child": "left_hip_pitch_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -145.0,
+   "upper_deg": 165.0
+  },
+  {
+   "name": "left_hip_roll_joint",
+   "type": "revolute",
+   "parent": "left_hip_pitch_link",
+   "child": "left_hip_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -30.0,
+   "upper_deg": 170.0
+  },
+  {
+   "name": "left_hip_yaw_joint",
+   "type": "revolute",
+   "parent": "left_hip_roll_link",
+   "child": "left_hip_yaw_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -158.0,
+   "upper_deg": 158.0
+  },
+  {
+   "name": "left_knee_joint",
+   "type": "revolute",
+   "parent": "left_hip_yaw_link",
+   "child": "left_knee_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -5.0,
+   "upper_deg": 165.0
+  },
+  {
+   "name": "left_ankle_pitch_joint",
+   "type": "revolute",
+   "parent": "left_knee_link",
+   "child": "left_ankle_pitch_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -50.0,
+   "upper_deg": 30.0
+  },
+  {
+   "name": "left_ankle_roll_joint",
+   "type": "revolute",
+   "parent": "left_ankle_pitch_link",
+   "child": "left_ankle_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -15.0,
+   "upper_deg": 15.0
+  },
+  {
+   "name": "right_hip_pitch_joint",
+   "type": "revolute",
+   "parent": "pelvis",
+   "child": "right_hip_pitch_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -145.0,
+   "upper_deg": 165.0
+  },
+  {
+   "name": "right_hip_roll_joint",
+   "type": "revolute",
+   "parent": "right_hip_pitch_link",
+   "child": "right_hip_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -170.0,
+   "upper_deg": 30.0
+  },
+  {
+   "name": "right_hip_yaw_joint",
+   "type": "revolute",
+   "parent": "right_hip_roll_link",
+   "child": "right_hip_yaw_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -158.0,
+   "upper_deg": 158.0
+  },
+  {
+   "name": "right_knee_joint",
+   "type": "revolute",
+   "parent": "right_hip_yaw_link",
+   "child": "right_knee_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -5.0,
+   "upper_deg": 165.0
+  },
+  {
+   "name": "right_ankle_pitch_joint",
+   "type": "revolute",
+   "parent": "right_knee_link",
+   "child": "right_ankle_pitch_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -50.0,
+   "upper_deg": 30.0
+  },
+  {
+   "name": "right_ankle_roll_joint",
+   "type": "revolute",
+   "parent": "right_ankle_pitch_link",
+   "child": "right_ankle_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -15.0,
+   "upper_deg": 15.0
+  },
+  {
+   "name": "waist_yaw_joint",
+   "type": "revolute",
+   "parent": "pelvis",
+   "child": "waist_yaw_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -150.0,
+   "upper_deg": 150.0
+  },
+  {
+   "name": "waist_roll_joint",
+   "type": "revolute",
+   "parent": "waist_yaw_link",
+   "child": "waist_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -29.79,
+   "upper_deg": 29.79
+  },
+  {
+   "name": "waist_pitch_joint",
+   "type": "revolute",
+   "parent": "waist_roll_link",
+   "child": "torso_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -29.79,
+   "upper_deg": 29.79
+  },
+  {
+   "name": "logo_joint",
+   "type": "fixed",
+   "parent": "torso_link",
+   "child": "logo_link",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "head_joint",
+   "type": "fixed",
+   "parent": "torso_link",
+   "child": "head_link",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "imu_in_torso_joint",
+   "type": "fixed",
+   "parent": "torso_link",
+   "child": "imu_in_torso",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "imu_in_pelvis_joint",
+   "type": "fixed",
+   "parent": "pelvis",
+   "child": "imu_in_pelvis",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "d435_joint",
+   "type": "fixed",
+   "parent": "torso_link",
+   "child": "d435_link",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "mid360_joint",
+   "type": "fixed",
+   "parent": "torso_link",
+   "child": "mid360_link",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "left_shoulder_pitch_joint",
+   "type": "revolute",
+   "parent": "torso_link",
+   "child": "left_shoulder_pitch_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -177.0,
+   "upper_deg": 153.0
+  },
+  {
+   "name": "left_shoulder_roll_joint",
+   "type": "revolute",
+   "parent": "left_shoulder_pitch_link",
+   "child": "left_shoulder_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -91.0,
+   "upper_deg": 129.0
+  },
+  {
+   "name": "left_shoulder_yaw_joint",
+   "type": "revolute",
+   "parent": "left_shoulder_roll_link",
+   "child": "left_shoulder_yaw_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -150.0,
+   "upper_deg": 150.0
+  },
+  {
+   "name": "left_elbow_joint",
+   "type": "revolute",
+   "parent": "left_shoulder_yaw_link",
+   "child": "left_elbow_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -60.0,
+   "upper_deg": 120.0
+  },
+  {
+   "name": "left_wrist_roll_joint",
+   "type": "revolute",
+   "parent": "left_elbow_link",
+   "child": "left_wrist_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -113.0,
+   "upper_deg": 113.0
+  },
+  {
+   "name": "left_wrist_pitch_joint",
+   "type": "revolute",
+   "parent": "left_wrist_roll_link",
+   "child": "left_wrist_pitch_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -92.5,
+   "upper_deg": 92.5
+  },
+  {
+   "name": "left_wrist_yaw_joint",
+   "type": "revolute",
+   "parent": "left_wrist_pitch_link",
+   "child": "left_wrist_yaw_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -92.5,
+   "upper_deg": 92.5
+  },
+  {
+   "name": "left_hand_palm_joint",
+   "type": "fixed",
+   "parent": "left_wrist_yaw_link",
+   "child": "left_hand_palm_link",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "left_hand_thumb_0_joint",
+   "type": "revolute",
+   "parent": "left_hand_palm_link",
+   "child": "left_hand_thumb_0_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -60.0,
+   "upper_deg": 60.0
+  },
+  {
+   "name": "left_hand_thumb_1_joint",
+   "type": "revolute",
+   "parent": "left_hand_thumb_0_link",
+   "child": "left_hand_thumb_1_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -41.5,
+   "upper_deg": 60.0
+  },
+  {
+   "name": "left_hand_thumb_2_joint",
+   "type": "revolute",
+   "parent": "left_hand_thumb_1_link",
+   "child": "left_hand_thumb_2_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": 0.0,
+   "upper_deg": 100.0
+  },
+  {
+   "name": "left_hand_middle_0_joint",
+   "type": "revolute",
+   "parent": "left_hand_palm_link",
+   "child": "left_hand_middle_0_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -90.0,
+   "upper_deg": 0.0
+  },
+  {
+   "name": "left_hand_middle_1_joint",
+   "type": "revolute",
+   "parent": "left_hand_middle_0_link",
+   "child": "left_hand_middle_1_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -100.0,
+   "upper_deg": 0.0
+  },
+  {
+   "name": "left_hand_index_0_joint",
+   "type": "revolute",
+   "parent": "left_hand_palm_link",
+   "child": "left_hand_index_0_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -90.0,
+   "upper_deg": 0.0
+  },
+  {
+   "name": "left_hand_index_1_joint",
+   "type": "revolute",
+   "parent": "left_hand_index_0_link",
+   "child": "left_hand_index_1_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -100.0,
+   "upper_deg": 0.0
+  },
+  {
+   "name": "right_shoulder_pitch_joint",
+   "type": "revolute",
+   "parent": "torso_link",
+   "child": "right_shoulder_pitch_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -177.0,
+   "upper_deg": 153.0
+  },
+  {
+   "name": "right_shoulder_roll_joint",
+   "type": "revolute",
+   "parent": "right_shoulder_pitch_link",
+   "child": "right_shoulder_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -129.0,
+   "upper_deg": 91.0
+  },
+  {
+   "name": "right_shoulder_yaw_joint",
+   "type": "revolute",
+   "parent": "right_shoulder_roll_link",
+   "child": "right_shoulder_yaw_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -150.0,
+   "upper_deg": 150.0
+  },
+  {
+   "name": "right_elbow_joint",
+   "type": "revolute",
+   "parent": "right_shoulder_yaw_link",
+   "child": "right_elbow_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -60.0,
+   "upper_deg": 120.0
+  },
+  {
+   "name": "right_wrist_roll_joint",
+   "type": "revolute",
+   "parent": "right_elbow_link",
+   "child": "right_wrist_roll_link",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "lower_deg": -113.0,
+   "upper_deg": 113.0
+  },
+  {
+   "name": "right_wrist_pitch_joint",
+   "type": "revolute",
+   "parent": "right_wrist_roll_link",
+   "child": "right_wrist_pitch_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -92.5,
+   "upper_deg": 92.5
+  },
+  {
+   "name": "right_wrist_yaw_joint",
+   "type": "revolute",
+   "parent": "right_wrist_pitch_link",
+   "child": "right_wrist_yaw_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -92.5,
+   "upper_deg": 92.5
+  },
+  {
+   "name": "right_hand_palm_joint",
+   "type": "fixed",
+   "parent": "right_wrist_yaw_link",
+   "child": "right_hand_palm_link",
+   "axis": null,
+   "lower_deg": null,
+   "upper_deg": null
+  },
+  {
+   "name": "right_hand_thumb_0_joint",
+   "type": "revolute",
+   "parent": "right_hand_palm_link",
+   "child": "right_hand_thumb_0_link",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "lower_deg": -60.0,
+   "upper_deg": 60.0
+  },
+  {
+   "name": "right_hand_thumb_1_joint",
+   "type": "revolute",
+   "parent": "right_hand_thumb_0_link",
+   "child": "right_hand_thumb_1_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -60.0,
+   "upper_deg": 41.5
+  },
+  {
+   "name": "right_hand_thumb_2_joint",
+   "type": "revolute",
+   "parent": "right_hand_thumb_1_link",
+   "child": "right_hand_thumb_2_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": -100.0,
+   "upper_deg": 0.0
+  },
+  {
+   "name": "right_hand_middle_0_joint",
+   "type": "revolute",
+   "parent": "right_hand_palm_link",
+   "child": "right_hand_middle_0_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": 0.0,
+   "upper_deg": 90.0
+  },
+  {
+   "name": "right_hand_middle_1_joint",
+   "type": "revolute",
+   "parent": "right_hand_middle_0_link",
+   "child": "right_hand_middle_1_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": 0.0,
+   "upper_deg": 100.0
+  },
+  {
+   "name": "right_hand_index_0_joint",
+   "type": "revolute",
+   "parent": "right_hand_palm_link",
+   "child": "right_hand_index_0_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": 0.0,
+   "upper_deg": 90.0
+  },
+  {
+   "name": "right_hand_index_1_joint",
+   "type": "revolute",
+   "parent": "right_hand_index_0_link",
+   "child": "right_hand_index_1_link",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "lower_deg": 0.0,
+   "upper_deg": 100.0
+  }
+ ]
+}
