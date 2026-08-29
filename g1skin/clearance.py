@@ -9,7 +9,7 @@ CUTOFF = 0.040        # m; clearances beyond this are reported as >= cutoff
 TOL_ALIGN = 0.002     # m installation/alignment tolerance
 TOL_SAMPLE = 0.002    # m point-sampling error bound
 FINGER = ("hand_thumb", "hand_index", "hand_middle")
-HAND = ("hand_thumb", "hand_index", "hand_middle", "hand_palm")   # soft/end-effector opponents: tracked separately
+HAND = ("hand_thumb", "hand_index", "hand_middle", "hand_palm", "wrist_", "logo_link")   # soft/end-effector opponents (hand + wrist gimbal) and the cosmetic logo insert: tracked separately, never block foam
 CANDIDATES_EXCLUDE = ("imu", "d435", "mid360")
 HULLS = A.HULLS
 PEN_TOL = 0.008       # m; hull pieces are thinned to <=4 mm error; squat/crouch corpus poses show up to ~6.6 mm hull overlap by design

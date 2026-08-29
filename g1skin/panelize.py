@@ -6,8 +6,9 @@ from . import assets as A, panels as PN, flatten as FL, patterns as PT, clearanc
 
 OUT = os.path.join(A.OUT, "panels")
 CLASSES = [6.35, 3.175, 1.5875]
-MIN_REGION_CM2 = 12.0
-MIN_PIECE_CM2 = 10.0
+MIN_REGION_CM2 = 8.0
+MIN_PIECE_CM2 = 8.0
+SKIN_SETBACK = 0.002     # m: the 1/16" contact skin stops 2 mm short of seams; thicker classes use SETBACK
 DEFAULT_SETBACK = {"": 0.005}          # m; per-link overrides by name prefix below
 SETBACK = {"knee": 0.006, "hip_yaw": 0.006, "elbow": 0.005, "shoulder": 0.005, "torso": 0.004, "pelvis": 0.005, "hip_roll": 0.005, "hip_pitch": 0.005, "wrist": 0.004}
 SHORT = {"pelvis_contour_link": "pelvis", "torso_link": "torso"}
@@ -45,7 +46,7 @@ def panelize_link(link, tmap, extra_setback=None, exclude_faces=None, allowed=No
 
     def emit(faces, t, tagc):
         hotmask = np.zeros(len(m.faces), bool); hotmask[faces[tmap[faces] < t]] = True
-        hot = np.concatenate([c for c in PN.region_components(m, hotmask, 4.0)] or [np.array([], int)])   # pinholes < 4 cm² are bridged
+        hot = np.concatenate([c for c in PN.region_components(m, hotmask, 10.0)] or [np.array([], int)])  # pinholes < 10 cm² are bridged
         keep = np.ones(len(faces), bool)
         if len(hot):
             near = set(); [near.update(n) for n in tree.query_ball_point(m.triangles_center[hot], 0.003)]
@@ -53,7 +54,7 @@ def panelize_link(link, tmap, extra_setback=None, exclude_faces=None, allowed=No
         faces_k = faces[keep]
         if fa[faces_k].sum() * 1e4 < MIN_REGION_CM2: return
         patch = PN.clean_patch(m.submesh([faces_k], append=True, repair=False))
-        patch = PN.erode_patch(patch, setback_for(link, extra_setback))
+        patch = PN.erode_patch(patch, SKIN_SETBACK + (extra_setback or 0.0) if t < 2 else setback_for(link, extra_setback), min_loop_len_m=0.12)
         if patch.is_empty or patch.area * 1e4 < MIN_REGION_CM2: return
         patch = PN.smooth_boundary(patch, m)
         pieces, lost = merge_slivers(FL.flatten_recursive(patch, min_area_cm2=MIN_PIECE_CM2), MIN_PIECE_CM2)

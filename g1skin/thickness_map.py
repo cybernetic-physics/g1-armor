@@ -5,6 +5,7 @@ from . import assets as A, model as M, clearance as CL, panels as PN, mjcf_edit 
 
 COLORS = {0.0: (0.55, 0.55, 0.55, 1), 1.5875: (0.95, 0.85, 0.2, 1), 3.175: (0.95, 0.5, 0.1, 1), 6.35: (0.8, 0.1, 0.1, 1), "keepout": (0.7, 0.2, 0.8, 1)}
 OP_SETS = ("corpus", "canon")
+SKIN_MIN_CLEAR = 0.001   # m: below this the surfaces mate/nest by design → no foam
 ALL_SETS = ("corpus", "sweep", "grid", "canon")
 
 
@@ -34,8 +35,12 @@ def build(out=os.path.join(A.OUT, "thickness"), cldir=os.path.join(A.OUT, "clear
         exp = PN.exposure(l, fk, clouds)
         ko, why = keepout_mask(l, m)
         t_op = CL.quantize(CL.allowed_thickness(d_op)); t_all = CL.quantize(CL.allowed_thickness(d_all))
+        # contact skin: 1/16" closed-cell neoprene compresses to <1 mm, so brushing contact is not a kinematic block —
+        # every exposed, non-keep-out face that is not a nested/mating surface (clearance ≥ SKIN_MIN_CLEAR) gets the skin class
+        skin_op = (t_op == 0) & (d_op >= SKIN_MIN_CLEAR); skin_all = (t_all == 0) & (d_all >= SKIN_MIN_CLEAR)
+        t_op[skin_op] = 1.5875; t_all[skin_all] = 1.5875
         t_op[~exp | ko] = 0; t_all[~exp | ko] = 0
-        maps[l] = dict(d_op=d_op, d_all=d_all, exposed=exp, keepout=ko, t_op=t_op, t_all=t_all)
+        maps[l] = dict(d_op=d_op, d_all=d_all, exposed=exp, keepout=ko, t_op=t_op, t_all=t_all, skin_op=skin_op & exp & ~ko, skin_all=skin_all & exp & ~ko)
         fa = m.area_faces; tot = fa.sum() * 1e4
         row = dict(link=l, area_cm2=round(tot, 1), stl_area_cm2=round(A.link_mesh(l).area * 1e4, 1), exposed_cm2=round(fa[exp].sum() * 1e4, 1), keepout_cm2=round(fa[ko & exp].sum() * 1e4, 1), keepout_why=why,
                    allowed_cm2_all={str(v): round(fa[t_all == v].sum() * 1e4, 1) for v in COLORS if v != "keepout"},

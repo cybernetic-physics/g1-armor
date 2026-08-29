@@ -37,7 +37,7 @@ clearance at a specific pose.
 | Outer-envelope shells (rolling-ball voxel envelope per link) | done | `results/shells/` (cached, regenerated) |
 | Swept clearance: recorded envelope + limit sweeps + 47 two-joint grids + whole-body poses | done | `results/clearance/` |
 | Max-allowable thickness map, exposure, keep-outs; colour renders | done | `results/thickness/` |
-| Full-robot panel set (macro panels, thick sub-regions, notches, setback, seam splitting) | done | `results/panels/` |
+| Coverage-first wraps (`wrap.py`): whole-link regions, priority thickness, local skive, seam, mid-surface ARAP, darts, fold lines | done | `results/panels/` |
 | ROM validation (per-pose foam-vs-link / foam-vs-foam) + optimisation loop | done — envelope 100 % clear | `results/rom/` |
 | Mass/COM, foam URDF + MJCF, renders | done | `results/panels/mass.json`, `results/model/` |
 | Fabrication package: nested sheets, SVG/DXF/PDF, tiled Letter/A4 | done | `results/patterns/` |
@@ -87,7 +87,7 @@ Templates for these parts are in `results/repr/patterns/<thickness>/`: per-piece
 git clone https://github.com/cybernetic-physics/g1-armor && cd g1-armor
 make venv                      # uv; python 3.12; mujoco, libigl, trimesh, shapely, ezdxf, reportlab …
 make all                       # ≈ 8 min on 16 cores: inventory → clearance → thickness → repr
-make full                      # ≈ 15 min: panelize ↔ rom (optimize) → mass + foam models → report
+make full                      # ≈ 15 min: wrap_all → rom → mass + foam models → report
 ```
 `MUJOCO_GL=egl` is used for headless renders. Individual stages: `make clearance`, `make thickness`,
 `make repr`. Changing an STL, a thickness, a keep-out box (`config/keepouts.yaml`) or the corpus

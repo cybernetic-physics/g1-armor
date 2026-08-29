@@ -31,8 +31,8 @@ def boundary_loops(F):
 
 def tutte(V, F):
     """Harmonic (Tutte) disk embedding with the longest boundary loop on a circle — always valid for a disk."""
-    F = F.astype(np.int64); bl = igl.boundary_loop(F)
-    bc = igl.map_vertices_to_circle(V, bl) * np.sqrt(0.5 * np.linalg.norm(np.cross(V[F[:, 1]] - V[F[:, 0]], V[F[:, 2]] - V[F[:, 0]]), axis=1).sum() / np.pi)
+    F = np.ascontiguousarray(F, np.int64); V = np.ascontiguousarray(V, np.float64); bl = igl.boundary_loop(F)
+    bc = igl.map_vertices_to_circle(V, np.ascontiguousarray(bl, np.int32)) * np.sqrt(0.5 * np.linalg.norm(np.cross(V[F[:, 1]] - V[F[:, 0]], V[F[:, 2]] - V[F[:, 0]]), axis=1).sum() / np.pi)
     return np.asarray(igl.harmonic(V, F, bl.astype(np.int64), bc, 1))
 
 

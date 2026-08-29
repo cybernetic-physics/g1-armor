@@ -18,8 +18,10 @@ SMOOTH_MM = 2.0     # corner-rounding radius applied to cut outlines (removes me
 
 
 class Piece:
-    def __init__(self, pid, link, side, thick_mm, uv_mm, faces, meta):
+    def __init__(self, pid, link, side, thick_mm, uv_mm, faces, meta, folds=None, darts=None):
         self.id, self.link, self.side, self.t, self.meta = pid, link, side, thick_mm, meta
+        self.folds = folds or []      # list of ((x,y),(x,y)) mm in uv space: score / fold lines
+        self.darts = darts or []      # list of polylines [(x,y),...] mm: relief slits to cut
         loops = FL.boundary_loops(faces)
         outer = Polygon(uv_mm[loops[0]])
         holes = [uv_mm[l] for l in loops[1:] if len(l) >= 3]
@@ -31,11 +33,14 @@ class Piece:
             if not sm.is_empty and sm.area > 0.8 * poly.area:
                 poly = sm; break
         poly = poly.simplify(SIMPLIFY_MM)
-        if poly.geom_type != "Polygon":
-            polys = [g for g in getattr(poly, "geoms", [poly]) if g.geom_type == "Polygon"]
+        if poly.geom_type != "Polygon" or poly.is_empty:
+            polys = [g for g in getattr(poly, "geoms", [poly]) if g.geom_type == "Polygon" and not g.is_empty]
             poly = max(polys, key=lambda g: g.area) if polys else Polygon([(0, 0), (1, 0), (1, 1)])
         minx, miny, _, _ = poly.bounds
         self.poly = affinity.translate(poly, -minx, -miny)
+        self.folds = [((a[0] - minx, a[1] - miny), (b[0] - minx, b[1] - miny)) for a, b in self.folds]
+        self.skive = {k: [[(x - minx, y - miny) for x, y in poly] for poly in v] for k, v in (meta.get("skive") or {}).items()}
+        self.darts = [[(x - minx, y - miny) for x, y in d] for d in self.darts]
         self.area_mm2 = float(self.poly.area)
         self.w, self.h = self.poly.bounds[2], self.poly.bounds[3]
 
@@ -45,7 +50,16 @@ class Piece:
     def to_json(self):
         return dict(id=self.id, link=self.link, side=self.side, thickness_mm=self.t, area_mm2=self.area_mm2,
                     bbox_mm=[self.w, self.h], exterior=list(map(list, self.poly.exterior.coords)),
-                    holes=[list(map(list, h.coords)) for h in self.poly.interiors], **self.meta)
+                    holes=[list(map(list, h.coords)) for h in self.poly.interiors],
+                    folds=[[list(a), list(b)] for a, b in self.folds], darts=[[list(q) for q in d] for d in self.darts], **self.meta)
+
+    def placed(self, x, y, r):
+        """Polygon, folds and darts after rotation r (deg) about the origin and translation to (x, y)."""
+        poly = affinity.rotate(self.poly, r, origin=(0, 0)); bx, by = poly.bounds[:2]
+        dx, dy = x - bx, y - by; poly = affinity.translate(poly, dx, dy)
+        from shapely.geometry import LineString
+        tf = lambda pts: [(q.x + dx, q.y + dy) for q in [affinity.rotate(__import__("shapely.geometry", fromlist=["Point"]).Point(p), r, origin=(0, 0)) for p in pts]]
+        return poly, [tf(list(f)) for f in self.folds], [tf(d) for d in self.darts] + [[("skive", k)] + tf(poly) for k, v in self.skive.items() for poly in v]
 
 
 def _cal_svg(dwg, x, y):
@@ -67,16 +81,26 @@ def write_svg(path, pieces, placements=None, sheet=None, title=""):
     else:
         W, H = sheet
     dwg = svgwrite.Drawing(path, size=(f"{W}mm", f"{H}mm"), viewBox=f"0 0 {W} {H}")
+    pat = dwg.pattern(id="hatch", size=(2, 2), patternUnits="userSpaceOnUse"); pat.add(dwg.line((0, 0), (2, 2), stroke="green", stroke_width=0.15)); dwg.defs.add(pat)
     dwg.add(dwg.rect((0, 0), (W, H), fill="white", stroke="grey", stroke_width=0.2, stroke_dasharray="2,2"))
     dwg.add(dwg.text(title, insert=(10, 6), font_size=4, font_family="sans-serif"))
     _cal_svg(dwg, W - 115, 8)
     for p, (x, y, r) in zip(pieces, placements):
-        poly = affinity.rotate(p.poly, r, origin=(0, 0)); bx, by = poly.bounds[:2]
-        poly = affinity.translate(poly, x - bx, y - by)
+        poly, folds, darts = p.placed(x, y, r)
         g = dwg.g(id=p.id)
         g.add(dwg.polygon(list(poly.exterior.coords), fill="none", stroke="black", stroke_width=0.3))
         for h in poly.interiors:
             g.add(dwg.polygon(list(h.coords), fill="none", stroke="red", stroke_width=0.3))
+        for a, b in folds:
+            g.add(dwg.line(a, b, stroke="blue", stroke_width=0.25, stroke_dasharray="3,2"))
+        for d in darts:
+            if d and d[0][0] == "skive":
+                pts = d[1:]; g.add(dwg.polygon(pts, fill="url(#hatch)", stroke="green", stroke_width=0.25))
+                cx_, cy_ = sum(q[0] for q in pts) / len(pts), sum(q[1] for q in pts) / len(pts)
+                lab = "CUT OUT" if float(d[0][1]) < 0.1 else f"skive to {float(d[0][1]):.2f} mm"
+                g.add(dwg.text(lab, insert=(cx_ - 8, cy_), font_size=2.5, fill="green", font_family="sans-serif"))
+            else:
+                g.add(dwg.polyline(d, fill="none", stroke="red", stroke_width=0.35))
         c = poly.representative_point()
         g.add(dwg.text(p.id, insert=(c.x - 8, c.y), font_size=4, font_family="sans-serif"))
         g.add(dwg.text(f"{p.link} {p.side} {p.t:.2f}mm", insert=(c.x - 8, c.y + 5), font_size=2.5, font_family="sans-serif"))
@@ -98,13 +122,18 @@ def write_dxf(path, pieces, placements=None):
         placements, x = [], 10.0
         for p in pieces:
             placements.append((x, 70.0, 0)); x += p.w + 10
+    doc.layers.add("FOLD", color=5); doc.layers.add("DART", color=1)
     for p, (x, y, r) in zip(pieces, placements):
-        poly = affinity.rotate(p.poly, r, origin=(0, 0)); bx, by = poly.bounds[:2]
-        poly = affinity.translate(poly, x - bx, y - by)
+        poly, folds, darts = p.placed(x, y, r)
         lay = f"CUT_{p.t:.4f}mm".replace(".", "p")
         msp.add_lwpolyline(list(poly.exterior.coords), close=True, dxfattribs={"layer": lay})
         for h in poly.interiors:
             msp.add_lwpolyline(list(h.coords), close=True, dxfattribs={"layer": "HOLES"})
+        for a, b in folds:
+            msp.add_line(a, b, dxfattribs={"layer": "FOLD"})
+        for d in darts:
+            if d and d[0][0] == "skive": msp.add_lwpolyline(d[1:], close=True, dxfattribs={"layer": f"SKIVE_{float(d[0][1]):.2f}mm".replace(".", "p")})
+            else: msp.add_lwpolyline(d, dxfattribs={"layer": "DART"})
         c = poly.representative_point()
         msp.add_text(p.label(), height=3, dxfattribs={"layer": "LABELS"}).set_placement((c.x - 8, c.y))
     msp.add_lwpolyline([(0, -70), (CAL, -70), (CAL, -70 + CAL), (0, -70 + CAL)], close=True, dxfattribs={"layer": "CALIBRATION"})
@@ -112,7 +141,7 @@ def write_dxf(path, pieces, placements=None):
     doc.saveas(path)
 
 
-def _pdf_piece(c, poly, p, ox, oy, H):
+def _pdf_piece(c, poly, p, ox, oy, H, extras=None):
     """Draw polygon in PDF coords (origin bottom-left, y up) given an offset; H = page height mm for y flip."""
     def P(x, y): return ((x - ox) * mm, (H - (y - oy)) * mm)
     pth = c.beginPath(); pts = list(poly.exterior.coords)
@@ -125,6 +154,18 @@ def _pdf_piece(c, poly, p, ox, oy, H):
         for x, y in pts[1:]:
             pth.lineTo(*P(x, y))
         pth.close(); c.setStrokeColorRGB(1, 0, 0); c.drawPath(pth, stroke=1, fill=0); c.setStrokeColorRGB(0, 0, 0)
+    if extras:
+        folds, darts = extras
+        c.setDash(2, 1.5); c.setStrokeColorRGB(0, 0, 1)
+        for a, b in folds: c.line(*P(*a), *P(*b))
+        c.setDash(); c.setStrokeColorRGB(1, 0, 0)
+        for d in darts:
+            if d and d[0][0] == "skive":
+                c.setStrokeColorRGB(0, 0.5, 0); pts = d[1:]
+                for q0, q1 in zip(pts, pts[1:] + pts[:1]): c.line(*P(*q0), *P(*q1))
+                c.setFont("Helvetica", 5); c.drawString(*P(sum(q[0] for q in pts) / len(pts) - 8, sum(q[1] for q in pts) / len(pts)), "CUT OUT" if float(d[0][1]) < 0.1 else f"skive to {float(d[0][1]):.2f} mm"); c.setStrokeColorRGB(1, 0, 0); continue
+            for q0, q1 in zip(d[:-1], d[1:]): c.line(*P(*q0), *P(*q1))
+        c.setStrokeColorRGB(0, 0, 0)
     r = poly.representative_point()
     c.setFont("Helvetica", 9); c.drawString(*P(r.x - 8, r.y), p.id)
     c.setFont("Helvetica", 6); c.drawString(*P(r.x - 8, r.y + 4), f"{p.link} {p.side} t={p.t:.3f} mm")
@@ -144,8 +185,8 @@ def write_pdf_full(path, pieces, placements, sheet, title=""):
     c.setFont("Helvetica", 8); c.drawString(10 * mm, (H - 6) * mm, title + "   PRINT AT 100% / ACTUAL SIZE - NO 'FIT TO PAGE'")
     _pdf_cal(c, W - 115, 8, H)
     for p, (x, y, r) in zip(pieces, placements):
-        poly = affinity.rotate(p.poly, r, origin=(0, 0)); bx, by = poly.bounds[:2]
-        _pdf_piece(c, affinity.translate(poly, x - bx, y - by), p, 0, 0, H)
+        poly, folds, darts = p.placed(x, y, r)
+        _pdf_piece(c, poly, p, 0, 0, H, (folds, darts))
     c.showPage(); c.save()
 
 
@@ -171,17 +212,17 @@ def write_pdf_tiled(path, pieces, placements, sheet, page="letter", title=""):
     c.showPage()
     placed = []
     for p, (x, y, r) in zip(pieces, placements):
-        poly = affinity.rotate(p.poly, r, origin=(0, 0)); bx, by = poly.bounds[:2]
-        placed.append((p, affinity.translate(poly, x - bx, y - by)))
+        poly, folds, darts = p.placed(x, y, r)
+        placed.append((p, poly, (folds, darts)))
     for row in range(ny):
         for col in range(nx):
             ox, oy = col * step_x - PAGE_MARGIN, row * step_y - PAGE_MARGIN   # layout coords at page origin
             c.saveState()
             pth = c.beginPath(); pth.rect(PAGE_MARGIN * mm, PAGE_MARGIN * mm, uw * mm, uh * mm); c.clipPath(pth, stroke=0)
-            for p, poly in placed:
+            for p, poly, ex in placed:
                 if poly.bounds[2] < ox or poly.bounds[0] > ox + PW or poly.bounds[3] < oy or poly.bounds[1] > oy + PH:
                     continue
-                _pdf_piece(c, poly, p, ox, oy, PH)
+                _pdf_piece(c, poly, p, ox, oy, PH, ex)
             c.restoreState()
             # usable-area frame, overlap band, crosses
             c.setLineWidth(0.2 * mm); c.setDash(2, 2)
@@ -210,7 +251,8 @@ def nest(pieces, sheet=(304.8, 1498.6), margin=6.0, edge=8.0):
     W, H = sheet[0] - 2 * edge, sheet[1] - 2 * edge - TOP_BAND
     packer = newPacker(mode=PackingMode.Offline, rotation=True, pack_algo=MaxRectsBssf)
     for i, p in enumerate(pieces):
-        packer.add_rect(p.w + margin, p.h + margin, rid=i)
+        if not (np.isfinite(p.w) and np.isfinite(p.h)) or p.w < 1 or p.h < 1: continue
+        packer.add_rect(min(p.w + margin, W), min(p.h + margin, H), rid=i)
     for _ in range(len(pieces)):
         packer.add_bin(W, H)
     packer.pack()

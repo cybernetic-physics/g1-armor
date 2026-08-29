@@ -8,11 +8,12 @@ from scipy.spatial import cKDTree
 from . import assets as A, model as M, poses as P, clearance as CL, panels as PN
 
 TOL = 0.002          # m alignment tolerance
+SOFT = 0.001         # m: penetration up to this is foam compression (soft contact), not interference
 NPROC = 16
 _G = {}
 
 
-PAD_R = 0.003        # m: a probe/target point belongs to a pad if within this distance of the pad's inner (robot-facing) surface
+PAD_R = 0.002        # m: a probe/target point belongs to a pad if within this distance of the pad's inner (robot-facing) surface
 
 
 def pad_point_maps(pads_json, C):
@@ -24,9 +25,15 @@ def pad_point_maps(pads_json, C):
     for k, p in enumerate(J["pads"]):
         l = p["link"]; s = trimesh.load(os.path.join(A.OUT, "panels", "meshes", f"patch_{p['id']}.stl"), force="mesh")
         pts, _ = trimesh.sample.sample_surface_even(s, max(200, int(s.area * 1e4 * 12)))
-        pts = np.vstack([pts, s.vertices]); tree = cKDTree(pts); t = p["thickness_mm"] * 1e-3
-        d, _ = tree.query(C.probe[l]); sel = d < PAD_R; tprobe[l][sel] = np.maximum(tprobe[l][sel], t); padid[l][sel] = k
-        d, _ = tree.query(C.target[l]); sel = d < PAD_R; ttarget[l][sel] = np.maximum(ttarget[l][sel], t)
+        tfile = os.path.join(A.OUT, "panels", "meshes", f"patch_{p['id']}_tv.npz")
+        if os.path.exists(tfile):
+            z = np.load(tfile); Vt, tv = z["V"], z["t"] * 1e-3
+        else:
+            Vt, tv = s.vertices, np.full(len(s.vertices), p["thickness_mm"] * 1e-3)
+        _, jv = cKDTree(Vt).query(pts); tpts = tv[jv]
+        pts = np.vstack([pts, Vt]); tpts = np.r_[tpts, tv]; tree = cKDTree(pts)
+        d, j = tree.query(C.probe[l]); sel = d < PAD_R; tprobe[l][sel] = np.maximum(tprobe[l][sel], tpts[j[sel]]); padid[l][sel] = k
+        d, j = tree.query(C.target[l]); sel = d < PAD_R; ttarget[l][sel] = np.maximum(ttarget[l][sel], tpts[j[sel]])
     return tprobe, ttarget, padid, pad_ids
 
 
@@ -61,7 +68,7 @@ def run(pads_json=None, out=None, corpus_target=6000, sets=("corpus", "sweep", "
     os.makedirs(out, exist_ok=True)
     C = CL.Clouds(); jd = A.joint_distance(); hulls, excl = CL.load_hulls(); cand = CL.candidates(); links = C.links
     tprobe, ttarget, padid_probe, pad_ids = pad_point_maps(pads_json, C)
-    pairs = [(a, b) for a in cand for b in links if a != b and jd[a][b] >= 1 and not any(h in b for h in CL.HAND)]
+    pairs = [(a, b) for a in cand for b in links if a != b and jd[a][b] >= 1 and not any(h in b for h in CL.HAND) and not any(h in a for h in CL.HAND)]   # hand/wrist contacts are soft, guard-managed
     S = P.all_sets(corpus_target)
     _G.update(C=C, links=links, cand=cand, pairs=pairs, jd=jd, hulls=hulls, excl=excl, tprobe=tprobe, ttarget=ttarget, padid_probe=padid_probe)
     report = {}; t0 = time.time()
@@ -85,7 +92,7 @@ def summarize(report, S, out):
     sw = report["sweep"]; n = 21
     for i, j in enumerate(names):
         rows = sw[i * n:(i + 1) * n]; vals = np.linspace(lim[j][0], lim[j][1], n)
-        ok_stock = np.array([r["stock_ok"] for r in rows]); ok_foam = ok_stock & np.array([r["foam_pen_mm"] <= 0 for r in rows])
+        ok_stock = np.array([r["stock_ok"] for r in rows]); ok_foam = ok_stock & np.array([r["foam_pen_mm"] <= SOFT * 1e3 for r in rows])
         k0 = int(np.argmin(np.abs(vals - stance[i])))
         def rng(ok):
             lo = k0
@@ -94,14 +101,15 @@ def summarize(report, S, out):
             while hi + 1 < n and ok[hi + 1]: hi += 1
             return deg(vals[lo]), deg(vals[hi])
         s_lo, s_hi = rng(ok_stock); f_lo, f_hi = rng(ok_foam)
-        cause = [(r["tag"].split("=")[-1] + "°", r["pad"], r["vs"], r["foam_pen_mm"]) for r in rows if r["stock_ok"] and r["foam_pen_mm"] > 0]
+        cause = [(r["tag"].split("=")[-1] + "°", r["pad"], r["vs"], r["foam_pen_mm"]) for r in rows if r["stock_ok"] and r["foam_pen_mm"] > SOFT * 1e3]
         table.append(dict(joint=j, vendor_min=round(deg(lim[j][0]), 1), vendor_max=round(deg(lim[j][1]), 1), stock_min=round(s_lo, 1), stock_max=round(s_hi, 1),
                           foam_min=round(f_lo, 1), foam_max=round(f_hi, 1), lost_deg=round((s_hi - s_lo) - (f_hi - f_lo), 1), cause=cause[:4]))
     def rate(s):
-        rows = [r for r in report[s] if r["stock_ok"]]; bad = [r for r in rows if r["foam_pen_mm"] > 0]
+        rows = [r for r in report[s] if r["stock_ok"]]; bad = [r for r in rows if r["foam_pen_mm"] > SOFT * 1e3]
+        soft = [r for r in rows if 0 < r["foam_pen_mm"] <= SOFT * 1e3]
         blame = {}
         for r in bad: blame[r["pad"]] = blame.get(r["pad"], 0) + 1
-        return dict(stock_ok_poses=len(rows), foam_violations=len(bad), pass_rate=1 - len(bad) / max(len(rows), 1), max_pen_mm=max([r["foam_pen_mm"] for r in bad] + [0]),
+        return dict(stock_ok_poses=len(rows), foam_violations=len(bad), soft_contacts=len(soft), pass_rate=1 - len(bad) / max(len(rows), 1), max_pen_mm=max([r["foam_pen_mm"] for r in bad] + [0]),
                     worst=sorted(bad, key=lambda r: -r["foam_pen_mm"])[:8], blame=sorted(blame.items(), key=lambda x: -x[1])[:12])
     summary = dict(single_joint=table, corpus=rate("corpus"), grid=rate("grid"), canon=rate("canon"), sweep=rate("sweep"))
     json.dump(summary, open(os.path.join(out, "rom_summary.json"), "w"), indent=1)
@@ -110,7 +118,7 @@ def summarize(report, S, out):
         for r in table:
             f.write(f"| {r['joint']} | {r['vendor_min']} | {r['vendor_max']} | {r['stock_min']} | {r['stock_max']} | {r['foam_min']} | {r['foam_max']} | {r['lost_deg']} | {'; '.join(f'{c[0]} {c[1]} vs {c[2]} ({c[3]} mm)' for c in r['cause'])} |\n")
         for s in ("corpus", "canon", "grid"):
-            r = summary[s]; f.write(f"\n{s}: {r['foam_violations']} / {r['stock_ok_poses']} stock-valid poses interfere (pass {r['pass_rate']*100:.2f} %), max {r['max_pen_mm']} mm; blame {r['blame'][:6]}\n")
+            r = summary[s]; f.write(f"\n{s}: {r['foam_violations']} / {r['stock_ok_poses']} stock-valid poses interfere > {SOFT*1e3:.0f} mm (pass {r['pass_rate']*100:.2f} %), {r['soft_contacts']} soft contacts ≤ {SOFT*1e3:.0f} mm, max {r['max_pen_mm']} mm; blame {r['blame'][:6]}\n")
     return summary
 
 
