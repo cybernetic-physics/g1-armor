@@ -16,7 +16,8 @@ def b64img(path, w, crop=None, q=80):
 
 def tri16(m, n_max=None):
     if n_max and len(m.faces) > n_max:
-        V, F, _, _ = igl.qslim(np.asfortranarray(m.vertices, dtype=np.float64), np.asfortranarray(m.faces, dtype=np.int32), n_max)
+        import fast_simplification as fs
+        V, F = fs.simplify(np.ascontiguousarray(m.vertices, np.float64), np.ascontiguousarray(m.faces, np.int64), target_count=n_max, agg=7)
         if len(F) >= 50:
             m = trimesh.Trimesh(V, F, process=True)
     Vq = np.round(m.vertices[m.faces].reshape(-1, 3) * 10000).astype(np.int16)   # 0.1 mm units from metres
@@ -46,7 +47,25 @@ def build():
         else:
             s = trimesh.load(os.path.join(PANELS, "meshes", p["stl"]), force="mesh")
         s.apply_transform(fk.pose(p["link"]))
-        meshes.append(dict(name=p["id"], kind="foam", t=p["thickness_mm"], **tri16(s, 4000)))
+        rec = dict(name=p["id"], kind="foam", t=p["thickness_mm"], **tri16(s, 4000))
+        # fold morph: cut mesh (seams/darts open) with matching flat uv, decimated with vertex tracking
+        cf = os.path.join(PANELS, "meshes", f"cut_{p['id']}_uv.npz")
+        if os.path.exists(cf):
+            z = np.load(cf); V, F, uv = z["V"], z["F"].astype(np.int32), z["uv"]
+            if len(F) > 1800:
+                import fast_simplification as fs
+                _, _, collapses = fs.simplify(np.ascontiguousarray(V, np.float64), np.ascontiguousarray(F, np.int64), target_count=1800, agg=7, return_collapses=True)
+                Vd, Fd, imap = fs.replay_simplification(np.ascontiguousarray(V, np.float64), np.ascontiguousarray(F, np.int64), collapses)
+                if len(Fd) > 30:
+                    uvd = np.zeros((len(Vd), 2)); cnt = np.zeros(len(Vd))
+                    np.add.at(uvd, imap, uv); np.add.at(cnt, imap, 1); uvd /= np.maximum(cnt, 1)[:, None]
+                    V, F, uv = Vd, Fd.astype(np.int32), uvd
+            T = fk.pose(p["link"]); Vw = V @ T[:3, :3].T + T[:3, 3]
+            rec["m3"] = base64.b64encode(np.round(Vw[F].reshape(-1, 3) * 10000).astype(np.int16).tobytes()).decode()
+            uvc = uv - uv.mean(0)
+            rec["m2"] = base64.b64encode(np.round(uvc[F].reshape(-1, 2) * 10000).astype(np.int16).tobytes()).decode()
+            rec["mn"] = int(len(F) * 3)
+        meshes.append(rec)
     outl = {}; sheets = {}; stats = {}
     for t in ("6p35mm", "3p175mm", "1p5875mm"):
         d = os.path.join(A.OUT, "patterns", t)
@@ -57,7 +76,7 @@ def build():
         for k in sorted(pj["sheets"], key=int):
             svg = open(os.path.join(d, f"sheet{k}.svg")).read()
             sheets[t].append(re.sub(r"<\?xml[^>]*\?>", "", svg).replace("<svg ", '<svg preserveAspectRatio="xMinYMin meet" style="width:100%;height:auto" ', 1))
-    pieces = [dict(id=p["id"], link=p["link"], side=p["side"], t=p["thickness_mm"], area=p["area_cm2"], bbox=p["flat_bbox_mm"], stretch=p.get("strain_p98_pct", p["max_stretch_pct"]), compress=p["max_compress_pct"], ang=p["max_angular_deg"], cls=("installable" if p.get("installable") else "check"), rms=p.get("rms_strain_pct"), seam=p.get("seam"), darts=p.get("darts", 0), folds=p.get("folds", 0), skived=p.get("skived_cm2", 0), vol=p["volume_cm3"], mass_g=cm[p["id"]]["mass_g"]["180"] if p["id"] in cm else None) for p in pads]
+    pieces = [dict(id=p["id"], link=p["link"], side=p["side"], t=p["thickness_mm"], area=p["area_cm2"], bbox=p["flat_bbox_mm"], stretch=p.get("strain_p98_pct", p["max_stretch_pct"]), compress=p["max_compress_pct"], ang=p["max_angular_deg"], cls=("installable" if p.get("installable") else "check"), rms=p.get("rms_strain_pct"), seam=p.get("seam"), darts=p.get("darts", 0), folds=p.get("folds", 0), layer=p.get("layer", "base"), skived=0, vol=p["volume_cm3"], mass_g=cm[p["id"]]["mass_g"]["180"] if p["id"] in cm else None) for p in pads]
     data = dict(meshes=meshes, pieces=pieces, outlines=outl, sheets=sheets, stats=stats, cover=cover, mass={k: v for k, v in mass.items() if k != "pads"}, rom=rom, hist=hist, keepouts=TM.keepouts())
     imgs = dict(op=b64img(os.path.join(A.OUT, "thickness", "thickness_op_4up.png"), 1400), foam=b64img(os.path.join(A.OUT, "model", "foam_4up.png"), 1400))
     html = TEMPLATE.replace("__DATA__", json.dumps(data).replace("</script", "<\\/script")).replace("__IMG_OP__", imgs["op"]).replace("__IMG_FOAM__", imgs["foam"])
@@ -121,9 +140,10 @@ code{font-family:var(--mono);font-size:.92em}
 
 <section><aside>Viewer<small>drag orbit · wheel zoom · right-drag pan</small></aside><div>
 <h2>The robot wearing the full set</h2>
-<p>One wrap per link half: seam on the inner side of limbs / front of the trunk, relief darts where double curvature exceeds what the sheet stretches to (15 / 10 / 8 % for 1/16 / 1/8 / 1/4"), dashed fold lines where the shell creases tighter than the foam's bend radius (2 t), and hatched skive zones where the pad must be thinned to the local clearance — cut, skive, then wrap.</p>
+<p style="font-size:13px;color:var(--ink2)">Click a piece: it appears as its flat cutting pattern in front of the robot and folds onto its place (seams and darts open as it wraps). Drag the fold slider to scrub.</p>
+<p>Two layers, no sanding: a 1/16" <b>base</b> wrap covers each link (one clean outline — any spot that cannot take foam is opened to the edge as a short notch), and <b>top</b> pieces stack on it where the clearance allows more (1/8" where the map permits 1/4", 1/16" where it permits 1/8"). Every piece: opening seam on the hidden side, red relief darts where double curvature exceeds the sheet's stretch (15 / 10 / 8 %), dashed fold lines where the shell creases tighter than 2 t, outlines smoothed to remove mesh jaggies.</p>
 <div class="vw"><div class="canvaswrap"><canvas id="gl"></canvas>
-<div class="vctl"><label><input type="checkbox" id="c-robot" checked> shells</label><label><input type="checkbox" id="c-6p35" checked> <i class="sw" style="background:var(--r)"></i>1/4"</label><label><input type="checkbox" id="c-3p175" checked> <i class="sw" style="background:var(--o)"></i>1/8"</label><label><input type="checkbox" id="c-1p5875" checked> <i class="sw" style="background:var(--y)"></i>1/16"</label><label><input type="checkbox" id="c-xray"> x-ray</label><button id="c-reset" type="button">reset</button></div></div>
+<div class="vctl"><label><input type="range" id="fold" min="0" max="1" step="0.01" value="1" style="width:110px"> fold</label><button id="play" type="button">▶ fold</button><label><input type="checkbox" id="c-robot" checked> shells</label><label><input type="checkbox" id="c-6p35" checked> <i class="sw" style="background:var(--r)"></i>1/4"</label><label><input type="checkbox" id="c-3p175" checked> <i class="sw" style="background:var(--o)"></i>1/8"</label><label><input type="checkbox" id="c-1p5875" checked> <i class="sw" style="background:var(--y)"></i>1/16"</label><label><input type="checkbox" id="c-xray"> x-ray</label><button id="c-reset" type="button">reset</button></div></div>
 <div class="plist" id="plist"></div></div>
 <div class="pdetail"><div class="pdz" id="pdsvg"></div><div class="pdt" id="pdtext">Select a piece to see its flat pattern at true proportions and where it sits on the robot.</div></div>
 </div></section>
@@ -156,7 +176,7 @@ code{font-family:var(--mono);font-size:.92em}
 </div></section>
 
 <section><aside>Method<small>reproducible</small></aside><div>
-<div class="flow"><b>make all</b>: inventory → shells (8 mm rolling-ball envelope) → swept clearance (corpus · sweeps · 47 pair grids · canonical; stock self-collision filter) → thickness map (exposure ∧ clearance ∧ keep-outs) → <b>wrap</b> (whole-link regions, priority thickness, local skive to the map, opening seam, mid-surface ARAP flatten, darts, fold lines, halves only when strain demands) → <b>rom</b> (per-pose interference with local thickness; soft ≤ 1 mm vs hard) → mass/COM → foam URDF + MJCF → fabrication package → this report</div>
+<div class="flow"><b>make all</b>: inventory → shells (8 mm rolling-ball envelope) → swept clearance (corpus · sweeps · 47 pair grids · canonical; stock self-collision filter) → thickness map (exposure ∧ clearance ∧ keep-outs) → <b>wrap</b> (whole-link base at 1/16", stacked top layers where clearance allows, holes notched to the edge, opening seam, mid-surface ARAP flatten, darts, fold lines, halves only when strain demands) → <b>rom</b> (per-pose interference with stacked thickness; soft ≤ 1 mm vs hard) → mass/COM → foam URDF + MJCF → fabrication package → this report</div>
 <div class="find" style="margin-top:14px">
 <div><b>What is conservative</b><p>Clearance is point-sampled (≤2 mm error, budgeted), the shell bridges concavities under 16 mm, both opposing surfaces are assumed padded, and the 8 mm map radius spreads every recessed clearance to its neighbourhood — panels stop short of seams rather than touching them.</p></div>
 <div><b>What is not covered</b><p>Head (LiDAR, cameras), palms, feet and the torso rear band (battery/ports — verify the extent on the robot), plus the mating seams where links nest with less than 4 mm of clearance at some recorded pose — those become cut-outs inside the wraps.</p></div>
@@ -167,21 +187,30 @@ code{font-family:var(--mono);font-size:.92em}
 <script>
 (()=>{
 const D=JSON.parse(document.getElementById('vdata').textContent);
-const P=D.pieces, tot=P.reduce((s,p)=>s+p.area,0), byT=t=>P.filter(p=>p.t===t).reduce((s,p)=>s+p.area,0);
+const P=D.pieces, tot=P.filter(p=>p.layer==='base').reduce((s,p)=>s+p.area,0), byT=t=>P.filter(p=>p.t===t).reduce((s,p)=>s+p.area,0);
 const expo=Object.values(D.cover).reduce((s,c)=>s+c.exposed_cm2,0);
-const region=Object.values(D.cover).reduce((s,c)=>s+(c.wrap_region_cm2||0),0), skived=P.reduce((s,p)=>s+(p.skived||0),0);
-document.getElementById('meta').innerHTML=`<div>pieces</div><div>${P.length} wraps · ${(tot/1e4).toFixed(3)} m² foam · 1/4" ${byT(6.35).toFixed(0)} · 1/8" ${byT(3.175).toFixed(0)} · 1/16" ${byT(1.5875).toFixed(0)} cm² · ${skived.toFixed(0)} cm² skived thinner near joints</div><div>coverage</div><div>${(100*tot/region).toFixed(0)} % of the ${(region/1e4).toFixed(2)} m² wrappable surface (exposed, not keep-out, not a mating seam)</div><div>mass</div><div>${D.mass.total_g['180']} g at 180 kg/m³ (${D.mass.total_g['120']}–${D.mass.total_g['250']} g over 120–250)</div><div>acceptance</div><div>recorded envelope pass ${(D.rom.corpus.pass_rate*100).toFixed(2)} % · canonical ${(D.rom.canon.pass_rate*100).toFixed(0)} % · vendor grids ${(D.rom.grid.pass_rate*100).toFixed(1)} %</div><div>stock</div><div>${Object.entries(D.stats).map(([k,v])=>k+': '+v.n_sheets+' sheet'+(v.n_sheets>1?'s':'')).join(' · ')}</div><div>date</div><div>2026-08-29</div>`;
+const region=Object.values(D.cover).reduce((s,c)=>s+(c.wrap_region_cm2||0),0), base=P.filter(p=>p.layer==='base'), top=P.filter(p=>p.layer==='top'), baseA=base.reduce((s,p)=>s+p.area,0), topA=top.reduce((s,p)=>s+p.area,0);
+document.getElementById('meta').innerHTML=`<div>pieces</div><div>${base.length} base wraps (1/16", ${(baseA/1e4).toFixed(2)} m²) + ${top.length} top pieces (${(topA/1e4).toFixed(2)} m²: 1/8" ${top.filter(p=>p.t>2).reduce((s,p)=>s+p.area,0).toFixed(0)} · 1/16" ${top.filter(p=>p.t<2).reduce((s,p)=>s+p.area,0).toFixed(0)} cm²)</div><div>coverage</div><div>${(100*baseA/region).toFixed(0)} % of the ${(region/1e4).toFixed(2)} m² wrappable surface (exposed, not keep-out, not a mating seam)</div><div>mass</div><div>${D.mass.total_g['180']} g at 180 kg/m³ (${D.mass.total_g['120']}–${D.mass.total_g['250']} g over 120–250)</div><div>acceptance</div><div>recorded envelope pass ${(D.rom.corpus.pass_rate*100).toFixed(2)} % · canonical ${(D.rom.canon.pass_rate*100).toFixed(0)} % · vendor grids ${(D.rom.grid.pass_rate*100).toFixed(1)} %</div><div>stock</div><div>${Object.entries(D.stats).map(([k,v])=>k+': '+v.n_sheets+' sheet'+(v.n_sheets>1?'s':'')).join(' · ')}</div><div>date</div><div>2026-08-29</div>`;
 const cv=document.getElementById('gl'); const gl=cv.getContext('webgl2',{antialias:true});
 const vs=`#version 300 es
-in vec3 p; uniform mat4 mvp,mv; out vec3 vp; void main(){vec3 q=p*0.0001; vp=(mv*vec4(q,1.)).xyz; gl_Position=mvp*vec4(q,1.);}`;
+in vec3 p; in vec3 p2; uniform mat4 mvp,mv; uniform float fold; out vec3 vp; void main(){vec3 q=mix(p2,p*0.0001,fold); vp=(mv*vec4(q,1.)).xyz; gl_Position=mvp*vec4(q,1.);}`;
 const fs=`#version 300 es
 precision highp float; in vec3 vp; uniform vec4 col; out vec4 o; void main(){vec3 n=normalize(cross(dFdx(vp),dFdy(vp))); float d=max(dot(n,normalize(vec3(.3,.5,.8))),0.); float r=max(dot(n,normalize(vec3(-.5,.2,.6))),0.); o=vec4(col.rgb*(0.32+0.58*d+0.18*r),col.a);}`;
 function sh(t,s){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);return x;}
-const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.bindAttribLocation(pr,0,'p');gl.linkProgram(pr);gl.useProgram(pr);
-const U={mvp:gl.getUniformLocation(pr,'mvp'),mv:gl.getUniformLocation(pr,'mv'),col:gl.getUniformLocation(pr,'col')};
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.bindAttribLocation(pr,0,'p');gl.bindAttribLocation(pr,1,'p2');gl.linkProgram(pr);gl.useProgram(pr);
+const U={mvp:gl.getUniformLocation(pr,'mvp'),mv:gl.getUniformLocation(pr,'mv'),col:gl.getUniformLocation(pr,'col'),fold:gl.getUniformLocation(pr,'fold')};
 const dec=s=>{const b=atob(s);const a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a;};
-const meshes=D.meshes.map(m=>{const f=new Int16Array(dec(m.pos).buffer);const vao=gl.createVertexArray();gl.bindVertexArray(vao);const bo=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bo);gl.bufferData(gl.ARRAY_BUFFER,f,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.SHORT,false,0,0);
- let c=[0,0,0];for(let i=0;i<f.length;i+=3){c[0]+=f[i];c[1]+=f[i+1];c[2]+=f[i+2];}c=c.map(v=>v/(f.length/3)*0.0001);return {...m,vao,n:f.length/3,c};});
+const meshes=D.meshes.map(m=>{const f=new Int16Array(dec(m.pos).buffer);const vao=gl.createVertexArray();gl.bindVertexArray(vao);const bo=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bo);gl.bufferData(gl.ARRAY_BUFFER,f,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.SHORT,false,0,0);gl.disableVertexAttribArray(1);
+ let c=[0,0,0];for(let i=0;i<f.length;i+=3){c[0]+=f[i];c[1]+=f[i+1];c[2]+=f[i+2];}c=c.map(v=>v/(f.length/3)*0.0001);
+ const r={...m,vao,n:f.length/3,c};
+ if(m.m3){r.m3=new Int16Array(dec(m.m3).buffer);r.m2=new Int16Array(dec(m.m2).buffer);r.mvao=gl.createVertexArray();gl.bindVertexArray(r.mvao);const b3=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b3);gl.bufferData(gl.ARRAY_BUFFER,r.m3,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.SHORT,false,0,0);r.b2=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,r.b2);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(r.m3.length),gl.DYNAMIC_DRAW);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.FLOAT,false,0,0);}
+ return r;});
+let fold=1;
+function flatLayout(m){/* flat sheet in the camera plane, 0.35 m in front of the piece, true scale */
+ const eye=[cam.tgt[0]+cam.dist*Math.cos(cam.el)*Math.cos(cam.az),cam.tgt[1]+cam.dist*Math.cos(cam.el)*Math.sin(cam.az),cam.tgt[2]+cam.dist*Math.sin(cam.el)];
+ const z=norm(sub(eye,m.c)),x=norm(cross([0,0,1],z)),y=cross(z,x);const o=[m.c[0]+z[0]*0.3,m.c[1]+z[1]*0.3,m.c[2]+z[2]*0.3];
+ const out=new Float32Array(m.m3.length);for(let i=0,k=0;i<m.m2.length;i+=2,k+=3){const u=m.m2[i]*0.0001,v=m.m2[i+1]*0.0001;out[k]=o[0]+x[0]*u+y[0]*v;out[k+1]=o[1]+x[1]*u+y[1]*v;out[k+2]=o[2]+x[2]*u+y[2]*v;}
+ gl.bindBuffer(gl.ARRAY_BUFFER,m.b2);gl.bufferSubData(gl.ARRAY_BUFFER,0,out);}
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();const hex=h=>{h=h.replace('#','');return [0,2,4].map(i=>parseInt(h.slice(i,i+2),16)/255);};
 let sel=null;const state={robot:true,'6p35':true,'3p175':true,'1p5875':true,xray:false};const cam={az:2.4,el:0.3,dist:1.7,tgt:[0,0,-0.15]};
 const sub=(a,b)=>a.map((v,i)=>v-b[i]),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),norm=a=>{const l=Math.hypot(...a);return a.map(v=>v/l)},cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
@@ -191,24 +220,29 @@ function mat(){const a=cv.clientWidth/cv.clientHeight,f=1/Math.tan(0.45),n=0.05,
  const z=norm(sub(eye,cam.tgt)),x=norm(cross([0,0,1],z)),y=cross(z,x);const V=[x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,eye),-dot(y,eye),-dot(z,eye),1];return {mv:V,mvp:mul(Pm,V)};}
 function draw(){const dpr=devicePixelRatio||1,w=cv.clientWidth*dpr|0,h=cv.clientHeight*dpr|0;if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}gl.viewport(0,0,w,h);
  const bg=hex(css('--panel'));gl.clearColor(bg[0],bg[1],bg[2],1);gl.enable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
- const {mv,mvp}=mat();gl.uniformMatrix4fv(U.mvp,false,mvp);gl.uniformMatrix4fv(U.mv,false,mv);
+ const {mv,mvp}=mat();gl.uniformMatrix4fv(U.mvp,false,mvp);gl.uniformMatrix4fv(U.mv,false,mv);gl.uniform1f(U.fold,1);
  const shell=hex(css('--bg')).map(v=>v*0.9),C={6.35:hex(css('--r')),3.175:hex(css('--o')),1.5875:hex(css('--y'))},st=hex(css('--steel'));
  gl.depthMask(true);
- for(const m of meshes){if(m.kind==='foam'){const k=String(m.t).replace('.','p');if(!state[k])continue;const c=sel===m.name?st:C[m.t];gl.uniform4f(U.col,c[0],c[1],c[2],1);gl.bindVertexArray(m.vao);gl.drawArrays(gl.TRIANGLES,0,m.n);}}
+ for(const m of meshes){if(m.kind==='foam'){const k=String(m.t).replace('.','p');if(!state[k])continue;
+  if(sel===m.name&&m.mvao){flatLayout(m);gl.uniform1f(U.fold,fold);gl.uniform4f(U.col,st[0],st[1],st[2],1);gl.bindVertexArray(m.mvao);gl.drawArrays(gl.TRIANGLES,0,m.mn);gl.uniform1f(U.fold,1);continue;}
+  const c=sel===m.name?st:C[m.t];gl.uniform4f(U.col,c[0],c[1],c[2],1);gl.bindVertexArray(m.vao);gl.drawArrays(gl.TRIANGLES,0,m.n);}}
  for(const m of meshes){if(m.kind==='robot'&&state.robot){gl.depthMask(!state.xray);gl.uniform4f(U.col,shell[0],shell[1],shell[2],state.xray?0.22:1);gl.bindVertexArray(m.vao);gl.drawArrays(gl.TRIANGLES,0,m.n);}}
  gl.depthMask(true);}
 let drag=null;cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,b:e.button};cv.setPointerCapture(e.pointerId);});
 cv.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;if(drag.b===2||e.shiftKey){const s=cam.dist*0.0015;cam.tgt[0]+=dx*Math.sin(cam.az)*s;cam.tgt[1]-=dx*Math.cos(cam.az)*s;cam.tgt[2]+=dy*s;}else{cam.az-=dx*0.008;cam.el=Math.max(-1.5,Math.min(1.5,cam.el+dy*0.008));}draw();});
 cv.addEventListener('pointerup',()=>drag=null);cv.addEventListener('contextmenu',e=>e.preventDefault());cv.addEventListener('wheel',e=>{e.preventDefault();cam.dist=Math.max(0.25,Math.min(6,cam.dist*Math.exp(e.deltaY*0.0012)));draw();},{passive:false});
 for(const k of ['robot','6p35','3p175','1p5875','xray'])document.getElementById('c-'+k).addEventListener('change',e=>{state[k]=e.target.checked;draw();});
-document.getElementById('c-reset').addEventListener('click',()=>{Object.assign(cam,{az:2.4,el:0.3,dist:1.7,tgt:[0,0,-0.15]});sel=null;draw();});
+document.getElementById('c-reset').addEventListener('click',()=>{Object.assign(cam,{az:2.4,el:0.3,dist:1.7,tgt:[0,0,-0.15]});sel=null;fold=1;document.getElementById('fold').value=1;draw();});
+document.getElementById('fold').addEventListener('input',e=>{fold=+e.target.value;draw();});
+let anim=null;function playFold(){if(anim)cancelAnimationFrame(anim);const t0=performance.now();fold=0;const step=t=>{fold=Math.min(1,(t-t0)/2500);document.getElementById('fold').value=fold;draw();if(fold<1)anim=requestAnimationFrame(step);};anim=requestAnimationFrame(step);}
+document.getElementById('play').addEventListener('click',playFold);
 const pl=document.getElementById('plist'),pd=document.getElementById('pdsvg'),pt=document.getElementById('pdtext');const groups={};for(const p of P)(groups[p.link]??=[]).push(p);
 for(const [link,ps] of Object.entries(groups)){const h=document.createElement('div');h.className='ph';h.textContent=link.replace('_link','').replaceAll('_',' ')+' · '+ps.length+' · '+ps.reduce((s,p)=>s+p.area,0).toFixed(0)+' cm²';pl.appendChild(h);
  for(const p of ps){const b=document.createElement('button');b.className='pl';b.type='button';b.innerHTML=`<span class="dot" style="background:var(${p.t>5?'--r':(p.t>2?'--o':'--y')})"></span><span><b>${p.id}</b><br><small>${p.area.toFixed(0)} cm² · rms ${p.rms}% · ${p.darts} darts</small></span><small>${p.bbox[0].toFixed(0)}×${p.bbox[1].toFixed(0)}</small>`;b.addEventListener('click',()=>select(p,b));pl.appendChild(b);}}
-function select(p,b){sel=p.id;[...pl.querySelectorAll('.pl')].forEach(x=>x.classList.toggle('on',x===b));const m=meshes.find(x=>x.name===p.id);if(m){cam.tgt=[...m.c];cam.dist=0.6;}draw();
+function select(p,b){sel=p.id;[...pl.querySelectorAll('.pl')].forEach(x=>x.classList.toggle('on',x===b));const m=meshes.find(x=>x.name===p.id);if(m){cam.tgt=[...m.c];cam.dist=0.75;}playFold();
  const o=D.outlines[p.id];if(!o){pd.innerHTML='';pt.innerHTML='<b>'+p.id+'</b>no outline';return;}const pth=pts=>'M'+pts.map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join('L')+'Z';
  pd.innerHTML=`<svg viewBox="-6 -6 ${o.w+12} ${o.h+14}" xmlns="http://www.w3.org/2000/svg"><path d="${pth(o.ext)}" fill="var(${p.t>5?'--r':(p.t>2?'--o':'--y')})" fill-opacity=".3" stroke="var(--ink)" stroke-width=".8"/>${o.holes.map(h=>`<path d="${pth(h)}" fill="var(--panel)" stroke="var(--r)" stroke-width=".8"/>`).join('')}<line x1="0" y1="${o.h+3}" x2="50" y2="${o.h+3}" stroke="var(--ink)" stroke-width=".8"/><text x="0" y="${o.h+6}" font-size="3" font-family="IBM Plex Mono" fill="var(--ink2)">50 mm</text></svg>`;
- pt.innerHTML=`<b>${p.id}</b><table><tr><td>link</td><td>${p.link} (${p.side})</td></tr><tr><td>thickness</td><td>${p.t} mm</td></tr><tr><td>area</td><td>${p.area.toFixed(1)} cm² · ${p.vol.toFixed(1)} cm³ · ${p.mass_g?p.mass_g.toFixed(1):'–'} g</td></tr><tr><td>flat bbox</td><td>${p.bbox[0].toFixed(1)} × ${p.bbox[1].toFixed(1)} mm</td></tr><tr><td>strain</td><td>p98 ${p.stretch} % · rms ${p.rms} % · ${p.cls==='installable'?'<span class="cls cls-minor">installable</span>':'<span class="cls cls-moderate">check</span>'}</td></tr><tr><td>construction</td><td>${p.seam?'opening seam on the hidden side · ':''}${p.darts} relief darts · ${p.folds} fold lines · ${p.skived.toFixed(0)} cm² skived thinner (green zones)</td></tr></table>`;}
+ pt.innerHTML=`<b>${p.id}</b><table><tr><td>link</td><td>${p.link} (${p.side})</td></tr><tr><td>thickness</td><td>${p.t} mm</td></tr><tr><td>area</td><td>${p.area.toFixed(1)} cm² · ${p.vol.toFixed(1)} cm³ · ${p.mass_g?p.mass_g.toFixed(1):'–'} g</td></tr><tr><td>flat bbox</td><td>${p.bbox[0].toFixed(1)} × ${p.bbox[1].toFixed(1)} mm</td></tr><tr><td>strain</td><td>p98 ${p.stretch} % · rms ${p.rms} % · ${p.cls==='installable'?'<span class="cls cls-minor">installable</span>':'<span class="cls cls-moderate">check</span>'}</td></tr><tr><td>construction</td><td>${p.layer==='top'?'TOP layer — stacks on the base':'BASE layer'} · ${p.seam?'opening seam on the hidden side · ':''}${p.darts} relief darts · ${p.folds} fold lines</td></tr></table>`;}
 // ROM
 const R=D.rom;const rs=document.getElementById('romstat');const f=(s,n)=>`<div><b>${n}</b><p>${s.foam_violations} of ${s.stock_ok_poses} stock-valid poses interfere · pass ${(s.pass_rate*100).toFixed(2)} % · max ${s.max_pen_mm} mm${s.blame.length?' · blame '+s.blame.slice(0,3).map(b=>b[0]+' ('+b[1]+')').join(', '):''}</p></div>`;
 rs.innerHTML=f(R.corpus,'Recorded envelope')+f(R.canon,'Canonical poses')+f(R.grid,'Vendor-limit pair grids')+f(R.sweep,'Vendor-limit single sweeps');

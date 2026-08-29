@@ -14,7 +14,8 @@ PAGES = {"letter": (215.9, 279.4), "a4": (210.0, 297.0)}
 PAGE_MARGIN = 10.0
 OVERLAP = 12.0
 SIMPLIFY_MM = 0.15
-SMOOTH_MM = 2.0     # corner-rounding radius applied to cut outlines (removes mesh-edge jaggies)
+SMOOTH_MM = 3.0     # morphological open+close radius on cut outlines: spikes/notches narrower than this vanish, 90° corners survive
+SIMPLIFY_OUT_MM = 1.0
 
 
 class Piece:
@@ -26,13 +27,13 @@ class Piece:
         outer = Polygon(uv_mm[loops[0]])
         holes = [uv_mm[l] for l in loops[1:] if len(l) >= 3]
         poly = Polygon(outer.exterior.coords, holes).buffer(0)
-        for r in (SMOOTH_MM, SMOOTH_MM / 2, 0.0):          # de-spike edges; back off on thin pieces
-            sm = poly.buffer(-r, join_style=1).buffer(r, join_style=1) if r else poly
+        for r in (SMOOTH_MM, SMOOTH_MM / 2, 0.0):          # open (kill spikes) then close (fill nicks); back off on thin pieces
+            sm = poly.buffer(-r, join_style=1).buffer(2 * r, join_style=1).buffer(-r, join_style=1) if r else poly
             if sm.geom_type == "MultiPolygon":
                 sm = max(sm.geoms, key=lambda g: g.area)
-            if not sm.is_empty and sm.area > 0.8 * poly.area:
+            if not sm.is_empty and sm.area > 0.85 * poly.area:
                 poly = sm; break
-        poly = poly.simplify(SIMPLIFY_MM)
+        poly = poly.simplify(SIMPLIFY_OUT_MM)
         if poly.geom_type != "Polygon" or poly.is_empty:
             polys = [g for g in getattr(poly, "geoms", [poly]) if g.geom_type == "Polygon" and not g.is_empty]
             poly = max(polys, key=lambda g: g.area) if polys else Polygon([(0, 0), (1, 0), (1, 1)])

@@ -38,6 +38,10 @@ def region(link, fm):
     selfocc = np.zeros(len(c), bool)
     if len(ridx): selfocc[ridx] = np.linalg.norm(loc - c[ridx], axis=1) < 0.06
     allowed = np.where(t_op >= 1.5875, t_op, np.where(d_op >= SOFT_SKIN_CLEAR, 1.5875, 0.0))
+    # raw-STL probes are finer than the decimated shell near seams: a face inherits the minimum probe allowance within 5 mm
+    pr, ta = probe_allowed(link); pt = cKDTree(pr); c0 = m.triangles_center
+    for i, nb in enumerate(pt.query_ball_point(c0, 0.005)):
+        if nb: allowed[i] = min(allowed[i], float(ta[nb].min()))
     mask = ~selfocc & ~ko & (allowed > 0)
     mask = PN.regularize_mask(m, mask, r_open=0.003, r_close=0.010, min_hole_cm2=30.0, min_area_cm2=6.0) & ~ko
     allowed = np.where(mask & (allowed == 0) & (d_op >= SOFT_SKIN_CLEAR), 1.5875, allowed)   # bridged pinholes → skin only where the skin fits; nested gaps stay 0 = cut-out
@@ -146,7 +150,7 @@ def flatten_with_darts(patch: trimesh.Trimesh, t_mm: float, min_dart_depth=0.015
         ncomp = connected_components(edge_graph(V2, F2), directed=False)[0]
         if ncomp > 1 or len(FL.boundary_loops(F2)) == 0:
             break                                                   # this dart would sever the piece; keep the previous state
-        V, F = V2, F2; darts.append(dict(length_mm=float(dist[tgt] * 1e3)))
+        V, F = V2, F2; darts.append(dict(length_mm=float(dist[tgt] * 1e3), path3=V[path].copy()))
     return trimesh.Trimesh(V, F, process=False), uv, met, darts
 
 
@@ -188,17 +192,36 @@ def probe_allowed(link):
     return _PROBE_CACHE[link]
 
 
-def local_thickness(p: trimesh.Trimesh, m: trimesh.Trimesh, allowed, t_pad, link=None):
-    """Per-vertex foam thickness (mm): the pad's thickness, skived to the minimum the map allows within 6 mm on the shell
-    and — when the link is known — within 5 mm on the raw clearance probes (finer than the decimated shell)."""
-    tree = cKDTree(m.triangles_center); tv = np.full(len(p.vertices), float(t_pad))
-    for i, nb in enumerate(tree.query_ball_point(p.vertices, 0.006)):
-        if nb: tv[i] = min(t_pad, float(allowed[nb].min()))
-    if link is not None:
-        pr, ta = probe_allowed(link); pt = cKDTree(pr)
-        for i, nb in enumerate(pt.query_ball_point(p.vertices, 0.005)):
-            if nb: tv[i] = min(tv[i], float(ta[nb].min()))
-    return tv
+def notch_holes(p: trimesh.Trimesh):
+    """Open every interior hole to the nearest point of the outer boundary with a slit, so the outline is one clean loop.
+    Returns (mesh, list of notch paths as 3-D polylines)."""
+    V, F = p.vertices.copy(), p.faces.copy(); paths3 = []
+    for _ in range(12):
+        loops = [np.array(l) for l in FL.boundary_loops(F)]
+        if len(loops) < 2: break
+        L = [np.linalg.norm(np.diff(V[np.r_[l, l[0]]], axis=0), axis=1).sum() for l in loops]
+        outer = loops[int(np.argmax(L))]; holes = [l for k, l in enumerate(loops) if k != int(np.argmax(L))]
+        h = max(holes, key=len); g = edge_graph(V, F)
+        dist, pred, _ = dijkstra(g, indices=h, min_only=True, return_predecessors=True)
+        fin = outer[np.isfinite(dist[outer])]
+        if len(fin) == 0: break
+        tgt = int(fin[np.argmin(dist[fin])]); path = [tgt]
+        while pred[path[-1]] >= 0: path.append(int(pred[path[-1]]))
+        if len(path) < 2: break
+        V2, F2 = cut_path(V, F, path)
+        from scipy.sparse.csgraph import connected_components
+        if connected_components(edge_graph(V2, F2), directed=False)[0] > 1: break
+        paths3.append(V[path].copy()); V, F = V2, F2
+    return trimesh.Trimesh(V, F, process=False), paths3
+
+
+def layer_regions(m, mask, allowed, link):
+    """Base = whole wrap region at 1/16". Top = one clean region per link where the stack fits:
+    +1/8" where the map allows 1/4" (total 4.76 mm), else +1/16" where it allows 1/8" (total 3.175 mm)."""
+    fa = m.area_faces
+    top6 = PN.regularize_mask(m, mask & (allowed >= 6.35), r_open=0.010, r_close=0.008, min_hole_cm2=60.0, min_area_cm2=40.0) & mask
+    top3 = PN.regularize_mask(m, mask & (allowed >= 3.175) & ~top6, r_open=0.010, r_close=0.008, min_hole_cm2=60.0, min_area_cm2=40.0) & mask & ~top6
+    return [("base", 1.5875, mask & (allowed > 0)), ("top", 3.175, top6 & (allowed > 0)), ("top", 1.5875, top3 & (allowed > 0))]
 
 
 def variable_solid(p: trimesh.Trimesh, tv_mm):
@@ -209,49 +232,53 @@ def variable_solid(p: trimesh.Trimesh, tv_mm):
     s = trimesh.Trimesh(V, np.vstack(Fs), process=False); s.fix_normals(); return s
 
 
+def _flatten_piece(p, m, t, link, ci, depth, seen, out, layer, gap_mm, region_faces=None):
+    if len(p.faces) > 12000:
+        import fast_simplification as fs
+        Vd, Fd = fs.simplify(np.ascontiguousarray(p.vertices, np.float64), np.ascontiguousarray(p.faces, np.int64), target_count=12000, agg=7)
+        if len(Fd) > 100: p = PN.clean_patch(trimesh.Trimesh(Vd, Fd, process=True))
+    if p.is_empty or len(p.faces) < 20: return
+    p, notches3 = notch_holes(p)                                          # no interior cut-outs
+    mid = p.copy(); mid.vertices = mid.vertices + mid.vertex_normals * ((gap_mm + t / 2) * 1e-3)   # this layer's mid-surface
+    trimesh.smoothing.filter_taubin(mid, lamb=0.5, nu=-0.53, iterations=6)
+    V2, F2, seam = open_seam(mid.vertices.copy(), mid.faces.copy(), link)
+    mid = trimesh.Trimesh(V2, F2, process=False)
+    try:
+        cut, uv, met, darts = flatten_with_darts(mid, t)
+    except Exception as e:
+        print(f"  {link} {layer} region {ci} depth {depth}: flatten failed ({e}); skipped {p.area*1e4:.0f} cm²", flush=True); return
+    if met["strain_p98"] > SPLIT_FACTOR * ALLOW_STRETCH[t] and depth < 2 and p.area * 1e4 > 60:
+        hs = halves(p, link)
+        if len(hs) == 2:
+            for h in hs: _flatten_piece(h, m, t, link, ci, depth + 1, seen, out, layer, gap_mm, region_faces)
+            return
+    sig = (layer, round(p.area * 1e6), len(p.faces))
+    if sig in seen: return
+    seen.add(sig)
+    folds = fold_lines(cut, uv, t)
+    # cut lines (darts + notches) in pattern space: map 3-D path points to the nearest cut-mesh vertex → uv
+    from scipy.spatial import cKDTree as _KD
+    kd = _KD(cut.vertices); cutlines = []
+    for pth in [d["path3"] for d in darts] + notches3:
+        _, j = kd.query(pth); cutlines.append(uv[j] * 1e3)
+    solid = PN.foam_solid(p, t * 1e-3, gap_mm * 1e-3)
+    met["installable"] = met["edge_elong_rms"] <= INSTALL_RMS[t]
+    out.append(dict(link=link, region=ci, depth=depth, layer=layer, gap_mm=gap_mm, t=t, patch=p, cut=cut, uv=uv, met=met, darts=darts, folds=folds, cutlines=cutlines, seam=seam is not None, solid=solid, region_faces=region_faces,
+                    area_cm2=p.area * 1e4, volume_cm3=abs(solid.volume) * 1e6))
+
+
 def build_one(link, fm, t=None):
-    m, mask, allowed = region(link, fm); t = t or link_thickness(link)
-    out = []
-    comps = [PN.clean_patch(m.submesh([faces], append=True, repair=False)) for faces in PN.region_components(m, mask, 6.0)]
-    queue = [(ci, p, 0) for ci, p in enumerate(comps)]; seen = set()
-    while queue:
-        ci, p, depth = queue.pop(0)
-        if depth == 0:
-            p = PN.erode_patch(p, 0.002, min_loop_len_m=0.12)                # 2 mm seam setback everywhere
-            if p.is_empty or p.area * 1e4 < 6: continue
+    """Layered wraps: base 1/16" over the whole region (2 mm setback, holes notched to the edge), then stacked top layers."""
+    m, mask, allowed = region(link, fm)
+    out = []; seen = set()
+    for layer, t_l, lmask in layer_regions(m, mask, allowed, link):
+        gap = 0.0 if layer == "base" else 1.5875
+        for ci, faces in enumerate(PN.region_components(m, lmask, 6.0 if layer == "base" else 40.0)):
+            p = PN.clean_patch(m.submesh([faces], append=True, repair=False))
+            p = PN.erode_patch(p, 0.002, min_loop_len_m=0.12)
+            if p.is_empty or p.area * 1e4 < (6 if layer == "base" else 40): continue
             p = PN.smooth_boundary(p, m)
-        if len(p.faces) > 12000:
-            Vd, Fd, _, _ = igl.qslim(np.asfortranarray(p.vertices, dtype=np.float64), np.asfortranarray(p.faces, dtype=np.int32), 12000)
-            if len(Fd) > 100:
-                p = PN.clean_patch(trimesh.Trimesh(Vd, Fd, process=True))
-        if p.is_empty or len(p.faces) < 20:
-            continue
-        mid = p.copy(); mid.vertices = mid.vertices + mid.vertex_normals * (t * 1e-3 / 2)   # flatten on the foam mid-surface (bend allowance)
-        trimesh.smoothing.filter_taubin(mid, lamb=0.5, nu=-0.53, iterations=6)                # the foam does not follow shell micro-bumps
-        V2, F2, seam = open_seam(mid.vertices.copy(), mid.faces.copy(), link)
-        mid = trimesh.Trimesh(V2, F2, process=False)
-        try:
-            cut, uv, met, darts = flatten_with_darts(mid, t)
-        except Exception as e:
-            print(f"  {link} region {ci} depth {depth}: flatten failed ({e}); skipped {p.area*1e4:.0f} cm²", flush=True); continue
-        if met["strain_p98"] > SPLIT_FACTOR * ALLOW_STRETCH[t] and depth < 2 and p.area * 1e4 > 60:
-            hs = halves(p, link)
-            if len(hs) == 2:
-                queue += [(ci, h, depth + 1) for h in hs]; continue
-        folds = fold_lines(cut, uv, t)
-        tv = local_thickness(p, m, allowed, t, link); solid = variable_solid(p, tv)
-        # skive zones: faces of the flattened (cut) mesh whose vertices are thinned; map cut-mesh vertices → patch vertices by position
-        _, j = cKDTree(p.vertices).query(cut.vertices); tv_cut = tv[j]
-        tf_cut = tv_cut[cut.faces].min(1); skive = {}
-        for cls in (3.175, 1.5875, 0.0):
-            fsel = np.nonzero(tf_cut <= cls + 1e-6)[0] if cls < t else np.array([], int)
-            if len(fsel): skive[cls] = fsel
-        met["installable"] = met["edge_elong_rms"] <= INSTALL_RMS[t]
-        sig = (round(p.area * 1e6), len(p.faces))
-        if sig in seen: continue
-        seen.add(sig)
-        out.append(dict(link=link, region=ci, depth=depth, t=t, patch=p, tv=tv, cut=cut, uv=uv, met=met, darts=darts, folds=folds, skive=skive, seam=seam is not None, solid=solid,
-                        area_cm2=p.area * 1e4, skived_cm2=float(p.area_faces[tv[p.faces].min(1) < t - 1e-6].sum() * 1e4), volume_cm3=abs(solid.volume) * 1e6))
+            _flatten_piece(p, m, t_l, link, ci, 0, seen, out, layer, gap, faces)
     return out
 
 
@@ -260,4 +287,4 @@ if __name__ == "__main__":
     fm = np.load(os.path.join(A.OUT, "thickness", "face_maps.npz"))
     for link in sys.argv[1:] or ["left_knee_link"]:
         for r in build_one(link, fm):
-            print(link, r["region"], r["depth"], f"t {r['t']} area {r['area_cm2']:.0f} cm² seam {r['seam']} strain p98 {r['met']['strain_p98']*100:.1f}% rms edge {r['met']['edge_elong_rms']*100:.1f}% darts {[round(d['length_mm']) for d in r['darts']]} folds {len(r['folds'])} bbox {((r['uv'].max(0)-r['uv'].min(0))*1e3).round(0)}")
+            print(link, r["layer"], r["region"], r["depth"], f"t {r['t']} gap {r['gap_mm']} area {r['area_cm2']:.0f} cm² seam {r['seam']} strain p98 {r['met']['strain_p98']*100:.1f}% rms {r['met']['edge_elong_rms']*100:.1f}% darts {len(r['darts'])} folds {len(r['folds'])} loops {len(FL.boundary_loops(r['cut'].faces))} bbox {((r['uv'].max(0)-r['uv'].min(0))*1e3).round(0)}")

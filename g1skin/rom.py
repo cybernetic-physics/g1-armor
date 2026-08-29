@@ -17,23 +17,26 @@ PAD_R = 0.002        # m: a probe/target point belongs to a pad if within this d
 
 
 def pad_point_maps(pads_json, C):
-    """Per link: thickness per probe / per target point and pad index per probe, from the pads' inner-surface meshes."""
-    import trimesh
+    """Per link: stacked foam thickness per probe / per target point and pad index per probe, by exact shell-face membership
+    (a point belongs to a pad if its nearest shell face is one the pad covers). Thickness = sum of layers over that face."""
     J = json.load(open(pads_json)); pad_ids = [p["id"] for p in J["pads"]]
     tprobe = {l: np.zeros(len(C.probe[l])) for l in C.links}; ttarget = {l: np.zeros(len(C.target[l])) for l in C.links}
     padid = {l: np.full(len(C.probe[l]), -1, int) for l in C.links}
+    face_t = {}; face_pad = {}
     for k, p in enumerate(J["pads"]):
-        l = p["link"]; s = trimesh.load(os.path.join(A.OUT, "panels", "meshes", f"patch_{p['id']}.stl"), force="mesh")
-        pts, _ = trimesh.sample.sample_surface_even(s, max(200, int(s.area * 1e4 * 12)))
-        tfile = os.path.join(A.OUT, "panels", "meshes", f"patch_{p['id']}_tv.npz")
-        if os.path.exists(tfile):
-            z = np.load(tfile); Vt, tv = z["V"], z["t"] * 1e-3
-        else:
-            Vt, tv = s.vertices, np.full(len(s.vertices), p["thickness_mm"] * 1e-3)
-        _, jv = cKDTree(Vt).query(pts); tpts = tv[jv]
-        pts = np.vstack([pts, Vt]); tpts = np.r_[tpts, tv]; tree = cKDTree(pts)
-        d, j = tree.query(C.probe[l]); sel = d < PAD_R; tprobe[l][sel] = np.maximum(tprobe[l][sel], tpts[j[sel]]); padid[l][sel] = k
-        d, j = tree.query(C.target[l]); sel = d < PAD_R; ttarget[l][sel] = np.maximum(ttarget[l][sel], tpts[j[sel]])
+        l = p["link"]; ff = os.path.join(A.OUT, "panels", "meshes", f"patch_{p['id']}_faces.npy")
+        if not os.path.exists(ff): continue
+        faces = np.load(ff); m = PN.surface(l)
+        ft = face_t.setdefault(l, np.zeros(len(m.faces))); fp = face_pad.setdefault(l, np.full(len(m.faces), -1, int))
+        ft[faces] += p["thickness_mm"] * 1e-3
+        if p.get("layer", "base") == "base": fp[faces] = k
+        else: fp[faces] = np.where(fp[faces] < 0, k, fp[faces])
+    for l in C.links:
+        if l not in face_t: continue
+        m = PN.surface(l); tree = cKDTree(m.triangles_center)
+        dp, jp = tree.query(C.probe[l]); ok = dp < 0.004
+        tprobe[l][ok] = face_t[l][jp[ok]]; padid[l][ok] = face_pad[l][jp[ok]]
+        dt, jt = tree.query(C.target[l]); ok = dt < 0.004; ttarget[l][ok] = face_t[l][jt[ok]]
     return tprobe, ttarget, padid, pad_ids
 
 

@@ -1,29 +1,20 @@
 {
- "3p175mm": {
-  "n_pieces": 16,
-  "n_sheets": 2,
-  "total_foam_area_mm2": 310521.3634,
-  "sheet_area_mm2": 456773.28,
-  "utilization": 0.3399,
-  "waste": 0.6601,
-  "linear_stock_mm": 2514.1897
- },
- "6p35mm": {
-  "n_pieces": 10,
-  "n_sheets": 2,
-  "total_foam_area_mm2": 247660.5516,
-  "sheet_area_mm2": 456773.28,
-  "utilization": 0.2711,
-  "waste": 0.7289,
-  "linear_stock_mm": 2027.689
- },
  "1p5875mm": {
-  "n_pieces": 16,
-  "n_sheets": 1,
-  "total_foam_area_mm2": 70963.8066,
+  "n_pieces": 37,
+  "n_sheets": 3,
+  "total_foam_area_mm2": 554560.8992,
   "sheet_area_mm2": 456773.28,
-  "utilization": 0.1554,
-  "waste": 0.8446,
-  "linear_stock_mm": 660.8971
+  "utilization": 0.4047,
+  "waste": 0.5953,
+  "linear_stock_mm": 4127.2299
+ },
+ "3p175mm": {
+  "n_pieces": 15,
+  "n_sheets": 2,
+  "total_foam_area_mm2": 288187.3484,
+  "sheet_area_mm2": 456773.28,
+  "utilization": 0.3155,
+  "waste": 0.6845,
+  "linear_stock_mm": 2722.4201
  }
 }

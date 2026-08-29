@@ -37,8 +37,16 @@ def write_models(pads_json=None, out=os.path.join(A.OUT, "model")):
     stock = ME.stock_mjcf(os.path.join(out, "g1_stock.xml"))
     # URDF with foam as fixed child links (visual + collision = same STL; MuJoCo hulls it for collision)
     tree = ET.parse(A.URDF); root = tree.getroot()
+    import igl
     for p in pads:
-        fn = p["stl"]; shutil.copy(os.path.join(PANELS, "meshes", fn), os.path.join(out, "meshes", fn))
+        fn = p["stl"]
+        # simulation mesh: decimated patch surface offset to the layer's outer face (closed solids can exceed MuJoCo's decoder limits)
+        pm = trimesh.load(os.path.join(PANELS, "meshes", f"patch_{p['id']}.stl"), force="mesh")
+        if len(pm.faces) > 5000:
+            V, F, _, _ = igl.qslim(np.asfortranarray(pm.vertices, dtype=np.float64), np.asfortranarray(pm.faces, dtype=np.int32), 5000)
+            if len(F) > 50: pm = trimesh.Trimesh(V, F, process=True)
+        off = (p.get("gap_mm", 0.0) + p["thickness_mm"]) * 1e-3
+        pm.vertices = pm.vertices + pm.vertex_normals * off; pm.export(os.path.join(out, "meshes", fn))
         ln = f"foam_{p['id']}"; rgba = {6.35: "0.8 0.1 0.1 1", 3.175: "0.95 0.5 0.1 1", 1.5875: "0.95 0.85 0.2 1"}[p["thickness_mm"]]
         l = ET.SubElement(root, "link", name=ln)
         v = ET.SubElement(l, "visual"); ET.SubElement(ET.SubElement(v, "geometry"), "mesh", filename=f"meshes/{fn}"); ET.SubElement(ET.SubElement(v, "material", name=f"foam_{p['thickness_mm']}"), "color", rgba=rgba)

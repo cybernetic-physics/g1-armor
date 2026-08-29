@@ -6,27 +6,33 @@
    "vendor_max": 165.0,
    "stock_min": -129.5,
    "stock_max": 165.0,
-   "foam_min": -114.0,
-   "foam_max": 134.0,
-   "lost_deg": 46.5,
+   "foam_min": -98.5,
+   "foam_max": 118.5,
+   "lost_deg": 77.5,
    "cause": [
     [
      "-129\u00b0",
-     "HIPYAW-L-6p35-02",
+     "HIPROLL-L-BASE01-1p5875",
      "left_elbow_link",
-     3.88
+     3.49
+    ],
+    [
+     "-114\u00b0",
+     "HIPROLL-L-BASE01-1p5875",
+     "pelvis_contour_link",
+     1.17
+    ],
+    [
+     "134\u00b0",
+     "PELVIS-C-BASE03-1p5875",
+     "left_hip_pitch_link",
+     2.53
     ],
     [
      "150\u00b0",
-     "HIPPITCH-L-3p175-01",
+     "HIPPITCH-L-BASE02-1p5875",
      "pelvis_contour_link",
-     2.64
-    ],
-    [
-     "165\u00b0",
-     "PELVIS-C-3p175-03",
-     "left_hip_pitch_link",
-     3.08
+     2.83
     ]
    ]
   },
@@ -37,12 +43,18 @@
    "stock_min": -10.0,
    "stock_max": 140.0,
    "foam_min": -10.0,
-   "foam_max": 130.0,
-   "lost_deg": 10.0,
+   "foam_max": 120.0,
+   "lost_deg": 20.0,
    "cause": [
     [
+     "130\u00b0",
+     "HIPPITCH-L-BASE02-1p5875",
+     "left_hip_roll_link",
+     2.24
+    ],
+    [
      "140\u00b0",
-     "ELBOW-L-3p175-01",
+     "ELBOW-L-BASE01-1p5875",
      "left_hip_yaw_link",
      10.88
     ]
@@ -66,20 +78,14 @@
    "stock_min": -5.0,
    "stock_max": 156.5,
    "foam_min": 3.5,
-   "foam_max": 148.0,
-   "lost_deg": 17.0,
+   "foam_max": 156.5,
+   "lost_deg": 8.5,
    "cause": [
     [
      "-5\u00b0",
-     "KNEE-L-6p35-03",
+     "KNEE-L-BASE01-1p5875",
      "left_hip_yaw_link",
      2.6
-    ],
-    [
-     "157\u00b0",
-     "HIPYAW-L-6p35-01",
-     "left_knee_link",
-     1.29
     ]
    ]
   },
@@ -117,25 +123,25 @@
    "cause": [
     [
      "-145\u00b0",
-     "HIPROLL-R-3p175-02",
-     "right_elbow_link",
-     5.03
+     "HIPYAW-R-BASE01-1p5875",
+     "right_shoulder_yaw_link",
+     5.93
     ],
     [
      "-129\u00b0",
-     "HIPROLL-R-3p175-01",
+     "HIPROLL-R-BASE01-1p5875",
      "right_elbow_link",
      3.99
     ],
     [
      "134\u00b0",
-     "HIPPITCH-R-3p175-01",
-     "pelvis_contour_link",
-     1.37
+     "PELVIS-C-BASE03-1p5875",
+     "right_hip_pitch_link",
+     1.49
     ],
     [
      "150\u00b0",
-     "HIPPITCH-R-3p175-01",
+     "HIPPITCH-R-BASE01-1p5875",
      "pelvis_contour_link",
      2.98
     ]
@@ -169,13 +175,19 @@
    "vendor_max": 165.0,
    "stock_min": -5.0,
    "stock_max": 156.5,
-   "foam_min": -5.0,
+   "foam_min": 3.5,
    "foam_max": 148.0,
-   "lost_deg": 8.5,
+   "lost_deg": 17.0,
    "cause": [
     [
+     "-5\u00b0",
+     "KNEE-R-BASE01-1p5875",
+     "right_hip_yaw_link",
+     2.23
+    ],
+    [
      "157\u00b0",
-     "HIPYAW-R-6p35-02",
+     "HIPYAW-R-BASE01-1p5875",
      "right_knee_link",
      1.48
     ]
@@ -281,7 +293,7 @@
    "cause": [
     [
      "-60\u00b0",
-     "ELBOW-L-3p175-01",
+     "ELBOW-L-BASE01-1p5875",
      "left_shoulder_yaw_link",
      4.55
     ]
@@ -365,7 +377,7 @@
    "cause": [
     [
      "-60\u00b0",
-     "SHOULDERYAW-R-3p175-01",
+     "SHOULDERYAW-R-BASE01-1p5875",
      "right_elbow_link",
      3.73
     ]
@@ -408,172 +420,187 @@
  "corpus": {
   "stock_ok_poses": 6033,
   "foam_violations": 1,
-  "soft_contacts": 12,
+  "soft_contacts": 41,
   "pass_rate": 0.9998342449859108,
-  "max_pen_mm": 2.19,
+  "max_pen_mm": 1.84,
   "worst": [
    {
     "tag": "corpus:4828",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 2.19,
+    "foam_pen_mm": 1.84,
     "link": "torso_link",
     "vs": "right_elbow_link",
-    "pad": "TORSO-C-3p175-02"
+    "pad": "TORSO-C-BASE01-1p5875"
    }
   ],
   "blame": [
    [
-    "TORSO-C-3p175-02",
+    "TORSO-C-BASE01-1p5875",
     1
    ]
   ]
  },
  "grid": {
   "stock_ok_poses": 4308,
-  "foam_violations": 461,
-  "soft_contacts": 199,
-  "pass_rate": 0.8929897864438254,
-  "max_pen_mm": 14.57,
+  "foam_violations": 679,
+  "soft_contacts": 83,
+  "pass_rate": 0.8423862581244197,
+  "max_pen_mm": 11.4,
   "worst": [
    {
     "tag": "grid:right_hip_yaw_joint=-158,right_knee_joint=165",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 14.57,
+    "foam_pen_mm": 11.4,
     "link": "right_knee_link",
     "vs": "right_hip_yaw_link",
-    "pad": "KNEE-R-6p35-01"
+    "pad": "KNEE-R-BASE01-1p5875"
    },
    {
     "tag": "grid:right_hip_yaw_joint=63,right_knee_joint=165",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 14.57,
+    "foam_pen_mm": 11.4,
     "link": "right_knee_link",
     "vs": "right_hip_yaw_link",
-    "pad": "KNEE-R-6p35-01"
+    "pad": "KNEE-R-BASE01-1p5875"
    },
    {
     "tag": "grid:right_hip_yaw_joint=95,right_knee_joint=165",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 14.57,
+    "foam_pen_mm": 11.4,
     "link": "right_knee_link",
     "vs": "right_hip_yaw_link",
-    "pad": "KNEE-R-6p35-01"
+    "pad": "KNEE-R-BASE01-1p5875"
    },
    {
     "tag": "grid:right_hip_yaw_joint=126,right_knee_joint=165",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 14.57,
+    "foam_pen_mm": 11.4,
     "link": "right_knee_link",
     "vs": "right_hip_yaw_link",
-    "pad": "KNEE-R-6p35-01"
+    "pad": "KNEE-R-BASE01-1p5875"
    },
    {
     "tag": "grid:right_hip_yaw_joint=158,right_knee_joint=165",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 14.57,
+    "foam_pen_mm": 11.4,
     "link": "right_knee_link",
     "vs": "right_hip_yaw_link",
-    "pad": "KNEE-R-6p35-01"
+    "pad": "KNEE-R-BASE01-1p5875"
    },
    {
     "tag": "grid:right_knee_joint=165,right_ankle_pitch_joint=-50",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 14.57,
+    "foam_pen_mm": 11.4,
     "link": "right_knee_link",
     "vs": "right_hip_yaw_link",
-    "pad": "KNEE-R-6p35-01"
+    "pad": "KNEE-R-BASE01-1p5875"
    },
    {
     "tag": "grid:right_knee_joint=165,right_ankle_pitch_joint=-42",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 14.57,
+    "foam_pen_mm": 11.4,
     "link": "right_knee_link",
     "vs": "right_hip_yaw_link",
-    "pad": "KNEE-R-6p35-01"
+    "pad": "KNEE-R-BASE01-1p5875"
    },
    {
     "tag": "grid:right_knee_joint=165,right_ankle_pitch_joint=-34",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 14.57,
+    "foam_pen_mm": 11.4,
     "link": "right_knee_link",
     "vs": "right_hip_yaw_link",
-    "pad": "KNEE-R-6p35-01"
+    "pad": "KNEE-R-BASE01-1p5875"
    }
   ],
   "blame": [
    [
-    "ELBOW-L-3p175-01",
-    79
+    "PELVIS-C-BASE03-1p5875",
+    115
    ],
    [
-    "HIPPITCH-R-3p175-01",
-    63
+    "HIPPITCH-L-BASE02-1p5875",
+    95
    ],
    [
-    "PELVIS-C-3p175-03",
+    "HIPROLL-L-BASE01-1p5875",
+    77
+   ],
+   [
+    "ELBOW-L-BASE01-1p5875",
+    76
+   ],
+   [
+    "HIPPITCH-R-BASE01-1p5875",
+    64
+   ],
+   [
+    "SHOULDERYAW-R-BASE01-1p5875",
     56
    ],
    [
-    "SHOULDERYAW-R-3p175-01",
-    55
+    "HIPYAW-R-BASE01-1p5875",
+    49
    ],
    [
-    "HIPROLL-R-3p175-02",
-    41
+    "KNEE-L-BASE01-1p5875",
+    46
    ],
    [
-    "KNEE-L-6p35-03",
-    31
+    "KNEE-R-BASE01-1p5875",
+    44
    ],
    [
-    "HIPROLL-L-3p175-01",
-    23
-   ],
-   [
-    "HIPYAW-R-6p35-01",
-    18
-   ],
-   [
-    "HIPYAW-L-6p35-02",
-    17
-   ],
-   [
-    "ELBOW-R-3p175-01",
-    17
-   ],
-   [
-    "KNEE-L-6p35-01",
+    "HIPYAW-L-BASE01-1p5875",
     15
    ],
    [
-    "KNEE-R-6p35-01",
-    13
+    "ELBOW-R-BASE01-1p5875",
+    12
+   ],
+   [
+    "PELVIS-C-BASE04-1p5875",
+    9
    ]
   ]
  },
  "canon": {
   "stock_ok_poses": 15,
-  "foam_violations": 0,
-  "soft_contacts": 4,
-  "pass_rate": 1.0,
-  "max_pen_mm": 0,
-  "worst": [],
-  "blame": []
+  "foam_violations": 1,
+  "soft_contacts": 2,
+  "pass_rate": 0.9333333333333333,
+  "max_pen_mm": 1.95,
+  "worst": [
+   {
+    "tag": "canon:deep_squat",
+    "stock_pen_mm": 0.68,
+    "stock_ok": true,
+    "foam_pen_mm": 1.95,
+    "link": "pelvis_contour_link",
+    "vs": "left_hip_roll_link",
+    "pad": "PELVIS-C-BASE04-1p5875"
+   }
+  ],
+  "blame": [
+   [
+    "PELVIS-C-BASE04-1p5875",
+    1
+   ]
+  ]
  },
  "sweep": {
   "stock_ok_poses": 572,
-  "foam_violations": 13,
+  "foam_violations": 17,
   "soft_contacts": 5,
-  "pass_rate": 0.9772727272727273,
+  "pass_rate": 0.9702797202797203,
   "max_pen_mm": 10.88,
   "worst": [
    {
@@ -583,16 +610,16 @@
     "foam_pen_mm": 10.88,
     "link": "left_elbow_link",
     "vs": "left_hip_yaw_link",
-    "pad": "ELBOW-L-3p175-01"
+    "pad": "ELBOW-L-BASE01-1p5875"
    },
    {
     "tag": "sweep:right_hip_pitch_joint=-145",
     "stock_pen_mm": 7.06,
     "stock_ok": true,
-    "foam_pen_mm": 5.03,
-    "link": "right_hip_roll_link",
-    "vs": "right_elbow_link",
-    "pad": "HIPROLL-R-3p175-02"
+    "foam_pen_mm": 5.93,
+    "link": "right_hip_yaw_link",
+    "vs": "right_shoulder_yaw_link",
+    "pad": "HIPYAW-R-BASE01-1p5875"
    },
    {
     "tag": "sweep:left_elbow_joint=-60",
@@ -601,7 +628,7 @@
     "foam_pen_mm": 4.55,
     "link": "left_elbow_link",
     "vs": "left_shoulder_yaw_link",
-    "pad": "ELBOW-L-3p175-01"
+    "pad": "ELBOW-L-BASE01-1p5875"
    },
    {
     "tag": "sweep:right_hip_pitch_joint=-129",
@@ -610,16 +637,7 @@
     "foam_pen_mm": 3.99,
     "link": "right_hip_roll_link",
     "vs": "right_elbow_link",
-    "pad": "HIPROLL-R-3p175-01"
-   },
-   {
-    "tag": "sweep:left_hip_pitch_joint=-129",
-    "stock_pen_mm": 4.05,
-    "stock_ok": true,
-    "foam_pen_mm": 3.88,
-    "link": "left_hip_yaw_link",
-    "vs": "left_elbow_link",
-    "pad": "HIPYAW-L-6p35-02"
+    "pad": "HIPROLL-R-BASE01-1p5875"
    },
    {
     "tag": "sweep:right_elbow_joint=-60",
@@ -628,16 +646,25 @@
     "foam_pen_mm": 3.73,
     "link": "right_shoulder_yaw_link",
     "vs": "right_elbow_link",
-    "pad": "SHOULDERYAW-R-3p175-01"
+    "pad": "SHOULDERYAW-R-BASE01-1p5875"
+   },
+   {
+    "tag": "sweep:left_hip_pitch_joint=-129",
+    "stock_pen_mm": 4.05,
+    "stock_ok": true,
+    "foam_pen_mm": 3.49,
+    "link": "left_hip_roll_link",
+    "vs": "left_elbow_link",
+    "pad": "HIPROLL-L-BASE01-1p5875"
    },
    {
     "tag": "sweep:left_hip_pitch_joint=165",
     "stock_pen_mm": 0.0,
     "stock_ok": true,
-    "foam_pen_mm": 3.08,
-    "link": "pelvis_contour_link",
-    "vs": "left_hip_pitch_link",
-    "pad": "PELVIS-C-3p175-03"
+    "foam_pen_mm": 3.19,
+    "link": "left_hip_pitch_link",
+    "vs": "pelvis_contour_link",
+    "pad": "HIPPITCH-L-BASE02-1p5875"
    },
    {
     "tag": "sweep:right_hip_pitch_joint=150",
@@ -646,52 +673,48 @@
     "foam_pen_mm": 2.98,
     "link": "right_hip_pitch_link",
     "vs": "pelvis_contour_link",
-    "pad": "HIPPITCH-R-3p175-01"
+    "pad": "HIPPITCH-R-BASE01-1p5875"
    }
   ],
   "blame": [
    [
-    "ELBOW-L-3p175-01",
+    "HIPPITCH-L-BASE02-1p5875",
+    3
+   ],
+   [
+    "HIPROLL-L-BASE01-1p5875",
     2
    ],
    [
-    "HIPPITCH-R-3p175-01",
+    "PELVIS-C-BASE03-1p5875",
     2
    ],
    [
-    "HIPYAW-L-6p35-02",
+    "ELBOW-L-BASE01-1p5875",
+    2
+   ],
+   [
+    "HIPYAW-R-BASE01-1p5875",
+    2
+   ],
+   [
+    "HIPPITCH-R-BASE01-1p5875",
+    2
+   ],
+   [
+    "KNEE-L-BASE01-1p5875",
     1
    ],
    [
-    "HIPPITCH-L-3p175-01",
+    "HIPROLL-R-BASE01-1p5875",
     1
    ],
    [
-    "PELVIS-C-3p175-03",
+    "KNEE-R-BASE01-1p5875",
     1
    ],
    [
-    "KNEE-L-6p35-03",
-    1
-   ],
-   [
-    "HIPYAW-L-6p35-01",
-    1
-   ],
-   [
-    "HIPROLL-R-3p175-02",
-    1
-   ],
-   [
-    "HIPROLL-R-3p175-01",
-    1
-   ],
-   [
-    "HIPYAW-R-6p35-02",
-    1
-   ],
-   [
-    "SHOULDERYAW-R-3p175-01",
+    "SHOULDERYAW-R-BASE01-1p5875",
     1
    ]
   ]
