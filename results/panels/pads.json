@@ -1,0 +1,1749 @@
+{
+ "pads": [
+  {
+   "id": "PELVIS-C-BASE01-1p5875",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 213.69,
+   "volume_cm3": 33.54,
+   "stl": "foam_PELVIS-C-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    187.7,
+    180.9
+   ],
+   "seam": true,
+   "darts": 10,
+   "folds": 121,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 16.0,
+   "rms_strain_pct": 4.0,
+   "installable": true,
+   "max_stretch_pct": 271.9,
+   "max_compress_pct": 99.52,
+   "max_angular_deg": 89.55,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "PELVIS-C-BASE02-1p5875",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 75.56,
+   "volume_cm3": 12.01,
+   "stl": "foam_PELVIS-C-BASE02-1p5875.stl",
+   "flat_bbox_mm": [
+    174.5,
+    67.6
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 61,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 14.2,
+   "rms_strain_pct": 3.1,
+   "installable": true,
+   "max_stretch_pct": 126.9,
+   "max_compress_pct": 94.31,
+   "max_angular_deg": 87.13,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "PELVIS-C-BASE03-1p5875",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 95.13,
+   "volume_cm3": 14.95,
+   "stl": "foam_PELVIS-C-BASE03-1p5875.stl",
+   "flat_bbox_mm": [
+    186.7,
+    39.8
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 113,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 33.2,
+   "rms_strain_pct": 6.7,
+   "installable": true,
+   "max_stretch_pct": 112.57,
+   "max_compress_pct": 88.33,
+   "max_angular_deg": 78.66,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "PELVIS-C-BASE04-1p5875",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 176.72,
+   "volume_cm3": 27.97,
+   "stl": "foam_PELVIS-C-BASE04-1p5875.stl",
+   "flat_bbox_mm": [
+    148.4,
+    163.3
+   ],
+   "seam": true,
+   "darts": 10,
+   "folds": 157,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 34.8,
+   "rms_strain_pct": 7.3,
+   "installable": true,
+   "max_stretch_pct": 96.58,
+   "max_compress_pct": 91.72,
+   "max_angular_deg": 80.76,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "PELVIS-C-TOP01-3p175",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 151.95,
+   "volume_cm3": 51.05,
+   "stl": "foam_PELVIS-C-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    217.4,
+    108.5
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 107,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 15.9,
+   "rms_strain_pct": 4.4,
+   "installable": true,
+   "max_stretch_pct": 244.39,
+   "max_compress_pct": 96.66,
+   "max_angular_deg": 86.1,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "PELVIS-C-TOP02-3p175",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 145.12,
+   "volume_cm3": 49.92,
+   "stl": "foam_PELVIS-C-TOP02-3p175.stl",
+   "flat_bbox_mm": [
+    178.9,
+    88.5
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 146,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 51.6,
+   "rms_strain_pct": 12.0,
+   "installable": true,
+   "max_stretch_pct": 351.71,
+   "max_compress_pct": 98.98,
+   "max_angular_deg": 88.94,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "PELVIS-C-TOP03-3p175",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 68.42,
+   "volume_cm3": 22.54,
+   "stl": "foam_PELVIS-C-TOP03-3p175.stl",
+   "flat_bbox_mm": [
+    137.7,
+    40.4
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 80,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 35.9,
+   "rms_strain_pct": 6.4,
+   "installable": true,
+   "max_stretch_pct": 85.21,
+   "max_compress_pct": 82.54,
+   "max_angular_deg": 74.85,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "PELVIS-C-TOP04-3p175",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 73.52,
+   "volume_cm3": 25.31,
+   "stl": "foam_PELVIS-C-TOP04-3p175.stl",
+   "flat_bbox_mm": [
+    138.5,
+    77.7
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 60,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 61.0,
+   "rms_strain_pct": 13.9,
+   "installable": true,
+   "max_stretch_pct": 308.8,
+   "max_compress_pct": 88.94,
+   "max_angular_deg": 81.86,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPPITCH-L-BASE01-1p5875",
+   "link": "left_hip_pitch_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 127.97,
+   "volume_cm3": 20.7,
+   "stl": "foam_HIPPITCH-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    166.1,
+    138.2
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 34,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 10.4,
+   "rms_strain_pct": 3.0,
+   "installable": true,
+   "max_stretch_pct": 191.39,
+   "max_compress_pct": 87.88,
+   "max_angular_deg": 76.98,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPPITCH-L-BASE02-1p5875",
+   "link": "left_hip_pitch_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 95.23,
+   "volume_cm3": 15.41,
+   "stl": "foam_HIPPITCH-L-BASE02-1p5875.stl",
+   "flat_bbox_mm": [
+    267.0,
+    83.9
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 31,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 5.8,
+   "rms_strain_pct": 2.2,
+   "installable": true,
+   "max_stretch_pct": 88.06,
+   "max_compress_pct": 91.28,
+   "max_angular_deg": 82.1,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPPITCH-L-TOP01-3p175",
+   "link": "left_hip_pitch_link",
+   "side": "L",
+   "thickness_mm": 3.175,
+   "area_cm2": 131.98,
+   "volume_cm3": 46.17,
+   "stl": "foam_HIPPITCH-L-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    176.0,
+    151.3
+   ],
+   "seam": true,
+   "darts": 8,
+   "folds": 0,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 9.8,
+   "rms_strain_pct": 2.4,
+   "installable": true,
+   "max_stretch_pct": 33.49,
+   "max_compress_pct": 18.19,
+   "max_angular_deg": 17.74,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPROLL-L-BASE01-1p5875",
+   "link": "left_hip_roll_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 343.01,
+   "volume_cm3": 54.72,
+   "stl": "foam_HIPROLL-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    275.6,
+    248.3
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 138,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 8.8,
+   "rms_strain_pct": 2.7,
+   "installable": true,
+   "max_stretch_pct": 311.86,
+   "max_compress_pct": 97.45,
+   "max_angular_deg": 89.29,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPROLL-L-TOP01-3p175",
+   "link": "left_hip_roll_link",
+   "side": "L",
+   "thickness_mm": 3.175,
+   "area_cm2": 202.59,
+   "volume_cm3": 68.73,
+   "stl": "foam_HIPROLL-L-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    251.8,
+    261.0
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 38,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 7.3,
+   "rms_strain_pct": 2.3,
+   "installable": true,
+   "max_stretch_pct": 139.99,
+   "max_compress_pct": 99.96,
+   "max_angular_deg": 89.95,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPYAW-L-BASE01-1p5875",
+   "link": "left_hip_yaw_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 519.73,
+   "volume_cm3": 82.22,
+   "stl": "foam_HIPYAW-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    290.4,
+    281.1
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 195,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 13.4,
+   "rms_strain_pct": 2.8,
+   "installable": true,
+   "max_stretch_pct": 189.22,
+   "max_compress_pct": 96.98,
+   "max_angular_deg": 86.6,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPYAW-L-TOP01-3p175",
+   "link": "left_hip_yaw_link",
+   "side": "L",
+   "thickness_mm": 3.175,
+   "area_cm2": 315.33,
+   "volume_cm3": 106.23,
+   "stl": "foam_HIPYAW-L-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    251.7,
+    271.8
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 144,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 6.7,
+   "rms_strain_pct": 2.2,
+   "installable": true,
+   "max_stretch_pct": 201.79,
+   "max_compress_pct": 97.21,
+   "max_angular_deg": 87.08,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "KNEE-L-BASE01-1p5875",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 701.7,
+   "volume_cm3": 108.72,
+   "stl": "foam_KNEE-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    346.7,
+    329.7
+   ],
+   "seam": true,
+   "darts": 10,
+   "folds": 392,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 16.9,
+   "rms_strain_pct": 4.1,
+   "installable": true,
+   "max_stretch_pct": 163.68,
+   "max_compress_pct": 94.69,
+   "max_angular_deg": 85.08,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "KNEE-L-TOP01-3p175",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 3.175,
+   "area_cm2": 526.77,
+   "volume_cm3": 177.1,
+   "stl": "foam_KNEE-L-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    282.7,
+    326.3
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 235,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 9.1,
+   "rms_strain_pct": 3.1,
+   "installable": true,
+   "max_stretch_pct": 161.4,
+   "max_compress_pct": 98.44,
+   "max_angular_deg": 88.33,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPPITCH-R-BASE01-1p5875",
+   "link": "right_hip_pitch_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 221.43,
+   "volume_cm3": 35.75,
+   "stl": "foam_HIPPITCH-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    278.5,
+    126.1
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 51,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 9.0,
+   "rms_strain_pct": 2.3,
+   "installable": true,
+   "max_stretch_pct": 118.77,
+   "max_compress_pct": 99.41,
+   "max_angular_deg": 89.43,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPPITCH-R-TOP01-3p175",
+   "link": "right_hip_pitch_link",
+   "side": "R",
+   "thickness_mm": 3.175,
+   "area_cm2": 125.96,
+   "volume_cm3": 43.93,
+   "stl": "foam_HIPPITCH-R-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    179.7,
+    139.3
+   ],
+   "seam": true,
+   "darts": 4,
+   "folds": 0,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 9.4,
+   "rms_strain_pct": 2.9,
+   "installable": true,
+   "max_stretch_pct": 31.2,
+   "max_compress_pct": 9.06,
+   "max_angular_deg": 14.87,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPROLL-R-BASE01-1p5875",
+   "link": "right_hip_roll_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 341.04,
+   "volume_cm3": 54.36,
+   "stl": "foam_HIPROLL-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    275.9,
+    241.0
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 151,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 9.8,
+   "rms_strain_pct": 2.8,
+   "installable": true,
+   "max_stretch_pct": 165.82,
+   "max_compress_pct": 99.1,
+   "max_angular_deg": 89.14,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPROLL-R-TOP01-3p175",
+   "link": "right_hip_roll_link",
+   "side": "R",
+   "thickness_mm": 3.175,
+   "area_cm2": 185.53,
+   "volume_cm3": 63.31,
+   "stl": "foam_HIPROLL-R-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    261.7,
+    236.2
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 25,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 6.4,
+   "rms_strain_pct": 1.6,
+   "installable": true,
+   "max_stretch_pct": 57.57,
+   "max_compress_pct": 78.24,
+   "max_angular_deg": 65.13,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPYAW-R-BASE01-1p5875",
+   "link": "right_hip_yaw_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 516.21,
+   "volume_cm3": 81.54,
+   "stl": "foam_HIPYAW-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    309.3,
+    242.8
+   ],
+   "seam": true,
+   "darts": 4,
+   "folds": 214,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 14.4,
+   "rms_strain_pct": 2.8,
+   "installable": true,
+   "max_stretch_pct": 179.77,
+   "max_compress_pct": 98.8,
+   "max_angular_deg": 88.97,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIPYAW-R-TOP01-3p175",
+   "link": "right_hip_yaw_link",
+   "side": "R",
+   "thickness_mm": 3.175,
+   "area_cm2": 321.03,
+   "volume_cm3": 108.13,
+   "stl": "foam_HIPYAW-R-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    242.4,
+    283.2
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 127,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 6.0,
+   "rms_strain_pct": 2.0,
+   "installable": true,
+   "max_stretch_pct": 304.93,
+   "max_compress_pct": 96.09,
+   "max_angular_deg": 85.8,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "KNEE-R-BASE01-1p5875",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 672.96,
+   "volume_cm3": 105.05,
+   "stl": "foam_KNEE-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    407.5,
+    265.8
+   ],
+   "seam": true,
+   "darts": 10,
+   "folds": 421,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 24.3,
+   "rms_strain_pct": 4.7,
+   "installable": true,
+   "max_stretch_pct": 212.82,
+   "max_compress_pct": 99.62,
+   "max_angular_deg": 89.62,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "KNEE-R-TOP01-3p175",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 3.175,
+   "area_cm2": 522.02,
+   "volume_cm3": 175.01,
+   "stl": "foam_KNEE-R-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    288.1,
+    290.1
+   ],
+   "seam": true,
+   "darts": 10,
+   "folds": 233,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 10.8,
+   "rms_strain_pct": 4.2,
+   "installable": true,
+   "max_stretch_pct": 153.47,
+   "max_compress_pct": 99.7,
+   "max_angular_deg": 89.67,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "TORSO-C-BASE01-1p5875",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 1345.42,
+   "volume_cm3": 201.38,
+   "stl": "foam_TORSO-C-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    767.4,
+    356.4
+   ],
+   "seam": true,
+   "darts": 10,
+   "folds": 479,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 25.1,
+   "rms_strain_pct": 5.7,
+   "installable": true,
+   "max_stretch_pct": 480.6,
+   "max_compress_pct": 99.94,
+   "max_angular_deg": 89.93,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "TORSO-C-BASE02-1p5875",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 36.89,
+   "volume_cm3": 5.72,
+   "stl": "foam_TORSO-C-BASE02-1p5875.stl",
+   "flat_bbox_mm": [
+    171.6,
+    38.4
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 3.4,
+   "rms_strain_pct": 1.0,
+   "installable": true,
+   "max_stretch_pct": 19.15,
+   "max_compress_pct": 48.08,
+   "max_angular_deg": 37.11,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "TORSO-C-TOP01-3p175",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 261.3,
+   "volume_cm3": 84.83,
+   "stl": "foam_TORSO-C-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    280.0,
+    257.2
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 70,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 6.2,
+   "rms_strain_pct": 2.0,
+   "installable": true,
+   "max_stretch_pct": 252.25,
+   "max_compress_pct": 91.75,
+   "max_angular_deg": 83.6,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "TORSO-C-TOP02-3p175",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 256.53,
+   "volume_cm3": 83.3,
+   "stl": "foam_TORSO-C-TOP02-3p175.stl",
+   "flat_bbox_mm": [
+    297.2,
+    198.9
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 41,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 1.6,
+   "rms_strain_pct": 1.0,
+   "installable": true,
+   "max_stretch_pct": 117.88,
+   "max_compress_pct": 90.94,
+   "max_angular_deg": 81.57,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "TORSO-C-TOP03-1p5875",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 49.5,
+   "volume_cm3": 7.88,
+   "stl": "foam_TORSO-C-TOP03-1p5875.stl",
+   "flat_bbox_mm": [
+    138.9,
+    88.6
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 0,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 2.8,
+   "rms_strain_pct": 0.9,
+   "installable": true,
+   "max_stretch_pct": 19.94,
+   "max_compress_pct": 16.72,
+   "max_angular_deg": 16.27,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULDERPITCH-L-BASE01-1p5875",
+   "link": "left_shoulder_pitch_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 73.72,
+   "volume_cm3": 11.94,
+   "stl": "foam_SHOULDERPITCH-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    178.3,
+    116.9
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 0.5,
+   "rms_strain_pct": 0.2,
+   "installable": true,
+   "max_stretch_pct": 46.47,
+   "max_compress_pct": 44.18,
+   "max_angular_deg": 35.63,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULDERROLL-L-BASE01-1p5875",
+   "link": "left_shoulder_roll_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 90.38,
+   "volume_cm3": 14.42,
+   "stl": "foam_SHOULDERROLL-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    134.0,
+    153.8
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 9,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 9.5,
+   "rms_strain_pct": 2.4,
+   "installable": true,
+   "max_stretch_pct": 17.08,
+   "max_compress_pct": 25.16,
+   "max_angular_deg": 17.68,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULDERROLL-L-BASE02-1p5875",
+   "link": "left_shoulder_roll_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 17.01,
+   "volume_cm3": 2.73,
+   "stl": "foam_SHOULDERROLL-L-BASE02-1p5875.stl",
+   "flat_bbox_mm": [
+    47.9,
+    45.6
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 0.1,
+   "rms_strain_pct": 0.0,
+   "installable": true,
+   "max_stretch_pct": 0.26,
+   "max_compress_pct": 0.25,
+   "max_angular_deg": 0.24,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "SHOULDERROLL-L-BASE03-1p5875",
+   "link": "left_shoulder_roll_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 17.34,
+   "volume_cm3": 2.79,
+   "stl": "foam_SHOULDERROLL-L-BASE03-1p5875.stl",
+   "flat_bbox_mm": [
+    48.7,
+    46.6
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 0.2,
+   "rms_strain_pct": 0.1,
+   "installable": true,
+   "max_stretch_pct": 0.3,
+   "max_compress_pct": 0.19,
+   "max_angular_deg": 0.24,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "SHOULDERYAW-L-BASE01-1p5875",
+   "link": "left_shoulder_yaw_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 160.32,
+   "volume_cm3": 26.02,
+   "stl": "foam_SHOULDERYAW-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    222.3,
+    154.3
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 16,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 5.9,
+   "rms_strain_pct": 1.6,
+   "installable": true,
+   "max_stretch_pct": 116.77,
+   "max_compress_pct": 88.64,
+   "max_angular_deg": 76.82,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "ELBOW-L-BASE01-1p5875",
+   "link": "left_elbow_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 157.51,
+   "volume_cm3": 25.8,
+   "stl": "foam_ELBOW-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    179.4,
+    170.5
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 11,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 9.8,
+   "rms_strain_pct": 3.0,
+   "installable": true,
+   "max_stretch_pct": 143.36,
+   "max_compress_pct": 99.82,
+   "max_angular_deg": 89.79,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "ELBOW-L-TOP01-3p175",
+   "link": "left_elbow_link",
+   "side": "L",
+   "thickness_mm": 3.175,
+   "area_cm2": 59.14,
+   "volume_cm3": 21.66,
+   "stl": "foam_ELBOW-L-TOP01-3p175.stl",
+   "flat_bbox_mm": [
+    126.5,
+    83.8
+   ],
+   "seam": true,
+   "darts": 1,
+   "folds": 6,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 8.4,
+   "rms_strain_pct": 2.5,
+   "installable": true,
+   "max_stretch_pct": 163.58,
+   "max_compress_pct": 98.87,
+   "max_angular_deg": 88.83,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "WRISTROLL-L-BASE01-1p5875",
+   "link": "left_wrist_roll_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 50.53,
+   "volume_cm3": 8.52,
+   "stl": "foam_WRISTROLL-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    149.9,
+    114.1
+   ],
+   "seam": true,
+   "darts": 3,
+   "folds": 8,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 13.4,
+   "rms_strain_pct": 3.2,
+   "installable": true,
+   "max_stretch_pct": 48.63,
+   "max_compress_pct": 47.21,
+   "max_angular_deg": 32.9,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "WRISTPITCH-L-BASE01-1p5875",
+   "link": "left_wrist_pitch_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 97.17,
+   "volume_cm3": 15.87,
+   "stl": "foam_WRISTPITCH-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    142.9,
+    124.1
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 9.1,
+   "rms_strain_pct": 2.8,
+   "installable": true,
+   "max_stretch_pct": 94.85,
+   "max_compress_pct": 58.8,
+   "max_angular_deg": 48.96,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "WRISTYAW-L-BASE01-1p5875",
+   "link": "left_wrist_yaw_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 67.22,
+   "volume_cm3": 10.85,
+   "stl": "foam_WRISTYAW-L-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    110.6,
+    109.6
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 15,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 24.0,
+   "rms_strain_pct": 7.1,
+   "installable": true,
+   "max_stretch_pct": 35.43,
+   "max_compress_pct": 42.79,
+   "max_angular_deg": 33.03,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULDERPITCH-R-BASE01-1p5875",
+   "link": "right_shoulder_pitch_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 99.56,
+   "volume_cm3": 13.09,
+   "stl": "foam_SHOULDERPITCH-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    178.5,
+    96.9
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 10,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 8.5,
+   "rms_strain_pct": 2.1,
+   "installable": true,
+   "max_stretch_pct": 64.79,
+   "max_compress_pct": 78.47,
+   "max_angular_deg": 67.04,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULDERROLL-R-BASE01-1p5875",
+   "link": "right_shoulder_roll_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 89.35,
+   "volume_cm3": 14.21,
+   "stl": "foam_SHOULDERROLL-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    145.6,
+    150.2
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 12,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 9.4,
+   "rms_strain_pct": 2.3,
+   "installable": true,
+   "max_stretch_pct": 23.08,
+   "max_compress_pct": 48.7,
+   "max_angular_deg": 36.67,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULDERROLL-R-BASE02-1p5875",
+   "link": "right_shoulder_roll_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 17.82,
+   "volume_cm3": 2.87,
+   "stl": "foam_SHOULDERROLL-R-BASE02-1p5875.stl",
+   "flat_bbox_mm": [
+    50.5,
+    46.9
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 0.2,
+   "rms_strain_pct": 0.3,
+   "installable": true,
+   "max_stretch_pct": 10.76,
+   "max_compress_pct": 20.98,
+   "max_angular_deg": 11.81,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULDERROLL-R-BASE03-1p5875",
+   "link": "right_shoulder_roll_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 17.4,
+   "volume_cm3": 2.8,
+   "stl": "foam_SHOULDERROLL-R-BASE03-1p5875.stl",
+   "flat_bbox_mm": [
+    49.6,
+    46.0
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 0.2,
+   "rms_strain_pct": 0.2,
+   "installable": true,
+   "max_stretch_pct": 17.21,
+   "max_compress_pct": 38.48,
+   "max_angular_deg": 25.52,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULDERYAW-R-BASE01-1p5875",
+   "link": "right_shoulder_yaw_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 170.04,
+   "volume_cm3": 27.55,
+   "stl": "foam_SHOULDERYAW-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    171.3,
+    152.1
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 6,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 22.1,
+   "rms_strain_pct": 3.8,
+   "installable": true,
+   "max_stretch_pct": 64.68,
+   "max_compress_pct": 95.64,
+   "max_angular_deg": 85.75,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "ELBOW-R-BASE01-1p5875",
+   "link": "right_elbow_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 141.86,
+   "volume_cm3": 23.22,
+   "stl": "foam_ELBOW-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    234.0,
+    188.0
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 11,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 13.7,
+   "rms_strain_pct": 4.2,
+   "installable": true,
+   "max_stretch_pct": 98.58,
+   "max_compress_pct": 84.25,
+   "max_angular_deg": 73.83,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "ELBOW-R-TOP01-1p5875",
+   "link": "right_elbow_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 63.53,
+   "volume_cm3": 10.28,
+   "stl": "foam_ELBOW-R-TOP01-1p5875.stl",
+   "flat_bbox_mm": [
+    122.1,
+    86.6
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 16,
+   "layer": "top",
+   "gap_mm": 1.5875,
+   "strain_p98_pct": 9.2,
+   "rms_strain_pct": 2.4,
+   "installable": true,
+   "max_stretch_pct": 82.25,
+   "max_compress_pct": 56.99,
+   "max_angular_deg": 49.02,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "WRISTROLL-R-BASE01-1p5875",
+   "link": "right_wrist_roll_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 33.78,
+   "volume_cm3": 5.23,
+   "stl": "foam_WRISTROLL-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    112.1,
+    56.2
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 9,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 18.9,
+   "rms_strain_pct": 7.9,
+   "installable": true,
+   "max_stretch_pct": 182.6,
+   "max_compress_pct": 96.72,
+   "max_angular_deg": 86.87,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "WRISTPITCH-R-BASE01-1p5875",
+   "link": "right_wrist_pitch_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 89.3,
+   "volume_cm3": 14.36,
+   "stl": "foam_WRISTPITCH-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    139.0,
+    170.5
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 4.7,
+   "rms_strain_pct": 1.1,
+   "installable": true,
+   "max_stretch_pct": 20.13,
+   "max_compress_pct": 26.5,
+   "max_angular_deg": 19.17,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "WRISTYAW-R-BASE01-1p5875",
+   "link": "right_wrist_yaw_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 26.04,
+   "volume_cm3": 4.35,
+   "stl": "foam_WRISTYAW-R-BASE01-1p5875.stl",
+   "flat_bbox_mm": [
+    65.1,
+    53.8
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 0,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 4.6,
+   "rms_strain_pct": 1.5,
+   "installable": true,
+   "max_stretch_pct": 8.14,
+   "max_compress_pct": 7.55,
+   "max_angular_deg": 6.83,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "WRISTYAW-R-BASE02-1p5875",
+   "link": "right_wrist_yaw_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 21.65,
+   "volume_cm3": 3.61,
+   "stl": "foam_WRISTYAW-R-BASE02-1p5875.stl",
+   "flat_bbox_mm": [
+    123.1,
+    46.8
+   ],
+   "seam": false,
+   "darts": 0,
+   "folds": 9,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 11.9,
+   "rms_strain_pct": 2.8,
+   "installable": true,
+   "max_stretch_pct": 33.14,
+   "max_compress_pct": 38.61,
+   "max_angular_deg": 29.88,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "WRISTYAW-R-BASE03-1p5875",
+   "link": "right_wrist_yaw_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 29.32,
+   "volume_cm3": 5.01,
+   "stl": "foam_WRISTYAW-R-BASE03-1p5875.stl",
+   "flat_bbox_mm": [
+    71.4,
+    79.6
+   ],
+   "seam": true,
+   "darts": 0,
+   "folds": 4,
+   "layer": "base",
+   "gap_mm": 0.0,
+   "strain_p98_pct": 9.0,
+   "rms_strain_pct": 1.9,
+   "installable": true,
+   "max_stretch_pct": 26.45,
+   "max_compress_pct": 23.25,
+   "max_angular_deg": 20.41,
+   "stretch_class": "excessive"
+  }
+ ],
+ "coverage": {
+  "pelvis": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 715.6849225453271,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "pelvis_contour_link": {
+   "exposed_cm2": 751.1737406615948,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 751.1737406615948,
+   "padded_cm2": 561.1011502543352,
+   "by_t": {
+    "6.35": 439.0136623992842,
+    "3.175": 0.0,
+    "1.5875": 561.1011502543352
+   },
+   "n_pads": 8,
+   "top_cm2": 439.0136623992842
+  },
+  "left_hip_pitch_link": {
+   "exposed_cm2": 375.2594647106159,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 240.818811814364,
+   "padded_cm2": 223.20249032053488,
+   "by_t": {
+    "6.35": 131.9844769078217,
+    "3.175": 0.0,
+    "1.5875": 223.20249032053488
+   },
+   "n_pads": 3,
+   "top_cm2": 131.9844769078217
+  },
+  "left_hip_roll_link": {
+   "exposed_cm2": 566.4842118549789,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 377.5505941092456,
+   "padded_cm2": 343.011362867646,
+   "by_t": {
+    "6.35": 202.58507981307085,
+    "3.175": 0.0,
+    "1.5875": 343.011362867646
+   },
+   "n_pads": 2,
+   "top_cm2": 202.58507981307085
+  },
+  "left_hip_yaw_link": {
+   "exposed_cm2": 807.2192440523432,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 582.4122472466003,
+   "padded_cm2": 519.7268056864974,
+   "by_t": {
+    "6.35": 315.3281625456888,
+    "3.175": 0.0,
+    "1.5875": 519.7268056864974
+   },
+   "n_pads": 2,
+   "top_cm2": 315.3281625456888
+  },
+  "left_knee_link": {
+   "exposed_cm2": 893.1029260859817,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 733.0397435996947,
+   "padded_cm2": 701.7013037765257,
+   "by_t": {
+    "6.35": 526.7656761675671,
+    "3.175": 0.0,
+    "1.5875": 701.7013037765257
+   },
+   "n_pads": 2,
+   "top_cm2": 526.7656761675671
+  },
+  "left_ankle_pitch_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 30.764089341815463,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "left_ankle_roll_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 487.02405154727353,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "right_hip_pitch_link": {
+   "exposed_cm2": 374.8550655504269,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 239.36821130252798,
+   "padded_cm2": 221.4343246718943,
+   "by_t": {
+    "6.35": 125.95774136884152,
+    "3.175": 0.0,
+    "1.5875": 221.4343246718943
+   },
+   "n_pads": 2,
+   "top_cm2": 125.95774136884152
+  },
+  "right_hip_roll_link": {
+   "exposed_cm2": 566.4202116931677,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 381.8321873619482,
+   "padded_cm2": 341.03969899215645,
+   "by_t": {
+    "6.35": 185.52647590359433,
+    "3.175": 0.0,
+    "1.5875": 341.03969899215645
+   },
+   "n_pads": 2,
+   "top_cm2": 185.52647590359433
+  },
+  "right_hip_yaw_link": {
+   "exposed_cm2": 808.0321774454256,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 576.512281840452,
+   "padded_cm2": 516.2066723346986,
+   "by_t": {
+    "6.35": 321.02891200943776,
+    "3.175": 0.0,
+    "1.5875": 516.2066723346986
+   },
+   "n_pads": 2,
+   "top_cm2": 321.02891200943776
+  },
+  "right_knee_link": {
+   "exposed_cm2": 891.9232555278209,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 726.8069382622372,
+   "padded_cm2": 672.9645630830416,
+   "by_t": {
+    "6.35": 522.0225715648779,
+    "3.175": 0.0,
+    "1.5875": 672.9645630830416
+   },
+   "n_pads": 2,
+   "top_cm2": 522.0225715648779
+  },
+  "right_ankle_pitch_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 30.740045244962772,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "right_ankle_roll_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 486.9941731722257,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "waist_yaw_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 194.50871098679485,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "waist_roll_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 22.677821206009046,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "torso_link": {
+   "exposed_cm2": 1980.6158903821197,
+   "keepout_cm2": 358.9141474803944,
+   "wrap_region_cm2": 1519.2835132618104,
+   "padded_cm2": 1382.305679958257,
+   "by_t": {
+    "6.35": 517.8270866836741,
+    "3.175": 49.50376331655057,
+    "1.5875": 1382.305679958257
+   },
+   "n_pads": 5,
+   "top_cm2": 567.3308500002247
+  },
+  "head_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 933.987714960928,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "left_shoulder_pitch_link": {
+   "exposed_cm2": 239.97576331122585,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 92.664146263752,
+   "padded_cm2": 73.71708672765841,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 73.71708672765841
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "left_shoulder_roll_link": {
+   "exposed_cm2": 365.55583551551143,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 185.00057525599198,
+   "padded_cm2": 124.7234768308806,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 124.7234768308806
+   },
+   "n_pads": 3,
+   "top_cm2": 0.0
+  },
+  "left_shoulder_yaw_link": {
+   "exposed_cm2": 405.40923905241317,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 194.69532679346165,
+   "padded_cm2": 160.3182144288011,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 160.3182144288011
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "left_elbow_link": {
+   "exposed_cm2": 247.4570686475417,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 203.0509256101274,
+   "padded_cm2": 157.50677393763092,
+   "by_t": {
+    "6.35": 59.135352159511676,
+    "3.175": 0.0,
+    "1.5875": 157.50677393763092
+   },
+   "n_pads": 2,
+   "top_cm2": 59.135352159511676
+  },
+  "left_wrist_roll_link": {
+   "exposed_cm2": 144.02674861945295,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 105.69015894781876,
+   "padded_cm2": 50.53132676375943,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 50.53132676375943
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "left_wrist_pitch_link": {
+   "exposed_cm2": 201.08469599425595,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 119.11784088667584,
+   "padded_cm2": 97.17196645127996,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 97.17196645127996
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "left_wrist_yaw_link": {
+   "exposed_cm2": 149.30553419650332,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 115.30561020898872,
+   "padded_cm2": 67.22427928956628,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 67.22427928956628
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "left_hand_palm_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 208.77721581858955,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  },
+  "right_shoulder_pitch_link": {
+   "exposed_cm2": 239.10743014222572,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 90.95943837897379,
+   "padded_cm2": 99.55942860309533,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 99.55942860309533
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "right_shoulder_roll_link": {
+   "exposed_cm2": 365.4489157842264,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 177.76675662767403,
+   "padded_cm2": 124.56785004272014,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 124.56785004272014
+   },
+   "n_pads": 3,
+   "top_cm2": 0.0
+  },
+  "right_shoulder_yaw_link": {
+   "exposed_cm2": 406.02170216450975,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 243.0477583795126,
+   "padded_cm2": 170.0374196983146,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 170.0374196983146
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "right_elbow_link": {
+   "exposed_cm2": 247.42076336400405,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 197.69878335349657,
+   "padded_cm2": 141.862822758593,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 63.52919248520968,
+    "1.5875": 141.862822758593
+   },
+   "n_pads": 2,
+   "top_cm2": 63.52919248520968
+  },
+  "right_wrist_roll_link": {
+   "exposed_cm2": 143.96011249631815,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 104.8714810524537,
+   "padded_cm2": 33.77532009536109,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 33.77532009536109
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "right_wrist_pitch_link": {
+   "exposed_cm2": 201.06974892457552,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 166.28571730193906,
+   "padded_cm2": 89.2984703795294,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 89.2984703795294
+   },
+   "n_pads": 1,
+   "top_cm2": 0.0
+  },
+  "right_wrist_yaw_link": {
+   "exposed_cm2": 149.55164067076697,
+   "keepout_cm2": 0.0,
+   "wrap_region_cm2": 118.91839519923263,
+   "padded_cm2": 77.01829382115761,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 77.01829382115761
+   },
+   "n_pads": 3,
+   "top_cm2": 0.0
+  },
+  "right_hand_palm_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 208.75972022190533,
+   "wrap_region_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0,
+   "top_cm2": 0.0
+  }
+ },
+ "policy": "coverage-first wraps: every exposed non-keep-out, non-nested face; thickness by protection priority; validated by rom.py"
+}

@@ -42,9 +42,9 @@ def exposure(link, fk: M.FK, clouds: CL.Clouds, self_ray_m=0.06, cone_r_m=0.020,
     return ~(selfocc | nearocc)
 
 
-def face_values_from_probes(link, probes, values, radius=0.005):
+def face_values_from_probes(link, probes, values, radius=0.008):
     """Per-face value = min of probe values within `radius` of the face centroid (nearest probe if none):
-    the local minimum clearance at a foam-thickness spatial scale."""
+    the local minimum clearance at the shell rolling-ball scale (8 mm), so seams bridged by the shell inherit the recessed clearance."""
     m = surface(link); c = m.triangles_center
     tree = cKDTree(probes)
     _, j = tree.query(c)
@@ -143,21 +143,27 @@ def clean_patch(p: trimesh.Trimesh) -> trimesh.Trimesh:
     return p
 
 
-def erode_patch(p: trimesh.Trimesh, setback_m: float) -> trimesh.Trimesh:
-    """Drop faces whose centroid lies within `setback` of the patch boundary (edge setback)."""
-    if setback_m <= 0:
+def erode_patch(p: trimesh.Trimesh, setback_m: float, min_loop_len_m: float = 0.08, max_edge_m: float = 0.003) -> trimesh.Trimesh:
+    """Edge setback: subdivide so faces are ≤ max_edge, then drop faces whose centroid lies within `setback` of an
+    outer boundary loop (loops shorter than min_loop_len — pinholes/notches — are not eroded around)."""
+    from .flatten import boundary_loops
+    if setback_m <= 0 or p.is_empty:
         return p
-    b = p.outline()
-    if b.is_empty:
-        return p
-    bp = np.concatenate([b.vertices[e] for e in b.entities for e in [e.points]]) if False else p.vertices[np.unique(b.entities[0].points if len(b.entities) == 1 else np.concatenate([e.points for e in b.entities]))]
-    tree = cKDTree(bp)
-    d, _ = tree.query(p.triangles_center)
+    V, F = trimesh.remesh.subdivide_to_size(p.vertices, p.faces, max_edge=max_edge_m, max_iter=4)
+    q = trimesh.Trimesh(V, F, process=True)
+    loops = boundary_loops(q.faces)
+    bp = []
+    for l in loops:
+        L = np.linalg.norm(np.diff(q.vertices[l + [l[0]]], axis=0), axis=1).sum()
+        if L >= min_loop_len_m:
+            bp.append(q.vertices[l])
+    if not bp:
+        return q
+    d, _ = cKDTree(np.vstack(bp)).query(q.triangles_center)
     keep = d > setback_m
     if keep.sum() < 3:
         return trimesh.Trimesh()
-    q = p.submesh([np.nonzero(keep)[0]], append=True, repair=False)
-    return clean_patch(q)
+    return clean_patch(q.submesh([np.nonzero(keep)[0]], append=True, repair=False))
 
 
 def smooth_boundary(p: trimesh.Trimesh, surface_mesh: trimesh.Trimesh, iters=12, lam=0.5) -> trimesh.Trimesh:
