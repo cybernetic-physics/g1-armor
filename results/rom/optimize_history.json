@@ -1,0 +1,12 @@
+[
+ {
+  "round": 0,
+  "extra_setback_mm": {},
+  "pads": 55,
+  "padded_cm2": 2091.5,
+  "corpus": 1.0,
+  "canon": 1.0,
+  "grid": 0.9445333333333333,
+  "max_pen_op_mm": 0
+ }
+]

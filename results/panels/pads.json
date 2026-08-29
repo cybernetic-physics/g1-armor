@@ -1,0 +1,1349 @@
+{
+ "pads": [
+  {
+   "id": "PELVIS-C-1p5875-01",
+   "link": "pelvis_contour_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 19.85,
+   "volume_cm3": 3.17,
+   "stl": "foam_PELVIS-C-1p5875-01.stl",
+   "flat_bbox_mm": [
+    61.1,
+    54.0
+   ],
+   "max_stretch_pct": 16.1,
+   "max_compress_pct": 24.19,
+   "max_angular_deg": 15.74,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIP_PI-L-6p35-01a",
+   "link": "left_hip_pitch_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 18.98,
+   "volume_cm3": 13.68,
+   "stl": "foam_HIP_PI-L-6p35-01a.stl",
+   "flat_bbox_mm": [
+    105.6,
+    44.4
+   ],
+   "max_stretch_pct": 5.61,
+   "max_compress_pct": 4.89,
+   "max_angular_deg": 3.53,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "HIP_PI-L-6p35-01b",
+   "link": "left_hip_pitch_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 28.73,
+   "volume_cm3": 19.59,
+   "stl": "foam_HIP_PI-L-6p35-01b.stl",
+   "flat_bbox_mm": [
+    78.0,
+    70.5
+   ],
+   "max_stretch_pct": 1.87,
+   "max_compress_pct": 0.75,
+   "max_angular_deg": 1.24,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_RO-L-6p35-01a",
+   "link": "left_hip_roll_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 11.71,
+   "volume_cm3": 7.28,
+   "stl": "foam_HIP_RO-L-6p35-01a.stl",
+   "flat_bbox_mm": [
+    56.5,
+    36.7
+   ],
+   "max_stretch_pct": 7.38,
+   "max_compress_pct": 7.23,
+   "max_angular_deg": 5.43,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "HIP_RO-L-6p35-01b",
+   "link": "left_hip_roll_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 47.68,
+   "volume_cm3": 32.11,
+   "stl": "foam_HIP_RO-L-6p35-01b.stl",
+   "flat_bbox_mm": [
+    96.4,
+    84.4
+   ],
+   "max_stretch_pct": 1.57,
+   "max_compress_pct": 0.43,
+   "max_angular_deg": 0.91,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_YA-L-6p35-01a",
+   "link": "left_hip_yaw_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 82.12,
+   "volume_cm3": 56.13,
+   "stl": "foam_HIP_YA-L-6p35-01a.stl",
+   "flat_bbox_mm": [
+    150.7,
+    171.5
+   ],
+   "max_stretch_pct": 1.75,
+   "max_compress_pct": 0.84,
+   "max_angular_deg": 1.01,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_YA-L-6p35-01b",
+   "link": "left_hip_yaw_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 100.51,
+   "volume_cm3": 66.73,
+   "stl": "foam_HIP_YA-L-6p35-01b.stl",
+   "flat_bbox_mm": [
+    195.9,
+    100.1
+   ],
+   "max_stretch_pct": 1.85,
+   "max_compress_pct": 3.37,
+   "max_angular_deg": 2.15,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_YA-L-6p35-01c",
+   "link": "left_hip_yaw_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 45.16,
+   "volume_cm3": 29.38,
+   "stl": "foam_HIP_YA-L-6p35-01c.stl",
+   "flat_bbox_mm": [
+    125.5,
+    85.5
+   ],
+   "max_stretch_pct": 2.45,
+   "max_compress_pct": 1.83,
+   "max_angular_deg": 1.53,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_YA-L-6p35-01d",
+   "link": "left_hip_yaw_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 27.11,
+   "volume_cm3": 18.68,
+   "stl": "foam_HIP_YA-L-6p35-01d.stl",
+   "flat_bbox_mm": [
+    66.8,
+    57.1
+   ],
+   "max_stretch_pct": 3.47,
+   "max_compress_pct": 5.13,
+   "max_angular_deg": 3.84,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "KNEE-L-6p35-01a",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 11.74,
+   "volume_cm3": 8.62,
+   "stl": "foam_KNEE-L-6p35-01a.stl",
+   "flat_bbox_mm": [
+    173.5,
+    28.9
+   ],
+   "max_stretch_pct": 2.06,
+   "max_compress_pct": 2.57,
+   "max_angular_deg": 2.45,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-L-6p35-01b",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 96.43,
+   "volume_cm3": 62.77,
+   "stl": "foam_KNEE-L-6p35-01b.stl",
+   "flat_bbox_mm": [
+    205.2,
+    94.6
+   ],
+   "max_stretch_pct": 0.58,
+   "max_compress_pct": 0.28,
+   "max_angular_deg": 0.36,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "KNEE-L-6p35-01c",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 98.48,
+   "volume_cm3": 67.06,
+   "stl": "foam_KNEE-L-6p35-01c.stl",
+   "flat_bbox_mm": [
+    206.6,
+    90.5
+   ],
+   "max_stretch_pct": 2.24,
+   "max_compress_pct": 1.63,
+   "max_angular_deg": 1.64,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-L-6p35-01d",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 125.23,
+   "volume_cm3": 80.88,
+   "stl": "foam_KNEE-L-6p35-01d.stl",
+   "flat_bbox_mm": [
+    265.7,
+    81.9
+   ],
+   "max_stretch_pct": 0.67,
+   "max_compress_pct": 0.65,
+   "max_angular_deg": 0.53,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "KNEE-L-6p35-01e",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 16.27,
+   "volume_cm3": 11.8,
+   "stl": "foam_KNEE-L-6p35-01e.stl",
+   "flat_bbox_mm": [
+    208.3,
+    29.1
+   ],
+   "max_stretch_pct": 2.2,
+   "max_compress_pct": 1.45,
+   "max_angular_deg": 1.38,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-L-6p35-01f",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 13.66,
+   "volume_cm3": 9.96,
+   "stl": "foam_KNEE-L-6p35-01f.stl",
+   "flat_bbox_mm": [
+    210.2,
+    26.4
+   ],
+   "max_stretch_pct": 2.92,
+   "max_compress_pct": 3.01,
+   "max_angular_deg": 2.37,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-L-6p35-01g",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 40.44,
+   "volume_cm3": 25.91,
+   "stl": "foam_KNEE-L-6p35-01g.stl",
+   "flat_bbox_mm": [
+    112.6,
+    80.5
+   ],
+   "max_stretch_pct": 2.78,
+   "max_compress_pct": 3.72,
+   "max_angular_deg": 2.35,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-L-6p35-01h",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 31.22,
+   "volume_cm3": 20.1,
+   "stl": "foam_KNEE-L-6p35-01h.stl",
+   "flat_bbox_mm": [
+    124.8,
+    45.7
+   ],
+   "max_stretch_pct": 1.64,
+   "max_compress_pct": 3.03,
+   "max_angular_deg": 1.84,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-L-6p35-01i",
+   "link": "left_knee_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 12.22,
+   "volume_cm3": 8.5,
+   "stl": "foam_KNEE-L-6p35-01i.stl",
+   "flat_bbox_mm": [
+    165.6,
+    31.2
+   ],
+   "max_stretch_pct": 1.47,
+   "max_compress_pct": 1.45,
+   "max_angular_deg": 1.6,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_PI-R-6p35-01a",
+   "link": "right_hip_pitch_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 32.08,
+   "volume_cm3": 22.16,
+   "stl": "foam_HIP_PI-R-6p35-01a.stl",
+   "flat_bbox_mm": [
+    84.8,
+    62.6
+   ],
+   "max_stretch_pct": 5.16,
+   "max_compress_pct": 2.86,
+   "max_angular_deg": 3.96,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "HIP_PI-R-6p35-01b",
+   "link": "right_hip_pitch_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 15.01,
+   "volume_cm3": 11.07,
+   "stl": "foam_HIP_PI-R-6p35-01b.stl",
+   "flat_bbox_mm": [
+    88.3,
+    24.0
+   ],
+   "max_stretch_pct": 3.86,
+   "max_compress_pct": 2.72,
+   "max_angular_deg": 2.47,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_PI-R-1p5875-02",
+   "link": "right_hip_pitch_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 12.28,
+   "volume_cm3": 1.96,
+   "stl": "foam_HIP_PI-R-1p5875-02.stl",
+   "flat_bbox_mm": [
+    67.8,
+    44.4
+   ],
+   "max_stretch_pct": 127.5,
+   "max_compress_pct": 93.45,
+   "max_angular_deg": 82.47,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "HIP_RO-R-6p35-01a",
+   "link": "right_hip_roll_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 13.89,
+   "volume_cm3": 9.02,
+   "stl": "foam_HIP_RO-R-6p35-01a.stl",
+   "flat_bbox_mm": [
+    80.3,
+    23.5
+   ],
+   "max_stretch_pct": 4.58,
+   "max_compress_pct": 8.45,
+   "max_angular_deg": 6.43,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "HIP_RO-R-6p35-01b",
+   "link": "right_hip_roll_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 67.0,
+   "volume_cm3": 44.66,
+   "stl": "foam_HIP_RO-R-6p35-01b.stl",
+   "flat_bbox_mm": [
+    132.1,
+    114.4
+   ],
+   "max_stretch_pct": 1.8,
+   "max_compress_pct": 0.45,
+   "max_angular_deg": 0.99,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_YA-R-6p35-01a",
+   "link": "right_hip_yaw_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 91.25,
+   "volume_cm3": 62.22,
+   "stl": "foam_HIP_YA-R-6p35-01a.stl",
+   "flat_bbox_mm": [
+    159.6,
+    149.8
+   ],
+   "max_stretch_pct": 2.24,
+   "max_compress_pct": 0.88,
+   "max_angular_deg": 1.27,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_YA-R-6p35-01b",
+   "link": "right_hip_yaw_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 47.2,
+   "volume_cm3": 30.65,
+   "stl": "foam_HIP_YA-R-6p35-01b.stl",
+   "flat_bbox_mm": [
+    121.7,
+    85.1
+   ],
+   "max_stretch_pct": 2.12,
+   "max_compress_pct": 3.28,
+   "max_angular_deg": 1.86,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_YA-R-6p35-01c",
+   "link": "right_hip_yaw_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 101.98,
+   "volume_cm3": 67.17,
+   "stl": "foam_HIP_YA-R-6p35-01c.stl",
+   "flat_bbox_mm": [
+    214.7,
+    95.4
+   ],
+   "max_stretch_pct": 1.78,
+   "max_compress_pct": 2.17,
+   "max_angular_deg": 1.89,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "HIP_YA-R-6p35-01d",
+   "link": "right_hip_yaw_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 24.43,
+   "volume_cm3": 17.39,
+   "stl": "foam_HIP_YA-R-6p35-01d.stl",
+   "flat_bbox_mm": [
+    172.2,
+    38.2
+   ],
+   "max_stretch_pct": 0.36,
+   "max_compress_pct": 0.48,
+   "max_angular_deg": 0.36,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "KNEE-R-6p35-01a",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 13.79,
+   "volume_cm3": 10.01,
+   "stl": "foam_KNEE-R-6p35-01a.stl",
+   "flat_bbox_mm": [
+    185.0,
+    38.8
+   ],
+   "max_stretch_pct": 2.99,
+   "max_compress_pct": 2.45,
+   "max_angular_deg": 2.13,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-R-6p35-01b",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 91.83,
+   "volume_cm3": 59.6,
+   "stl": "foam_KNEE-R-6p35-01b.stl",
+   "flat_bbox_mm": [
+    211.4,
+    97.3
+   ],
+   "max_stretch_pct": 0.52,
+   "max_compress_pct": 0.27,
+   "max_angular_deg": 0.34,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "KNEE-R-6p35-01c",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 12.02,
+   "volume_cm3": 8.88,
+   "stl": "foam_KNEE-R-6p35-01c.stl",
+   "flat_bbox_mm": [
+    160.5,
+    27.6
+   ],
+   "max_stretch_pct": 1.49,
+   "max_compress_pct": 2.51,
+   "max_angular_deg": 2.3,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-R-6p35-01d",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 95.06,
+   "volume_cm3": 64.81,
+   "stl": "foam_KNEE-R-6p35-01d.stl",
+   "flat_bbox_mm": [
+    199.2,
+    101.1
+   ],
+   "max_stretch_pct": 1.48,
+   "max_compress_pct": 4.08,
+   "max_angular_deg": 2.74,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "KNEE-R-6p35-01e",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 30.55,
+   "volume_cm3": 19.8,
+   "stl": "foam_KNEE-R-6p35-01e.stl",
+   "flat_bbox_mm": [
+    128.6,
+    57.1
+   ],
+   "max_stretch_pct": 1.17,
+   "max_compress_pct": 1.87,
+   "max_angular_deg": 1.2,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-R-6p35-01f",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 49.05,
+   "volume_cm3": 32.01,
+   "stl": "foam_KNEE-R-6p35-01f.stl",
+   "flat_bbox_mm": [
+    117.6,
+    73.6
+   ],
+   "max_stretch_pct": 4.96,
+   "max_compress_pct": 4.2,
+   "max_angular_deg": 4.05,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "KNEE-R-6p35-01g",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 12.95,
+   "volume_cm3": 9.23,
+   "stl": "foam_KNEE-R-6p35-01g.stl",
+   "flat_bbox_mm": [
+    161.5,
+    33.9
+   ],
+   "max_stretch_pct": 3.71,
+   "max_compress_pct": 2.87,
+   "max_angular_deg": 3.75,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "KNEE-R-6p35-01h",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 18.11,
+   "volume_cm3": 13.05,
+   "stl": "foam_KNEE-R-6p35-01h.stl",
+   "flat_bbox_mm": [
+    210.7,
+    25.6
+   ],
+   "max_stretch_pct": 4.08,
+   "max_compress_pct": 3.46,
+   "max_angular_deg": 4.11,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "KNEE-R-6p35-01i",
+   "link": "right_knee_link",
+   "side": "R",
+   "thickness_mm": 6.35,
+   "area_cm2": 144.38,
+   "volume_cm3": 95.11,
+   "stl": "foam_KNEE-R-6p35-01i.stl",
+   "flat_bbox_mm": [
+    272.6,
+    89.0
+   ],
+   "max_stretch_pct": 2.41,
+   "max_compress_pct": 4.31,
+   "max_angular_deg": 2.74,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "TORSO-C-6p35-01",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 6.35,
+   "area_cm2": 63.54,
+   "volume_cm3": 40.73,
+   "stl": "foam_TORSO-C-6p35-01.stl",
+   "flat_bbox_mm": [
+    154.9,
+    78.7
+   ],
+   "max_stretch_pct": 0.05,
+   "max_compress_pct": 0.02,
+   "max_angular_deg": 0.03,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "TORSO-C-3p175-02a",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 10.01,
+   "volume_cm3": 3.26,
+   "stl": "foam_TORSO-C-3p175-02a.stl",
+   "flat_bbox_mm": [
+    45.2,
+    40.3
+   ],
+   "max_stretch_pct": 1.09,
+   "max_compress_pct": 1.1,
+   "max_angular_deg": 1.1,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "TORSO-C-3p175-02b",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 16.53,
+   "volume_cm3": 5.51,
+   "stl": "foam_TORSO-C-3p175-02b.stl",
+   "flat_bbox_mm": [
+    56.8,
+    54.9
+   ],
+   "max_stretch_pct": 6.17,
+   "max_compress_pct": 2.1,
+   "max_angular_deg": 4.03,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "TORSO-C-3p175-03",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 22.08,
+   "volume_cm3": 7.13,
+   "stl": "foam_TORSO-C-3p175-03.stl",
+   "flat_bbox_mm": [
+    73.1,
+    58.2
+   ],
+   "max_stretch_pct": 1.21,
+   "max_compress_pct": 1.81,
+   "max_angular_deg": 1.25,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "TORSO-C-1p5875-04",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 22.43,
+   "volume_cm3": 3.56,
+   "stl": "foam_TORSO-C-1p5875-04.stl",
+   "flat_bbox_mm": [
+    108.0,
+    41.5
+   ],
+   "max_stretch_pct": 0.02,
+   "max_compress_pct": 0.06,
+   "max_angular_deg": 0.04,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "TORSO-C-1p5875-05",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 14.79,
+   "volume_cm3": 2.35,
+   "stl": "foam_TORSO-C-1p5875-05.stl",
+   "flat_bbox_mm": [
+    48.0,
+    67.6
+   ],
+   "max_stretch_pct": 3.91,
+   "max_compress_pct": 4.21,
+   "max_angular_deg": 3.74,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "TORSO-C-1p5875-06a",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 26.93,
+   "volume_cm3": 4.28,
+   "stl": "foam_TORSO-C-1p5875-06a.stl",
+   "flat_bbox_mm": [
+    117.3,
+    44.8
+   ],
+   "max_stretch_pct": 0.09,
+   "max_compress_pct": 0.11,
+   "max_angular_deg": 0.07,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "TORSO-C-1p5875-06b",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 1.5875,
+   "area_cm2": 15.29,
+   "volume_cm3": 2.43,
+   "stl": "foam_TORSO-C-1p5875-06b.stl",
+   "flat_bbox_mm": [
+    78.1,
+    46.5
+   ],
+   "max_stretch_pct": 0.05,
+   "max_compress_pct": 0.06,
+   "max_angular_deg": 0.04,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "TORSO-C-3p175-07a",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 14.3,
+   "volume_cm3": 4.6,
+   "stl": "foam_TORSO-C-3p175-07a.stl",
+   "flat_bbox_mm": [
+    79.6,
+    44.7
+   ],
+   "max_stretch_pct": 0.21,
+   "max_compress_pct": 0.09,
+   "max_angular_deg": 0.14,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "TORSO-C-3p175-07b",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 3.175,
+   "area_cm2": 14.8,
+   "volume_cm3": 4.8,
+   "stl": "foam_TORSO-C-3p175-07b.stl",
+   "flat_bbox_mm": [
+    64.7,
+    36.4
+   ],
+   "max_stretch_pct": 0.36,
+   "max_compress_pct": 0.14,
+   "max_angular_deg": 0.21,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "TORSO-C-6p35-08",
+   "link": "torso_link",
+   "side": "C",
+   "thickness_mm": 6.35,
+   "area_cm2": 19.58,
+   "volume_cm3": 12.12,
+   "stl": "foam_TORSO-C-6p35-08.stl",
+   "flat_bbox_mm": [
+    111.3,
+    30.0
+   ],
+   "max_stretch_pct": 56.47,
+   "max_compress_pct": 96.98,
+   "max_angular_deg": 86.7,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULD-L-1p5875-01",
+   "link": "left_shoulder_pitch_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 15.83,
+   "volume_cm3": 2.54,
+   "stl": "foam_SHOULD-L-1p5875-01.stl",
+   "flat_bbox_mm": [
+    70.5,
+    48.0
+   ],
+   "max_stretch_pct": 0.38,
+   "max_compress_pct": 0.16,
+   "max_angular_deg": 0.21,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "SHOULD-L-1p5875-01a",
+   "link": "left_shoulder_yaw_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 22.66,
+   "volume_cm3": 3.64,
+   "stl": "foam_SHOULD-L-1p5875-01a.stl",
+   "flat_bbox_mm": [
+    86.0,
+    47.4
+   ],
+   "max_stretch_pct": 5.17,
+   "max_compress_pct": 3.8,
+   "max_angular_deg": 2.83,
+   "stretch_class": "moderate"
+  },
+  {
+   "id": "SHOULD-L-1p5875-01b",
+   "link": "left_shoulder_yaw_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 33.79,
+   "volume_cm3": 5.51,
+   "stl": "foam_SHOULD-L-1p5875-01b.stl",
+   "flat_bbox_mm": [
+    90.8,
+    97.0
+   ],
+   "max_stretch_pct": 3.26,
+   "max_compress_pct": 2.0,
+   "max_angular_deg": 1.89,
+   "stretch_class": "minor"
+  },
+  {
+   "id": "ELBOW-L-6p35-01",
+   "link": "left_elbow_link",
+   "side": "L",
+   "thickness_mm": 6.35,
+   "area_cm2": 18.16,
+   "volume_cm3": 13.85,
+   "stl": "foam_ELBOW-L-6p35-01.stl",
+   "flat_bbox_mm": [
+    90.0,
+    41.8
+   ],
+   "max_stretch_pct": 131.12,
+   "max_compress_pct": 93.29,
+   "max_angular_deg": 82.1,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "ELBOW-L-1p5875-02",
+   "link": "left_elbow_link",
+   "side": "L",
+   "thickness_mm": 1.5875,
+   "area_cm2": 12.87,
+   "volume_cm3": 2.07,
+   "stl": "foam_ELBOW-L-1p5875-02.stl",
+   "flat_bbox_mm": [
+    54.3,
+    44.7
+   ],
+   "max_stretch_pct": 55.57,
+   "max_compress_pct": 46.01,
+   "max_angular_deg": 32.28,
+   "stretch_class": "excessive"
+  },
+  {
+   "id": "SHOULD-R-1p5875-01",
+   "link": "right_shoulder_pitch_link",
+   "side": "R",
+   "thickness_mm": 1.5875,
+   "area_cm2": 16.64,
+   "volume_cm3": 2.67,
+   "stl": "foam_SHOULD-R-1p5875-01.stl",
+   "flat_bbox_mm": [
+    62.2,
+    56.2
+   ],
+   "max_stretch_pct": 0.36,
+   "max_compress_pct": 0.15,
+   "max_angular_deg": 0.21,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "SHOULD-R-3p175-01",
+   "link": "right_shoulder_yaw_link",
+   "side": "R",
+   "thickness_mm": 3.175,
+   "area_cm2": 11.25,
+   "volume_cm3": 3.77,
+   "stl": "foam_SHOULD-R-3p175-01.stl",
+   "flat_bbox_mm": [
+    65.3,
+    23.2
+   ],
+   "max_stretch_pct": 0.69,
+   "max_compress_pct": 0.28,
+   "max_angular_deg": 0.43,
+   "stretch_class": "zero"
+  },
+  {
+   "id": "ELBOW-R-3p175-01",
+   "link": "right_elbow_link",
+   "side": "R",
+   "thickness_mm": 3.175,
+   "area_cm2": 19.58,
+   "volume_cm3": 6.79,
+   "stl": "foam_ELBOW-R-3p175-01.stl",
+   "flat_bbox_mm": [
+    70.8,
+    52.6
+   ],
+   "max_stretch_pct": 14.3,
+   "max_compress_pct": 10.12,
+   "max_angular_deg": 8.82,
+   "stretch_class": "excessive"
+  }
+ ],
+ "coverage": {
+  "pelvis": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 130.09708274064224,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "pelvis_contour_link": {
+   "exposed_cm2": 355.20847951290915,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 275.46533483181014,
+   "padded_cm2": 19.846242168956643,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 19.846242168956643
+   },
+   "n_pads": 1
+  },
+  "left_hip_pitch_link": {
+   "exposed_cm2": 223.18896801609083,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 117.42928887384276,
+   "padded_cm2": 47.70945905665221,
+   "by_t": {
+    "6.35": 47.70945905665221,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 2
+  },
+  "left_hip_roll_link": {
+   "exposed_cm2": 358.957709066218,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 199.3613759157376,
+   "padded_cm2": 59.39419966990374,
+   "by_t": {
+    "6.35": 59.39419966990374,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 2
+  },
+  "left_hip_yaw_link": {
+   "exposed_cm2": 593.242064631506,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 452.3149427125321,
+   "padded_cm2": 254.90138816211257,
+   "by_t": {
+    "6.35": 254.90138816211257,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 4
+  },
+  "left_knee_link": {
+   "exposed_cm2": 705.9803146711555,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 634.0112341936416,
+   "padded_cm2": 445.694457317085,
+   "by_t": {
+    "6.35": 445.694457317085,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 9
+  },
+  "left_ankle_pitch_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "left_ankle_roll_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 368.8999712350432,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "right_hip_pitch_link": {
+   "exposed_cm2": 222.74594972323135,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 139.24350982595848,
+   "padded_cm2": 59.36445216846337,
+   "by_t": {
+    "6.35": 47.088385035554076,
+    "3.175": 0.0,
+    "1.5875": 12.276067132909294
+   },
+   "n_pads": 3
+  },
+  "right_hip_roll_link": {
+   "exposed_cm2": 357.1661583528971,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 232.95048647830365,
+   "padded_cm2": 80.88946498240126,
+   "by_t": {
+    "6.35": 80.88946498240126,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 2
+  },
+  "right_hip_yaw_link": {
+   "exposed_cm2": 592.9074899713836,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 450.7898412130406,
+   "padded_cm2": 264.8719659254964,
+   "by_t": {
+    "6.35": 264.8719659254964,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 4
+  },
+  "right_knee_link": {
+   "exposed_cm2": 704.7408555106758,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 622.4502550031259,
+   "padded_cm2": 467.75702887940383,
+   "by_t": {
+    "6.35": 467.75702887940383,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 9
+  },
+  "right_ankle_pitch_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "right_ankle_roll_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 369.9400118673678,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "waist_yaw_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 98.42955946672359,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "waist_roll_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 0.33622575309140845,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "torso_link": {
+   "exposed_cm2": 1478.4801356697835,
+   "keepout_cm2": 212.06703451843356,
+   "map_paddable_cm2": 704.3657309647514,
+   "padded_cm2": 240.27806135375036,
+   "by_t": {
+    "6.35": 83.12463310677279,
+    "3.175": 77.71026139761307,
+    "1.5875": 79.44316684936452
+   },
+   "n_pads": 11
+  },
+  "head_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 776.2199150404559,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "left_shoulder_pitch_link": {
+   "exposed_cm2": 65.03564737932086,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 41.718287605917794,
+   "padded_cm2": 15.82882871584592,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 15.82882871584592
+   },
+   "n_pads": 1
+  },
+  "left_shoulder_roll_link": {
+   "exposed_cm2": 171.2784761215333,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 65.45174148845277,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "left_shoulder_yaw_link": {
+   "exposed_cm2": 271.2591524895796,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 98.19154236761624,
+   "padded_cm2": 56.45430885820053,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 56.45430885820053
+   },
+   "n_pads": 2
+  },
+  "left_elbow_link": {
+   "exposed_cm2": 161.7920628108665,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 97.41479378194451,
+   "padded_cm2": 31.030913501484378,
+   "by_t": {
+    "6.35": 18.16126665510957,
+    "3.175": 0.0,
+    "1.5875": 12.869646846374804
+   },
+   "n_pads": 2
+  },
+  "left_wrist_roll_link": {
+   "exposed_cm2": 51.8448295271505,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 2.556145737544256,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "left_wrist_pitch_link": {
+   "exposed_cm2": 74.0039390067141,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 8.284262336606949,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "left_wrist_yaw_link": {
+   "exposed_cm2": 74.27146395824533,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 21.44995446777267,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "left_hand_palm_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 183.54058922550968,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "right_shoulder_pitch_link": {
+   "exposed_cm2": 64.57427043817805,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 41.00217572706709,
+   "padded_cm2": 16.635365316436392,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 16.635365316436392
+   },
+   "n_pads": 1
+  },
+  "right_shoulder_roll_link": {
+   "exposed_cm2": 169.2114903978091,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 66.89927376295172,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "right_shoulder_yaw_link": {
+   "exposed_cm2": 270.08379233607053,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 110.3562576714294,
+   "padded_cm2": 11.249205905164725,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 11.249205905164725,
+    "1.5875": 0.0
+   },
+   "n_pads": 1
+  },
+  "right_elbow_link": {
+   "exposed_cm2": 160.12519431126915,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 76.96162953307729,
+   "padded_cm2": 19.583548659680808,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 19.583548659680808,
+    "1.5875": 0.0
+   },
+   "n_pads": 1
+  },
+  "right_wrist_roll_link": {
+   "exposed_cm2": 52.12238826946888,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 1.004862065170148,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "right_wrist_pitch_link": {
+   "exposed_cm2": 74.46725828101118,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 5.287407196708559,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "right_wrist_yaw_link": {
+   "exposed_cm2": 74.35583163882399,
+   "keepout_cm2": 0.0,
+   "map_paddable_cm2": 20.941646307850696,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  },
+  "right_hand_palm_link": {
+   "exposed_cm2": 0.0,
+   "keepout_cm2": 183.52082754520666,
+   "map_paddable_cm2": 0.0,
+   "padded_cm2": 0.0,
+   "by_t": {
+    "6.35": 0.0,
+    "3.175": 0.0,
+    "1.5875": 0.0
+   },
+   "n_pads": 0
+  }
+ }
+}

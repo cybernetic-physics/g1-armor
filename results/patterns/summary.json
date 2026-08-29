@@ -1,0 +1,29 @@
+{
+ "6p35mm": {
+  "n_pieces": 37,
+  "n_sheets": 1,
+  "total_foam_area_mm2": 147873.908,
+  "sheet_area_mm2": 456773.28,
+  "utilization": 0.3237,
+  "waste": 0.6763,
+  "linear_stock_mm": 1490.9389
+ },
+ "3p175mm": {
+  "n_pieces": 7,
+  "n_sheets": 1,
+  "total_foam_area_mm2": 10060.4675,
+  "sheet_area_mm2": 456773.28,
+  "utilization": 0.022,
+  "waste": 0.978,
+  "linear_stock_mm": 207.7279
+ },
+ "1p5875mm": {
+  "n_pieces": 11,
+  "n_sheets": 1,
+  "total_foam_area_mm2": 19976.7674,
+  "sheet_area_mm2": 456773.28,
+  "utilization": 0.0437,
+  "waste": 0.9563,
+  "linear_stock_mm": 292.7657
+ }
+}

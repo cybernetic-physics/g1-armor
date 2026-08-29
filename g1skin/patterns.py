@@ -31,6 +31,9 @@ class Piece:
             if not sm.is_empty and sm.area > 0.8 * poly.area:
                 poly = sm; break
         poly = poly.simplify(SIMPLIFY_MM)
+        if poly.geom_type != "Polygon":
+            polys = [g for g in getattr(poly, "geoms", [poly]) if g.geom_type == "Polygon"]
+            poly = max(polys, key=lambda g: g.area) if polys else Polygon([(0, 0), (1, 0), (1, 1)])
         minx, miny, _, _ = poly.bounds
         self.poly = affinity.translate(poly, -minx, -miny)
         self.area_mm2 = float(self.poly.area)
