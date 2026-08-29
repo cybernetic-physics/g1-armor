@@ -16,7 +16,9 @@ def b64img(path, w, crop=None, q=80):
 
 def tri16(m, n_max=None):
     if n_max and len(m.faces) > n_max:
-        V, F, _, _ = igl.qslim(np.asfortranarray(m.vertices, dtype=np.float64), np.asfortranarray(m.faces, dtype=np.int32), n_max); m = trimesh.Trimesh(V, F, process=True)
+        V, F, _, _ = igl.qslim(np.asfortranarray(m.vertices, dtype=np.float64), np.asfortranarray(m.faces, dtype=np.int32), n_max)
+        if len(F) >= 50:
+            m = trimesh.Trimesh(V, F, process=True)
     Vq = np.round(m.vertices[m.faces].reshape(-1, 3) * 10000).astype(np.int16)   # 0.1 mm units from metres
     return dict(pos=base64.b64encode(Vq.tobytes()).decode(), faces=len(m.faces))
 
@@ -32,7 +34,18 @@ def build():
         s = PN.surface(l).copy(); s.apply_transform(fk.pose(l)); meshes.append(dict(name=l, kind="robot", **tri16(s, 2500)))
     pm = {p["id"]: p for p in pads}; cm = {r["id"]: r for r in mass["pads"]}
     for p in pads:
-        s = trimesh.load(os.path.join(PANELS, "meshes", p["stl"]), force="mesh"); s.apply_transform(fk.pose(p["link"]))
+        # viewer mesh = the pad's outer surface (patch offset by its local thickness): decimates cleanly, unlike the closed solid
+        pf = os.path.join(PANELS, "meshes", f"patch_{p['id']}.stl"); tvf = os.path.join(PANELS, "meshes", f"patch_{p['id']}_tv.npz")
+        if os.path.exists(pf):
+            s = trimesh.load(pf, force="mesh")
+            if os.path.exists(tvf):
+                z = np.load(tvf); from scipy.spatial import cKDTree; _, j = cKDTree(z["V"]).query(s.vertices); tv = z["t"][j] * 1e-3
+            else:
+                tv = np.full(len(s.vertices), p["thickness_mm"] * 1e-3)
+            s.vertices = s.vertices + s.vertex_normals * np.maximum(tv, 0.0008)[:, None]
+        else:
+            s = trimesh.load(os.path.join(PANELS, "meshes", p["stl"]), force="mesh")
+        s.apply_transform(fk.pose(p["link"]))
         meshes.append(dict(name=p["id"], kind="foam", t=p["thickness_mm"], **tri16(s, 4000)))
     outl = {}; sheets = {}; stats = {}
     for t in ("6p35mm", "3p175mm", "1p5875mm"):
@@ -213,7 +226,7 @@ keys.forEach(([t,i],k)=>{const b=document.createElement('button');b.className='t
 function show(t,i,b){sw.innerHTML=D.sheets[t][i];const s=D.stats[t];ss.textContent=`${t}: ${s.n_sheets} sheet(s) · foam ${(s.total_foam_area_mm2/100).toFixed(0)} cm² · ${(s.utilization*100).toFixed(1)} % utilisation · ${s.linear_stock_mm.toFixed(0)} mm of 12"×59" stock`;[...tabs.children].forEach(x=>x.classList.toggle('on',x===b));}
 if(keys.length)show(keys[0][0],keys[0][1],tabs.children[0]);
 document.getElementById('keepouts').innerHTML='<div class="tw"><table><thead><tr><th>link</th><th>why</th></tr></thead><tbody>'+D.keepouts.map(k=>`<tr><td>${k.link.replace('_link','')}</td><td style="white-space:normal">${k.why}</td></tr>`).join('')+'</tbody></table></div>';
-new ResizeObserver(draw).observe(cv);matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);draw();
+window.__viewer={cam,meshes,select,draw,state};new ResizeObserver(draw).observe(cv);matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);draw();
 })();
 </script>'''
 
