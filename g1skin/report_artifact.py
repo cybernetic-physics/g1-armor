@@ -62,8 +62,13 @@ def build():
                     V, F, uv = Vd, Fd.astype(np.int32), uvd
             T = fk.pose(p["link"]); Vw = V @ T[:3, :3].T + T[:3, 3]
             rec["m3"] = base64.b64encode(np.round(Vw[F].reshape(-1, 3) * 10000).astype(np.int16).tobytes()).decode()
-            uvc = uv - uv.mean(0)
+            # anchor = vertex nearest the flat centroid; the sheet starts on the tangent plane there and wraps outward
+            ai = int(np.argmin(np.linalg.norm(uv - uv.mean(0), axis=1)))
+            cm = trimesh.Trimesh(Vw, F, process=False); an = cm.vertex_normals[ai]
+            if not np.isfinite(an).all() or np.linalg.norm(an) < 1e-6: an = np.array([0, 0, 1.0])
+            uvc = uv - uv[ai]
             rec["m2"] = base64.b64encode(np.round(uvc[F].reshape(-1, 2) * 10000).astype(np.int16).tobytes()).decode()
+            rec["a3"] = [round(float(x), 5) for x in Vw[ai]]; rec["an"] = [round(float(x), 5) for x in an]
             rec["mn"] = int(len(F) * 3)
         meshes.append(rec)
     outl = {}; sheets = {}; stats = {}
@@ -193,22 +198,24 @@ const region=Object.values(D.cover).reduce((s,c)=>s+(c.wrap_region_cm2||0),0), b
 document.getElementById('meta').innerHTML=`<div>pieces</div><div>${base.length} base wraps (1/16", ${(baseA/1e4).toFixed(2)} m²) + ${top.length} top pieces (${(topA/1e4).toFixed(2)} m²: 1/8" ${top.filter(p=>p.t>2).reduce((s,p)=>s+p.area,0).toFixed(0)} · 1/16" ${top.filter(p=>p.t<2).reduce((s,p)=>s+p.area,0).toFixed(0)} cm²)</div><div>coverage</div><div>${(100*baseA/region).toFixed(0)} % of the ${(region/1e4).toFixed(2)} m² wrappable surface (exposed, not keep-out, not a mating seam)</div><div>mass</div><div>${D.mass.total_g['180']} g at 180 kg/m³ (${D.mass.total_g['120']}–${D.mass.total_g['250']} g over 120–250)</div><div>acceptance</div><div>recorded envelope pass ${(D.rom.corpus.pass_rate*100).toFixed(2)} % · canonical ${(D.rom.canon.pass_rate*100).toFixed(0)} % · vendor grids ${(D.rom.grid.pass_rate*100).toFixed(1)} %</div><div>stock</div><div>${Object.entries(D.stats).map(([k,v])=>k+': '+v.n_sheets+' sheet'+(v.n_sheets>1?'s':'')).join(' · ')}</div><div>date</div><div>2026-08-29</div>`;
 const cv=document.getElementById('gl'); const gl=cv.getContext('webgl2',{antialias:true});
 const vs=`#version 300 es
-in vec3 p; in vec3 p2; uniform mat4 mvp,mv; uniform float fold; out vec3 vp; void main(){vec3 q=mix(p2,p*0.0001,fold); vp=(mv*vec4(q,1.)).xyz; gl_Position=mvp*vec4(q,1.);}`;
+in vec3 p; in vec3 p2; in float dd; uniform mat4 mvp,mv; uniform float fold; out vec3 vp;
+void main(){float w=0.35; float t=clamp((fold*(1.0+w)-dd)/w,0.0,1.0); t=t*t*(3.0-2.0*t); vec3 q=mix(p2,p*0.0001,t); vp=(mv*vec4(q,1.)).xyz; gl_Position=mvp*vec4(q,1.);}`;
 const fs=`#version 300 es
 precision highp float; in vec3 vp; uniform vec4 col; out vec4 o; void main(){vec3 n=normalize(cross(dFdx(vp),dFdy(vp))); float d=max(dot(n,normalize(vec3(.3,.5,.8))),0.); float r=max(dot(n,normalize(vec3(-.5,.2,.6))),0.); o=vec4(col.rgb*(0.32+0.58*d+0.18*r),col.a);}`;
 function sh(t,s){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);return x;}
-const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.bindAttribLocation(pr,0,'p');gl.bindAttribLocation(pr,1,'p2');gl.linkProgram(pr);gl.useProgram(pr);
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.bindAttribLocation(pr,0,'p');gl.bindAttribLocation(pr,1,'p2');gl.bindAttribLocation(pr,2,'dd');gl.linkProgram(pr);gl.useProgram(pr);
 const U={mvp:gl.getUniformLocation(pr,'mvp'),mv:gl.getUniformLocation(pr,'mv'),col:gl.getUniformLocation(pr,'col'),fold:gl.getUniformLocation(pr,'fold')};
 const dec=s=>{const b=atob(s);const a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a;};
-const meshes=D.meshes.map(m=>{const f=new Int16Array(dec(m.pos).buffer);const vao=gl.createVertexArray();gl.bindVertexArray(vao);const bo=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bo);gl.bufferData(gl.ARRAY_BUFFER,f,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.SHORT,false,0,0);gl.disableVertexAttribArray(1);
+const meshes=D.meshes.map(m=>{const f=new Int16Array(dec(m.pos).buffer);const vao=gl.createVertexArray();gl.bindVertexArray(vao);const bo=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bo);gl.bufferData(gl.ARRAY_BUFFER,f,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.SHORT,false,0,0);gl.disableVertexAttribArray(1);gl.disableVertexAttribArray(2);gl.vertexAttrib1f(2,0.0);
  let c=[0,0,0];for(let i=0;i<f.length;i+=3){c[0]+=f[i];c[1]+=f[i+1];c[2]+=f[i+2];}c=c.map(v=>v/(f.length/3)*0.0001);
  const r={...m,vao,n:f.length/3,c};
- if(m.m3){r.m3=new Int16Array(dec(m.m3).buffer);r.m2=new Int16Array(dec(m.m2).buffer);r.mvao=gl.createVertexArray();gl.bindVertexArray(r.mvao);const b3=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b3);gl.bufferData(gl.ARRAY_BUFFER,r.m3,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.SHORT,false,0,0);r.b2=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,r.b2);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(r.m3.length),gl.DYNAMIC_DRAW);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.FLOAT,false,0,0);}
+ if(m.m3){r.m3=new Int16Array(dec(m.m3).buffer);r.m2=new Int16Array(dec(m.m2).buffer);r.mvao=gl.createVertexArray();gl.bindVertexArray(r.mvao);const b3=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b3);gl.bufferData(gl.ARRAY_BUFFER,r.m3,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.SHORT,false,0,0);r.b2=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,r.b2);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(r.m3.length),gl.DYNAMIC_DRAW);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.FLOAT,false,0,0);
+  const nv=r.m2.length/2,dist=new Float32Array(nv);let mx=1e-9;for(let i=0;i<nv;i++){dist[i]=Math.hypot(r.m2[2*i],r.m2[2*i+1]);mx=Math.max(mx,dist[i]);}for(let i=0;i<nv;i++)dist[i]/=mx;
+  const bd=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bd);gl.bufferData(gl.ARRAY_BUFFER,dist,gl.STATIC_DRAW);gl.enableVertexAttribArray(2);gl.vertexAttribPointer(2,1,gl.FLOAT,false,0,0);}
  return r;});
 let fold=1;
-function flatLayout(m){/* flat sheet in the camera plane, 0.35 m in front of the piece, true scale */
- const eye=[cam.tgt[0]+cam.dist*Math.cos(cam.el)*Math.cos(cam.az),cam.tgt[1]+cam.dist*Math.cos(cam.el)*Math.sin(cam.az),cam.tgt[2]+cam.dist*Math.sin(cam.el)];
- const z=norm(sub(eye,m.c)),x=norm(cross([0,0,1],z)),y=cross(z,x);const o=[m.c[0]+z[0]*0.3,m.c[1]+z[1]*0.3,m.c[2]+z[2]*0.3];
+function flatLayout(m){/* flat sheet on the tangent plane at the anchor (touching the robot there), lifted 4 mm, true scale */
+ const n=norm(m.an);let x=cross(n,[0,0,1]);if(Math.hypot(...x)<1e-3)x=cross(n,[1,0,0]);x=norm(x);const y=cross(n,x);const o=[m.a3[0]+n[0]*0.004,m.a3[1]+n[1]*0.004,m.a3[2]+n[2]*0.004];
  const out=new Float32Array(m.m3.length);for(let i=0,k=0;i<m.m2.length;i+=2,k+=3){const u=m.m2[i]*0.0001,v=m.m2[i+1]*0.0001;out[k]=o[0]+x[0]*u+y[0]*v;out[k+1]=o[1]+x[1]*u+y[1]*v;out[k+2]=o[2]+x[2]*u+y[2]*v;}
  gl.bindBuffer(gl.ARRAY_BUFFER,m.b2);gl.bufferSubData(gl.ARRAY_BUFFER,0,out);}
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();const hex=h=>{h=h.replace('#','');return [0,2,4].map(i=>parseInt(h.slice(i,i+2),16)/255);};
